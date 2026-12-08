@@ -19,8 +19,8 @@ SITE_URL = "https://adventruck.com"
 SITE_NAME = "Adventruck"
 FORM_EMAIL = "adventruck@gmail.com"
 # Önizleme (github.io/adventruck-site) için "/adventruck-site"; adventruck.com yayınında "" olmalı.
-BASE = "/adventruck-site"
-CUSTOM_DOMAIN = False  # DNS adventruck.com'a çevrilince True yapılır
+BASE = ""
+CUSTOM_DOMAIN = True
 YOUTUBE = "https://www.youtube.com/@adventruck"
 INSTAGRAM = "https://www.instagram.com/adventruck/"
 
