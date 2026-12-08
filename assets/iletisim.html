@@ -1,0 +1,39 @@
+<section class="page-head">
+  <div class="wrap">
+    <h1>İletişim</h1>
+    <p class="lead">Kamp ve içerikler hakkında genel sorularınız veya marka proje talepleriniz için bize yazabilirsiniz.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split" style="align-items:start">
+    <div>
+      <h2>Birlikte konuşalım.</h2>
+      <p><strong>Genel sorular:</strong> İçeriklerimiz ve yol hazırlığı hakkındaki sorularınızı mesaj alanına yazabilirsiniz.</p>
+      <p><strong>Marka proje talepleri:</strong> Projenizin konusunu, kapsamını ve iletişim bilgilerinizi paylaşabilirsiniz.</p>
+      <p>Doğrudan e-posta: <a href="mailto:{FORM_EMAIL}">{FORM_EMAIL}</a></p>
+    </div>
+    <div>
+      <h2>Mesaj gönder</h2>
+      <form class="form" action="https://formsubmit.co/{FORM_EMAIL}" method="POST">
+        <input type="hidden" name="_subject" value="Adventruck.com iletişim formu">
+        <input type="hidden" name="_next" value="{SITE_URL}/iletisim/tesekkurler/">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label>Adınız<input type="text" name="Ad" required autocomplete="name"></label>
+        <label>E-posta adresiniz<input type="email" name="email" required autocomplete="email"></label>
+        <label>Talep türü
+          <select name="Talep türü">
+            <option>Genel soru</option>
+            <option>Marka / iş birliği</option>
+            <option>Diğer</option>
+          </select>
+        </label>
+        <label>Konu<input type="text" name="Konu" required></label>
+        <label>Mesajınız<textarea name="Mesaj" rows="6" required></textarea></label>
+        <label class="check"><input type="checkbox" required> <span>Gönderdiğim bilgilerin yalnızca talebimle ilgili iletişim kurmak için kullanılacağını belirten <a href="/gizlilik/" target="_blank">aydınlatma metnini</a> okudum.</span></label>
+        <button class="btn" type="submit">Mesajı gönder →</button>
+      </form>
+    </div>
+  </div>
+</section>
