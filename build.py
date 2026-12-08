@@ -285,7 +285,7 @@ def build():
   </div>
 </section>
 """
-    page("/", "Adventruck | Kamp, Araç Hazırlığı ve Ekipman Deneyimleri",
+    page("/", "Kamp, Araç Hazırlığı ve Ekipman Deneyimleri",
          "Adventruck: kamp ve yol hikâyeleri, Hilux araç hazırlığı ve gerçek kullanımla test edilmiş kamp ekipmanı deneyimleri.",
          home, jsonld={"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": SITE_URL},
          active="/")
