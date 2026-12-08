@@ -18,6 +18,9 @@ OUT = ROOT / "docs"
 SITE_URL = "https://adventruck.com"
 SITE_NAME = "Adventruck"
 FORM_EMAIL = "adventruck@gmail.com"
+# Önizleme (github.io/adventruck-site) için "/adventruck-site"; adventruck.com yayınında "" olmalı.
+BASE = "/adventruck-site"
+CUSTOM_DOMAIN = False  # DNS adventruck.com'a çevrilince True yapılır
 YOUTUBE = "https://www.youtube.com/@adventruck"
 INSTAGRAM = "https://www.instagram.com/adventruck/"
 
@@ -350,7 +353,13 @@ def build():
     sm = "".join(f"<url><loc>{SITE_URL}{u}</loc></url>" for u in urls)
     (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>', encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
-    (OUT / "CNAME").write_text("adventruck.com\n", encoding="utf-8")
+    if CUSTOM_DOMAIN:
+        (OUT / "CNAME").write_text("adventruck.com\n", encoding="utf-8")
+    if BASE:
+        for f in OUT.rglob("*.html"):
+            h = f.read_text(encoding="utf-8")
+            h = re.sub(r'(href|src|action)="/(?!/)', lambda m: f'{m.group(1)}="{BASE}/', h)
+            f.write_text(h, encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
     print(f"Site oluşturuldu: {len(urls)} sayfa -> {OUT}")
 
