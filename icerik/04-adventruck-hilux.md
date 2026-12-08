@@ -42,9 +42,9 @@ Araçta Ironman 45 litrelik su deposu ve yaşam aküsünden beslediğim Hydrafor
 
 Ana tentem Ironman 270 XL. Aracın yan tarafıyla birlikte arka kasa bölümünü de örtmesi, kullandığımız alanları birbirine bağlıyor. Diğer tarafta Ironman duş ve WC kabini; ihtiyaca göre kullandığım ARB yan tente ve yan oda bulunuyor.
 
-## Neden tavan çadırı kullanmıyorum?
+## Neden araç üstü çadır kullanmıyorum?
 
-Kapalı otoparka girebilmek ve aracın toplam yüksekliğiyle ilgili tercihlerim nedeniyle şu an tavan çadırı kullanmıyorum. İhtiyaçlarım değişirse yeniden değerlendirebilirim.
+Kapalı otoparka girebilmek ve aracın toplam yüksekliğiyle ilgili tercihlerim nedeniyle şu an araç üstü çadır kullanmıyorum. İhtiyaçlarım değişirse yeniden değerlendirebilirim.
 
 ## Tavanda ARB BASE Rack
 
