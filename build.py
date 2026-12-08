@@ -38,6 +38,16 @@ CATEGORIES = {
 # Yazılar: en yeni en üstte. "tarih" sıralama ve sitemap için kullanılır.
 POSTS = [
     {
+        "slug": "arb-donanimli-hilux-kamp",
+        "file": "05-arb-donanimli-hilux-kamp.md",
+        "title": "ARB Donanımlı Hilux ile Tam Donanımlı Bir Kamp",
+        "card_title": "ARB Donanımlı Hilux ile Tam Donanımlı Bir Kamp",
+        "summary": "Tarotomotiv'in baştan sona ARB ekipmanlarıyla donattığı Hilux ile İznik'te kamp: Esperance V2 araç üstü çadır, kasada mutfak sistemi, Old Man Emu MT64 süspansiyon ve daha fazlası.",
+        "cats": ["ekipman-deneyimleri"],
+        "image": "arb-demo-hilux.jpg",
+        "date": "2026-12-08",
+    },
+    {
         "slug": "evo-corse-dakar-super-zero",
         "file": "03-evo-corse-dakar-super-zero.md",
         "title": "Evo Corse Dakar Super Zero: Hilux'a İtalyan Dokunuşu",
