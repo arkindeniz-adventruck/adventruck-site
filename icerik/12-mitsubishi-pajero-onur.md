@@ -50,6 +50,8 @@ Onur'un yaklaşımında en sevdiğimiz şey, aracın sürüş dinamiklerini bozm
 - **Dometic buzdolabı**
 - **Arka bölümde tamamen özel ürettirilmiş saklama alanı çözümleri**
 
+<img src="/img/pajero-cadir-sabah.jpg" alt="Ormanda sabah güneşi; Pajero'nun üzerindeki ARB araç üstü çadırda uyanan Onur, arkada yer çadırı ve Suzuki Jimny" loading="lazy">
+
 ## İnceleme videosu
 
 Aracın tüm detaylarını ve Onur'un anlattıklarını inceleme videomuzda bulabilirsiniz.
