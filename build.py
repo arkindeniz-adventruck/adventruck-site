@@ -116,6 +116,18 @@ POSTS = [
         "date": "2026-12-09",
     },
     {
+        "slug": "toyota-land-cruiser-79-bimobil",
+        "file": "14-land-cruiser-79-bimobil.md",
+        "title": "Toyota Land Cruiser 79 ve Bimobil: Türkiye'de Bir İlk",
+        "card_title": "Toyota Land Cruiser 79 ve Bimobil: Türkiye'de Bir İlk",
+        "seo_title": "Toyota Land Cruiser 79 Bimobil Karavan İncelemesi: Land Cruiser Tarihi ve Türkiye'deki Tek Örnek",
+        "meta": "Türkiye'de satılmayan Toyota Land Cruiser 79'u Bimobil karavan kabiniyle inceledik: 1951'den bugüne Land Cruiser tarihi, 2.8 dizel otomatik 79'un özellikleri ve aracın Türkiye'de neden satılmadığı.",
+        "summary": "Türkiye'de satılmayan, özel ithalatla gelen 2.8 dizel otomatik Land Cruiser 79 ve üzerindeki Alman Bimobil kabini; 1951'den bugüne Land Cruiser'ın hikâyesiyle birlikte.",
+        "cats": ["arac-ve-karavan"],
+        "image": "lc79-kapak.jpg",
+        "date": "2026-12-09",
+    },
+    {
         "slug": "mitsubishi-pajero-expedisyon-kamp-araci",
         "file": "12-mitsubishi-pajero-onur.md",
         "title": "Onur'un Mitsubishi Pajero'su: Dakar Efsanesinden Expedisyon Kamp Aracına",
