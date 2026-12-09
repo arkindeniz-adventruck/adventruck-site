@@ -113,6 +113,7 @@ POSTS = [
         "summary": "Yüksek kabinin sağladığı ferahlık, sürgüyle açılan ikinci yatak, 4MOTION dört çeker ve teknik özellikleriyle Grand California 600'ü bir kampçının gözünden anlattık.",
         "cats": ["arac-ve-karavan"],
         "image": "grand-california-yan.jpg",
+        "card_image": "grand-california-arka.jpg",
         "date": "2026-12-09",
     },
     {
@@ -291,7 +292,7 @@ def card(p):
     cats = " / ".join(CATEGORIES[c]["title"] for c in p["cats"])
     return f"""<article class="card">
   <a href="/yazi/{p['slug']}/" class="card-link">
-    <div class="card-img">{img(p['image'], p['card_title'])}</div>
+    <div class="card-img">{img(p.get('card_image', p['image']), p['card_title'])}</div>
     <div class="card-body">
       <p class="eyebrow">{esc(cats)}</p>
       <h3>{esc(p['card_title'])}</h3>

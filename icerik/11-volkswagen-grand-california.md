@@ -18,13 +18,13 @@ Grand California'nın beni en çok etkileyen tarafı, kamp için yıllardır ara
 
 Grand California da bu birikimin üzerine, Crafter gövdesiyle Volkswagen'in kendi bünyesinde üretiliyor. Dolapların, su ve elektrik tesisatının, ısıtmanın baştan birlikte tasarlanmış olması kullanımda hemen hissediliyor; her şey yerli yerinde ve tek bir kontrol panelinden yönetiliyor.
 
-<img src="/img/grand-california-mutfak.jpg" alt="Grand California'nın mutfağında tezgâh başında hazırlık, açık kapıdan görünen kamp alanı" loading="lazy">
+<img src="/img/grand-california-arka.jpg" alt="Volkswagen Grand California 4MOTION arkadan görünüm: Thule tente, Dometic klima ve açık sürgülü kapı" loading="lazy">
 
 ## Yüksek kabin: dışarıdan tartışılır, içeride büyük konfor
 
 Aracın görünümündeki yüksek kabin, özellikle sürücü kabininin üzerine taşan çıkıntı, bazılarını rahatsız edebilir. Ama içeri girdiğinizde bu yüksekliğin ne kadar ciddi bir konfor sağladığını görüyorsunuz. 600 versiyonunda iç yükseklik 2,18–2,20 metre civarında; ayakta rahatça dolaşabiliyor, yemek yapabiliyor, üstünüzü değiştirebiliyorsunuz. Araç içi hem çok ferah hem de bu yükseklik sayesinde sürücü kabininin üzerinde sabit bir yatağa yer açılıyor.
 
-<img src="/img/grand-california-arka.jpg" alt="Volkswagen Grand California 4MOTION arkadan görünüm: Thule tente, Dometic klima ve açık sürgülü kapı" loading="lazy">
+<img src="/img/grand-california-mutfak.jpg" alt="Grand California'nın mutfağında tezgâh başında hazırlık, açık kapıdan görünen kamp alanı" loading="lazy">
 
 ## İkinci yatak sizi hazır bekliyor
 
