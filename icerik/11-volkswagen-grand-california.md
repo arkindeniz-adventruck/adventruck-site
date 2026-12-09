@@ -56,7 +56,7 @@ Araçla ilgili tek olumsuz görüşüm, aracın yere çok yakın olması. Fabrik
 
 ## Kimler için uygun?
 
-Bunun dışında Grand California, Avrupa gezileri ve yurt içi kamp gezileri için bence çok optimum bir araç. Altı metreye yakın boyuyla şehir içinde ve dar yollarda hâlâ yönetilebilir; banyosu, mutfağı ve iki ayrı yatağıyla da uzun yolculuklarda ev konforu sunuyor. Ciddi arazi hedefi olanlar için tek önerim süspansiyon yükseltmesini baştan planlamak.
+Sonuç olarak Grand California, Avrupa gezileri ve yurt içi kamp gezileri için bence çok optimum bir araç. Altı metreye yakın boyuyla şehir içinde ve dar yollarda hâlâ yönetilebilir; banyosu, mutfağı ve iki ayrı yatağıyla da uzun yolculuklarda ev konforu sunuyor. Ciddi arazi hedefi olanlar için tek önerim süspansiyon yükseltmesini baştan planlamak.
 
 ## İnceleme videosu
 
