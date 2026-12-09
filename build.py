@@ -104,6 +104,18 @@ POSTS = [
         "date": "2026-12-09",
     },
     {
+        "slug": "mitsubishi-pajero-expedisyon-kamp-araci",
+        "file": "12-mitsubishi-pajero-onur.md",
+        "title": "Onur'un Mitsubishi Pajero'su: Dakar Efsanesinden Expedisyon Kamp Aracına",
+        "card_title": "Onur'un Mitsubishi Pajero'su: Dakar Efsanesinden Kamp Aracına",
+        "seo_title": "Mitsubishi Pajero 3.2 Expedisyon Kamp Aracı İncelemesi: Dakar'ın 12 Zaferi ve Donanımlar",
+        "meta": "Dakar'ı 12 kez kazanan Mitsubishi Pajero'yu expedisyon kamp aracına dönüştüren Onur'un aracını inceledik: ARB çadır, Old Man Emu, vinç, Dometic ve özel saklama çözümleri.",
+        "summary": "Dakar'ı 12 kez kazanmış bir efsane olan Pajero'yu, Onur'un ARB çadır, Old Man Emu yükseltme ve özel saklama çözümleriyle hazırladığı expedisyon kamp aracı üzerinden anlattık.",
+        "cats": ["arac-ve-karavan"],
+        "image": "pajero-onur.jpg",
+        "date": "2026-12-09",
+    },
+    {
         "slug": "volkswagen-grand-california-deneyimi",
         "file": "11-volkswagen-grand-california.md",
         "title": "Volkswagen Grand California Deneyimimiz",
