@@ -3,7 +3,7 @@ baslik: "Onur'un Mitsubishi Pajero'su: Dakar Efsanesinden Expedisyon Kamp Aracı
 kategori: [Araç ve Karavan]
 ---
 
-Ekipten Onur'un ([@onurulusoyy](https://www.instagram.com/onurulusoyy/)) Mitsubishi Pajero'su, garajlarda pek rastlanmayan, nadir ve özel bir araç. Onur bu aracı 110 bin kilometredeyken aldı ve kendi ihtiyaçlarına göre bir expedisyon kamp aracına dönüştürdü. Biz de aracı YouTube kanalımızda inceledik; bu yazıda öne çıkan noktaları topladık.
+Ekipten Onur'un ([@onurulusoyy](https://www.instagram.com/onurulusoyy/)) 2011 model Mitsubishi Pajero'su, garajlarda pek rastlanmayan, nadir ve özel bir araç. Onur bu aracı 110 bin kilometredeyken aldı ve kendi ihtiyaçlarına göre bir expedisyon kamp aracına dönüştürdü. Biz de aracı YouTube kanalımızda inceledik; bu yazıda öne çıkan noktaları topladık.
 
 ## Dakar'ın "Çöl Prensi"
 
@@ -28,7 +28,7 @@ Listede ilginç isimler var: 1997'de Kenjiro Shinozuka Dakar'ı kazanan ilk Japo
 
 ## 3.2 motor: hem arazide hem şehirde yetenekli
 
-Onur'un aracındaki 3.2 litrelik DI-D dizel motor, Pajero'nun en bilinen motorlarından biri. Avrupa'da satılan sürümlerde yaklaşık 200 PS güç ve 441 Nm tork üretiyor (değerler model yılına ve pazara göre biraz değişiyor). Super Select II dört çeker sistemi sayesinde araç asfaltta dört çekerle güvenle yol alabiliyor, arazide ise düşük vites ve arka diferansiyel kilidiyle zorlu zeminlerin üstesinden geliyor. Bu ikili karakter, Pajero'yu hem günlük kullanım hem de kamp aracı olarak çok yetenekli kılıyor.
+Onur'un aracındaki 3.2 litrelik DI-D dizel motor, Pajero'nun en bilinen motorlarından biri. 2011 model Pajero'da bu motor 200 PS (147 kW) güç ve 2.000 devirde 441 Nm tork üretiyor. Super Select II dört çeker sistemi sayesinde araç asfaltta dört çekerle güvenle yol alabiliyor, arazide ise düşük vites ve arka diferansiyel kilidiyle zorlu zeminlerin üstesinden geliyor. Bu ikili karakter, Pajero'yu hem günlük kullanım hem de kamp aracı olarak çok yetenekli kılıyor.
 
 ## 6. ve 7. koltuklar yerine kamp alanı
 
