@@ -52,7 +52,7 @@ POSTS = [
         "meta": "Kamp ve araçla doğa tutkunlarına yılbaşı hediyesi mi arıyorsunuz? Küçük, orta ve büyük bütçe için kendi kullandığımız ekipmanlardan derlediğimiz kamp hediye rehberi.",
         "summary": "Küçük, orta ve büyük bütçe için kendi kullandığımız ekipmanlardan derlediğimiz kamp ve off-road hediye fikirleri.",
         "cats": ["rehberler", "ekipman-deneyimleri"],
-        "image": "kamp-alani.jpg",
+        "image": "hediye-rehberi.jpg",
         "date": "2026-12-09",
     },
     {
