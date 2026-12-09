@@ -25,6 +25,10 @@ YOUTUBE = "https://www.youtube.com/@adventruck"
 INSTAGRAM = "https://www.instagram.com/adventruck/"
 
 CATEGORIES = {
+    "rehberler": {
+        "title": "Rehberler",
+        "intro": "Arazide araç kullanımından kış kampına, lastik basıncından kamp malzeme listesine: yola çıkmadan önce bilmeniz gerekenleri kendi deneyimlerimizle anlattığımız rehberler.",
+    },
     "ekipman-deneyimleri": {
         "title": "Ekipman Deneyimleri",
         "intro": "Kullandığımız ürünlerin kamp hayatındaki karşılığı. Kurulumdan günlük kullanıma, işimizi kolaylaştıran detaylardan eksik bulduğumuz noktalara kadar deneyimlerimiz.",
@@ -37,6 +41,66 @@ CATEGORIES = {
 
 # Yazılar: en yeni en üstte. "tarih" sıralama ve sitemap için kullanılır.
 POSTS = [
+    {
+        "slug": "kis-kampi-malzemeleri",
+        "file": "09-kis-kampi-malzemeleri.md",
+        "title": 'Kış Kampı: Hangi Ekipmanlar Gerekir, Nelere Dikkat Edilmeli?',
+        "card_title": 'Kış Kampı: Hangi Ekipmanlar Gerekir, Nelere Dikkat Edilmeli?',
+        "seo_title": 'Kış Kampı Malzemeleri ve Güvenlik Rehberi: Karda Araçla Kamp',
+        "meta": 'Kış kampında hangi uyku tulumu, mat ve ısıtma seçenekleri kullanılır? Karbonmonoksit, yoğuşma ve araç hazırlığı dahil kış kampı rehberi.',
+        "summary": 'Uyku tulumu ve mattan karbonmonoksit güvenliğine, yoğuşmadan araç hazırlığına kadar kış kampında bilmeniz gerekenler.',
+        "cats": ["rehberler"],
+        "image": "karli-kamp.jpg",
+        "date": "2026-12-09",
+    },
+    {
+        "slug": "arazide-lastik-basinci",
+        "file": "07-arazide-lastik-basinci.md",
+        "title": 'Arazide Lastik Havası: Ne Kadar İndirilir, Nasıl Geri Basılır?',
+        "card_title": 'Arazide Lastik Havası: Ne Kadar İndirilir, Nasıl Geri Basılır?',
+        "seo_title": 'Arazide Lastik Basıncı Kaç Olmalı? Off-Road Lastik Havası Rehberi',
+        "meta": 'Toprak yol, çamur, kum ve kar için lastik havası kaç bar/psi olmalı? Arazide lastik indirmenin faydaları, sınırları ve dikkat edilmesi gerekenler.',
+        "summary": 'Toprak yol, çamur, kum ve kar için lastik basıncı tablosu; indirme yöntemi, sınırlar ve asfalta dönmeden önce yapılması gerekenler.',
+        "cats": ["rehberler"],
+        "image": "evo-yakin.jpg",
+        "date": "2026-12-09",
+    },
+    {
+        "slug": "arazide-arac-kullanimi",
+        "file": "06-arazide-arac-kullanimi.md",
+        "title": 'Arazide Araç Kullanımı: Yeni Başlayanlar İçin 10 Temel Kural',
+        "card_title": 'Arazide Araç Kullanımı: Yeni Başlayanlar İçin 10 Temel Kural',
+        "seo_title": 'Off-Road Nasıl Yapılır? Arazide Araç Kullanımı İçin 10 Temel Kural',
+        "meta": '4x4 aracınızla ilk kez araziye mi çıkıyorsunuz? Yavaş sürüşten 4L kullanımına, eğimden suya kadar yeni başlayanlar için 10 temel kural.',
+        "summary": '4L kullanımından eğim ve su geçişine, kurtarma setinden doğaya saygıya: 4x4 ile ilk kez araziye çıkacaklar için 10 temel kural.',
+        "cats": ["rehberler"],
+        "image": "arb-demo-hilux.jpg",
+        "date": "2026-12-09",
+    },
+    {
+        "slug": "arac-ustu-cadir-mi-yer-cadiri-mi",
+        "file": "10-arac-ustu-cadir-mi-yer-cadiri-mi.md",
+        "title": 'Araç Üstü Çadır mı, Yer Çadırı mı?',
+        "card_title": 'Araç Üstü Çadır mı, Yer Çadırı mı?',
+        "seo_title": 'Araç Üstü Çadır mı Yer Çadırı mı? Avantajlar, Dezavantajlar ve Deneyimimiz',
+        "meta": 'Araç üstü çadır almadan önce bilmeniz gerekenler: kurulum süresi, konfor, ağırlık, otopark yüksekliği ve maliyet. Yer çadırıyla karşılaştırma.',
+        "summary": 'Kurulum, konfor, ağırlık, otopark yüksekliği ve maliyet açısından karşılaştırma; ARB Esperance V2 ile kendi deneyimimiz.',
+        "cats": ["rehberler"],
+        "image": "arb-demo-kamp-gunduz.jpg",
+        "date": "2026-12-09",
+    },
+    {
+        "slug": "aracla-kamp-malzeme-listesi",
+        "file": "08-aracla-kamp-malzeme-listesi.md",
+        "title": 'Araçla Kamp Malzeme Listesi',
+        "card_title": 'Araçla Kamp Malzeme Listesi',
+        "seo_title": 'Araçla Kamp Malzeme Listesi: Yola Çıkmadan Önce Kontrol Edin',
+        "meta": 'Araçla kampa çıkarken neleri almalı? Barınma, mutfak, enerji, su, kurtarma ve güvenlik başlıklarında araçla kamp malzeme listesi.',
+        "summary": 'Barınma, mutfak, enerji, su, kurtarma ve güvenlik başlıklarında araçla kamp malzeme listesi ve paketleme ipuçları.',
+        "cats": ["rehberler"],
+        "image": "kamp-alani.jpg",
+        "date": "2026-12-09",
+    },
     {
         "slug": "arb-donanimli-hilux-kamp",
         "file": "05-arb-donanimli-hilux-kamp.md",
@@ -117,6 +181,7 @@ NAV = [
     ("/hakkimizda/", "Adventruck Kimdir?"),
     ("/kategori/ekipman-deneyimleri/", "Ekipman Deneyimleri"),
     ("/kategori/arac-ve-karavan/", "Araç ve Karavan"),
+    ("/kategori/rehberler/", "Rehberler"),
     ("/iletisim/", "İletişim"),
 ]
 
@@ -179,6 +244,7 @@ def page(path, title, description, body, og_image="hero.jpg", jsonld=None, activ
         <li><a href="/hakkimizda/">Adventruck Kimdir?</a></li>
         <li><a href="/kategori/ekipman-deneyimleri/">Ekipman Deneyimleri</a></li>
         <li><a href="/kategori/arac-ve-karavan/">Araç ve Karavan</a></li>
+        <li><a href="/kategori/rehberler/">Rehberler</a></li>
         <li><a href="/iletisim/">İletişim</a></li>
       </ul>
     </div>
@@ -236,7 +302,7 @@ def build():
     posts = sorted(POSTS, key=lambda p: p["date"], reverse=True)
 
     # Ana sayfa
-    latest = "".join(card(p) for p in posts[:3])
+    latest = "".join(card(p) for p in [q for q in posts if "rehberler" not in q["cats"]][:3])
     home = f"""
 <section class="hero">
   {img('hero.jpg', 'Orman içinde kamp düzeni kurulmuş Hilux ve kamp yatağı', 'hero-img', eager=True)}
@@ -255,9 +321,10 @@ def build():
   <div class="wrap">
     <p class="eyebrow">Nereden başlamalı?</p>
     <h2>Merak ettiğin yerden başla.</h2>
-    <div class="grid two">
+    <div class="grid three">
       <a class="tile" href="/kategori/ekipman-deneyimleri/">{img('kategori-ekipman.jpg', 'Kamp alanında kurulu tente ve araçlar')}<span><strong>Ekipman Deneyimleri</strong><em>Kullandığımız ürünler ve gerçek kullanım notlarımız →</em></span></a>
       <a class="tile" href="/kategori/arac-ve-karavan/">{img('kategori-arac.jpg', 'Kamp alanında karavan ve Adventruck soğutucusu')}<span><strong>Araç ve Karavan</strong><em>Hilux'ımız ve incelediğimiz karavanlar →</em></span></a>
+      <a class="tile" href="/kategori/rehberler/">{img('karli-kamp.jpg', 'Karlı ormanda kamp')}<span><strong>Rehberler</strong><em>Arazi sürüşü, lastik basıncı, kış kampı ve daha fazlası →</em></span></a>
     </div>
   </div>
 </section>
@@ -337,7 +404,7 @@ def build():
         ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"],
               "description": p["summary"], "datePublished": p["date"], "image": f"{SITE_URL}/img/{p['image']}",
               "author": {"@type": "Organization", "name": SITE_NAME}, "mainEntityOfPage": f"{SITE_URL}/yazi/{p['slug']}/"}
-        page(f"/yazi/{p['slug']}/", p["title"], p["summary"], body, og_image=p["image"], jsonld=ld)
+        page(f"/yazi/{p['slug']}/", p.get("seo_title", p["title"]), p.get("meta", p["summary"]), body, og_image=p["image"], jsonld=ld)
 
     # Hakkımızda
     page("/hakkimizda/", "Adventruck Kimdir?",

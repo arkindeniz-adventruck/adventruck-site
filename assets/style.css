@@ -144,3 +144,10 @@ nav a:hover,nav a[aria-current=page]{border-color:var(--rust)}
   html{font-size:21px}
   :root{--wrap:1760px}
 }
+
+/* Yazı içi tablolar */
+.prose table{width:100%;border-collapse:collapse;margin:1.5em 0;font-size:.95rem;background:#fff;border-radius:var(--radius);overflow:hidden}
+.prose th,.prose td{padding:10px 14px;text-align:left;border-bottom:1px solid #e6e1d3;vertical-align:top}
+.prose th{background:var(--forest-2);color:#fff;font-weight:600}
+.prose tr:last-child td{border-bottom:0}
+@media (max-width:720px){.prose table{display:block;overflow-x:auto;white-space:nowrap}}
