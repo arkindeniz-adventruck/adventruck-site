@@ -91,14 +91,16 @@ Bimobil'in Land Cruiser 79 ile ilişkisi yeni değil. Firma uzun yıllardır HZJ
 
 Kabinin sürücü kabininin üzerine uzanan bölümü, Bimobil'in ayırt edici çizgisi. Kabinde Thule Omnistor tente, ön tarafta ARB tampon ve şnorkel, BFGoodrich All-Terrain T/A KO3 lastikler ve yardımcı farlar dikkat çekiyor.
 
-## Neden Türkiye'de satılmıyor?
+## Neden Türkiye'de satılmıyor, bu araç nasıl geldi?
 
-Land Cruiser 70 serisi Avrupa'da hiçbir zaman resmî olarak satılmadı; Türkiye'de de satılmıyor. Bunun iki ana nedeni var:
+Land Cruiser 70 serisi Avrupa'da hiçbir zaman resmî olarak satılmadı; Türkiye'de de Toyota bayilerinde bulamazsınız. Bunun nedeni aracın kendisi değil, satıldığı pazarlar için nasıl üretildiği:
 
-1. **Emisyon mevzuatı:** Avrupa'da yeni araçlar için Euro 6 emisyon normları uzun süredir zorunlu. 70 serisi ise bu normlara ancak çok yakın zamanda, Avustralya'da AdBlue sistemi eklenerek uyumlu hâle getirildi. Toyota, Avustralya'da yeni emisyon kuralları yürürlüğe girmeden önce bu yüzden üretime bir süre ara vermek zorunda kaldı.
-2. **Güvenlik ve tip onayı:** Kırk yıllık bir tasarıma sahip olan 70 serisi, Avrupa'nın çarpışma güvenliği ve tip onayı kurallarına göre geliştirilmedi. Türkiye de araç tip onayında Avrupa Birliği mevzuatını takip ettiği için araç Türkiye'de resmî olarak satışa sunulmuyor.
+1. **Emisyon:** Avrupa'da yeni araçlar için Euro 6 emisyon normları uzun süredir zorunlu. Toyota, 70 serisini öncelikle Avustralya, Orta Doğu ve Afrika gibi pazarlar için üretiyor ve bu pazarların kurallarına göre donatıyor. Avustralya'da bile araç ancak 2025'te AdBlue sistemi eklenerek Euro 6'ya uyumlu hâle getirildi.
+2. **Tip onayı:** 70 serisi için Toyota hiçbir zaman Avrupa tip onayı almadı. Türkiye de araç tip onayında Avrupa Birliği mevzuatını takip ettiği için araç bayi ağında satışa sunulmuyor.
 
-Bugün 70 serisinin ana pazarları Avustralya, Japonya, Orta Doğu ve Afrika. Almanya'da bile bu araç ancak dolaylı yollardan, özel ithalatla edinilebiliyor. Türkiye'deki bu örnek de aynı yoldan, özel ithalatla geldi.
+Bu, aracın Türkiye'ye hiç getirilemeyeceği anlamına gelmiyor. Avrupa'da olduğu gibi Türkiye'de de bu araçlar, gerekli teknik düzenlemeler yapılarak özel ithalatla getirilebiliyor. Almanya'da da yeni bir Land Cruiser 79 ancak bu yoldan edinilebiliyor ve Bimobil'in kabinleri de bu şekilde hazırlanan araçların üzerine kuruluyor.
+
+İncelediğimiz araç da bu şekilde geldi: Türkiye'ye getirilmeden önce **AdBlue sistemi eklenerek Euro 6 emisyon normlarına uygun hâle getirildi** ve bu şartlarla yasal olarak ithal edilip tescil edildi. Yani yollarda gördüğünüz bu Land Cruiser, Türkiye'deki mevzuata tamamen uygun.
 
 ## İnceleme videosu
 
