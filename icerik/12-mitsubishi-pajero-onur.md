@@ -44,6 +44,7 @@ Onur'un yaklaşımında en sevdiğimiz şey, aracın sürüş dinamiklerini bozm
 
 - **ARB Finders araç üstü çadır**
 - **Old Man Emu yükseltme kiti**
+- **OZ Racing jantlar**
 - **275/65 R18 Pirelli Scorpion All Terrain Plus lastikler**
 - **Vinç uygulaması**
 - **Yan tente**
