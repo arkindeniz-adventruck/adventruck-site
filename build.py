@@ -142,8 +142,8 @@ POSTS = [
     {
         "slug": "volkswagen-grand-california-deneyimi",
         "file": "11-volkswagen-grand-california.md",
-        "title": "Volkswagen Grand California Deneyimimiz",
-        "card_title": "Volkswagen Grand California Deneyimimiz",
+        "title": "Ekibimizin Locası: Volkswagen Grand California",
+        "card_title": "Ekibimizin Locası: Volkswagen Grand California",
         "seo_title": "Volkswagen Grand California 600 4MOTION: Bir Kampçının Gözünden Deneyimimiz",
         "meta": "VW Grand California 600 4MOTION'ı kampçı gözüyle anlattık: yüksek kabin, hazır bekleyen ikinci yatak, 4x4, teknik özellikler ve tek eleştirimiz.",
         "summary": "Yüksek kabinin sağladığı ferahlık, sürgüyle açılan ikinci yatak, 4MOTION dört çeker ve teknik özellikleriyle Grand California 600'ü bir kampçının gözünden anlattık.",
