@@ -34,7 +34,7 @@ Nefesiniz ve ıslak giysiler çadırın içinde nem bırakır, gece değdiği y�
 - Kürek, kar fırçası, çekme halatı
 - Deponun en az yarısı her zaman dolu
 
-<img src="/img/kis-hazirlik.jpg" alt="Karla kaplı arazi araçları ve önlerine serilmiş kurtarma ekipmanı" loading="lazy">
+<img src="/img/kis-kampi-hilux.jpg" alt="Karlı ormanda iki Hilux arasında kurulmuş tente ve yan duvarlar, içeride soba dumanı" loading="lazy">
 
 Karda lastik basıncı için [lastik basıncı rehberimize](/yazi/arazide-lastik-basinci/) bakabilirsiniz.
 
