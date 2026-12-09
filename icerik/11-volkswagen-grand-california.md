@@ -5,6 +5,8 @@ kategori: [Araç ve Karavan]
 
 Kamp dünyasında hayalini kurduğumuz araçlardan biri olan 2023 model Volkswagen Grand California 600 4MOTION ile bir süre yol yaptık, kamp kurduk. Bu yazıda aracın teknik özelliklerini, bir kampçının gözünden bizde bıraktığı izlenimlerle birlikte topladık.
 
+<img src="/img/grand-california-kamp.jpg" alt="Ağaç altında kurulmuş kamp masası, arkada Hilux ve kapısı açık Volkswagen Grand California" loading="lazy">
+
 ## Hazır karavanın değeri: işin uzmanının elinden çıkması
 
 Grand California'nın beni en çok etkileyen tarafı, kamp için yıllardır araç üreten bir markanın elinden hazır olarak çıkması. Volkswagen'in bu konudaki geçmişi çok eskiye dayanıyor: T3 kuşağında Westfalia dönüşümlü kampçılar ve 1985'te tanıtılan dört çeker **Syncro** serisi bugün hâlâ efsane olarak anılıyor. Syncro'ların dört çeker sistemi Avusturya'nın Graz şehrinde Steyr-Puch tarafından geliştirilip üretiliyordu.
@@ -16,9 +18,13 @@ Grand California'nın beni en çok etkileyen tarafı, kamp için yıllardır ara
 
 Grand California da bu birikimin üzerine, Crafter gövdesiyle Volkswagen'in kendi bünyesinde üretiliyor. Dolapların, su ve elektrik tesisatının, ısıtmanın baştan birlikte tasarlanmış olması kullanımda hemen hissediliyor; her şey yerli yerinde ve tek bir kontrol panelinden yönetiliyor.
 
+<img src="/img/grand-california-arka.jpg" alt="Volkswagen Grand California 4MOTION arkadan görünüm: Thule tente, Dometic klima ve açık sürgülü kapı" loading="lazy">
+
 ## Yüksek kabin: dışarıdan tartışılır, içeride büyük konfor
 
 Aracın görünümündeki yüksek kabin, özellikle sürücü kabininin üzerine taşan çıkıntı, bazılarını rahatsız edebilir. Ama içeri girdiğinizde bu yüksekliğin ne kadar ciddi bir konfor sağladığını görüyorsunuz. 600 versiyonunda iç yükseklik 2,18–2,20 metre civarında; ayakta rahatça dolaşabiliyor, yemek yapabiliyor, üstünüzü değiştirebiliyorsunuz. Araç içi hem çok ferah hem de bu yükseklik sayesinde sürücü kabininin üzerinde sabit bir yatağa yer açılıyor.
+
+<img src="/img/grand-california-yan.jpg" alt="Yandan Volkswagen Grand California 600: sürücü kabininin üzerine uzanan yüksek tavan" loading="lazy">
 
 ## İkinci yatak sizi hazır bekliyor
 
