@@ -3,7 +3,7 @@ baslik: "Volkswagen Grand California Deneyimimiz"
 kategori: [Araç ve Karavan]
 ---
 
-Kamp dünyasında hayalini kurduğumuz araçlardan biri olan 2023 model Volkswagen Grand California 600 4MOTION ile bir süre yol yaptık, kamp kurduk. Bu yazıda aracın teknik özelliklerini, bir kampçının gözünden bizde bıraktığı izlenimlerle birlikte topladık.
+Kamp dünyasında hayalini kurduğumuz araçlardan biri olan 2023 model Volkswagen Grand California 600 4MOTION ile bir süre yol yaptık, kamp kurduk. Aracın sahibi Berk'e ([@rotadefne](https://www.instagram.com/rotadefne/)) bu deneyim için teşekkür ederiz. Bu yazıda aracın teknik özelliklerini, bir kampçının gözünden bizde bıraktığı izlenimlerle birlikte topladık.
 
 <img src="/img/grand-california-kamp.jpg" alt="Ağaç altında kurulmuş kamp masası, arkada Hilux ve kapısı açık Volkswagen Grand California" loading="lazy">
 
