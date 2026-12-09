@@ -24,7 +24,7 @@ Grand California da bu birikimin üzerine, Crafter gövdesiyle Volkswagen'in ken
 
 Aracın görünümündeki yüksek kabin, özellikle sürücü kabininin üzerine taşan çıkıntı, bazılarını rahatsız edebilir. Ama içeri girdiğinizde bu yüksekliğin ne kadar ciddi bir konfor sağladığını görüyorsunuz. 600 versiyonunda iç yükseklik 2,18–2,20 metre civarında; ayakta rahatça dolaşabiliyor, yemek yapabiliyor, üstünüzü değiştirebiliyorsunuz. Araç içi hem çok ferah hem de bu yükseklik sayesinde sürücü kabininin üzerinde sabit bir yatağa yer açılıyor.
 
-<img src="/img/grand-california-yan.jpg" alt="Yandan Volkswagen Grand California 600: sürücü kabininin üzerine uzanan yüksek tavan" loading="lazy">
+<img src="/img/grand-california-arka.jpg" alt="Volkswagen Grand California 4MOTION arkadan görünüm: Thule tente, Dometic klima ve açık sürgülü kapı" loading="lazy">
 
 ## İkinci yatak sizi hazır bekliyor
 
