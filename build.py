@@ -110,7 +110,7 @@ POSTS = [
         "meta": "VW Grand California 600 4MOTION'ı kampçı gözüyle anlattık: yüksek kabin, hazır bekleyen ikinci yatak, 4x4, teknik özellikler ve tek eleştirimiz.",
         "summary": "Yüksek kabinin sağladığı ferahlık, sürgüyle açılan ikinci yatak, 4MOTION dört çeker ve teknik özellikleriyle Grand California 600'ü bir kampçının gözünden anlattık.",
         "cats": ["arac-ve-karavan"],
-        "image": "grand-california-mutfak.jpg",
+        "image": "grand-california-arka.jpg",
         "date": "2026-12-09",
     },
     {

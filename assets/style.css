@@ -16,7 +16,8 @@ h1{font-size:clamp(2rem,5vw,3.6rem)}
 h2{font-size:clamp(1.5rem,3vw,2rem)}
 h3{font-size:1.2rem}
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 clamp(24px,3vw,56px)}
-.narrow{max-width:48rem}
+.narrow{max-width:calc(48rem + 2*clamp(24px,3vw,56px))}
+@media (min-width:1440px){.narrow{max-width:calc(52rem + 2*clamp(24px,3vw,56px))}}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px;z-index:10}
 .eyebrow{font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--rust-dark);font-weight:600;margin:0 0 .6em}
 .eyebrow a{color:inherit;text-decoration:none}
@@ -86,8 +87,8 @@ nav a:hover,nav a[aria-current=page]{border-color:var(--rust)}
 /* Post */
 .post-head{padding-top:40px}
 .back{display:inline-block;margin-bottom:22px;font-size:.95rem}
-.post-cover{margin:28px auto 8px}
-.post-cover img{width:100%;border-radius:var(--radius);max-height:620px;object-fit:cover}
+.post-cover{margin:28px auto 8px;max-width:calc(54rem + 2*clamp(24px,3vw,56px))}
+.post-cover img{width:100%;border-radius:var(--radius);max-height:560px;object-fit:cover}
 .prose{padding-bottom:64px;font-size:1.06rem}
 .prose h2{margin-top:1.8em;font-size:1.6rem}
 .prose p{margin:0 0 1.1em}
