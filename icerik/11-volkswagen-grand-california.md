@@ -3,7 +3,7 @@ baslik: "Volkswagen Grand California Deneyimimiz"
 kategori: [Araç ve Karavan]
 ---
 
-Kamp dünyasında hayalini kurduğumuz araçlardan biri olan Volkswagen Grand California 600 4MOTION ile bir süre yol yaptık, kamp kurduk. Bu yazıda aracın teknik özelliklerini, bir kampçının gözünden bizde bıraktığı izlenimlerle birlikte topladık.
+Kamp dünyasında hayalini kurduğumuz araçlardan biri olan 2023 model Volkswagen Grand California 600 4MOTION ile bir süre yol yaptık, kamp kurduk. Bu yazıda aracın teknik özelliklerini, bir kampçının gözünden bizde bıraktığı izlenimlerle birlikte topladık.
 
 ## Hazır karavanın değeri: işin uzmanının elinden çıkması
 
@@ -30,22 +30,24 @@ Ana yatak ise arkada, aracın enine yerleştirilmiş: yaklaşık 1,93 × 1,36 me
 
 Aracın 4MOTION dört çeker olması sizi birçok noktada özgür kılıyor. Islak çimen, toprak yol, hafif eğimli bir kamp alanı gibi, iki çeker bir karavanla girmeye çekineceğiniz yerlere gönül rahatlığıyla girebiliyorsunuz.
 
-Araçla ilgili tek olumsuz görüşüm, aracın yere çok yakın olması. Fabrika çıkışında standart süspansiyonla geliyor ve dört çeker sistemin potansiyelini tam kullanmak için bir miktar yükseltme kiti istediğini söyleyebilirim. Bozuk orman yollarında altını vurmamak için dikkatli olmak gerekiyor.
+Araçla ilgili tek olumsuz görüşüm, aracın yere çok yakın olması. Teknik verilere göre yerden yükseklik en fazla 185 mm; bu, bir arazi aracına göre oldukça düşük. Fabrika çıkışında standart süspansiyonla geliyor ve dört çeker sistemin potansiyelini tam kullanmak için bir miktar yükseltme kiti istediğini söyleyebilirim. Bozuk orman yollarında altını vurmamak için dikkatli olmak gerekiyor.
 
 <img src="/img/grand-california.jpg" alt="Kamp alanında tentesi açık Volkswagen Grand California ve yanında kurulu gölgelik çadır" loading="lazy">
 
-## Teknik özellikler (Grand California 600)
+## Teknik özellikler (2023 model Grand California 600 4MOTION)
 
 | Özellik | Değer |
 | --- | --- |
 | Uzunluk | 5.986 mm |
-| Yükseklik | yaklaşık 2.970 mm (donanıma göre değişir) |
+| Yükseklik | 3.094 mm |
 | Genişlik (aynalar hariç) | 2.040 mm |
 | Dingil mesafesi | 3.640 mm |
 | İç yükseklik | yaklaşık 2.180–2.200 mm |
-| Motor | 2.0 TDI dizel, güncel modelde 163 PS |
+| Motor | 2.0 TDI dizel, 177 PS (130 kW) |
 | Şanzıman | 8 ileri otomatik |
-| Çekiş | Önden çekiş veya 4MOTION dört çeker |
+| Çekiş | 4MOTION dört çeker |
+| Yerden yükseklik | en fazla 185 mm |
+| Boş ağırlık / azami ağırlık | 3.150 kg / 3.880 kg |
 | Yatak kapasitesi | 4 kişi (arkada enine çift kişilik yatak, kabin üstünde ikinci yatak) |
 | Temiz su / atık su | 110 L / 90 L |
 | Buzdolabı | 70 litre |
