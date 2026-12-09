@@ -1,0 +1,39 @@
+<section class="page-head">
+  <div class="wrap">
+    <h1>Contact</h1>
+    <p class="lead">Write to us with general questions about camping and our stories, or with brand partnership requests.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split" style="align-items:start">
+    <div>
+      <h2>Let's talk.</h2>
+      <p><strong>General questions:</strong> Ask us anything about our stories, our vehicles or travelling overland in Türkiye.</p>
+      <p><strong>Brand partnerships:</strong> Tell us about your project, its scope and your contact details.</p>
+      <p>Email us directly: <a href="mailto:{FORM_EMAIL}">{FORM_EMAIL}</a></p>
+    </div>
+    <div>
+      <h2>Send a message</h2>
+      <form class="form" action="https://formsubmit.co/{FORM_EMAIL}" method="POST">
+        <input type="hidden" name="_subject" value="Adventruck.com contact form (English)">
+        <input type="hidden" name="_next" value="{SITE_URL}/en/contact/thanks/">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label>Your name<input type="text" name="Name" required autocomplete="name"></label>
+        <label>Your email<input type="email" name="email" required autocomplete="email"></label>
+        <label>Type of request
+          <select name="Request type">
+            <option>General question</option>
+            <option>Brand / partnership</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label>Subject<input type="text" name="Subject" required></label>
+        <label>Your message<textarea name="Message" rows="6" required></textarea></label>
+        <label class="check"><input type="checkbox" required> <span>I understand that the information I send will only be used to reply to my request, as described in the <a href="/gizlilik/" target="_blank">privacy notice</a> (in Turkish).</span></label>
+        <button class="btn" type="submit">Send message →</button>
+      </form>
+    </div>
+  </div>
+</section>

@@ -13,6 +13,8 @@ from pathlib import Path
 
 import markdown
 
+from en_data import EN_CATEGORIES, EN_CAT_SLUG, EN_POSTS
+
 ROOT = Path(__file__).parent
 OUT = ROOT / "docs"
 import hashlib
@@ -249,28 +251,62 @@ NAV = [
 ]
 
 
-def page(path, title, description, body, og_image="hero.jpg", jsonld=None, active=None):
+NAV_EN = [
+    ("/en/", "Home"),
+    ("/en/about/", "About Us"),
+    ("/en/category/gear/", "Gear Reviews"),
+    ("/en/category/vehicles/", "Vehicles & Campers"),
+    ("/en/category/guides/", "Guides"),
+    ("/en/contact/", "Contact"),
+]
+
+STR = {
+    "tr": {"skip": "İçeriğe geç", "home_aria": "Adventruck ana sayfa", "menu": "Menü", "menu_aria": "Ana menü",
+           "follow": "Yolda bizi takip edin:", "tagline": "Yola çıkmadan araştır, doğada iz bırakma.",
+           "explore": "Keşfet", "followh": "Takip et", "rights": "Tüm hakları saklıdır.",
+           "privacy": "Gizlilik ve KVKK Aydınlatma Metni", "privacy_href": "/gizlilik/",
+           "switch": "English", "switch_home": "/en/", "locale": "tr_TR", "read": "Yazıyı oku →"},
+    "en": {"skip": "Skip to content", "home_aria": "Adventruck home", "menu": "Menu", "menu_aria": "Main menu",
+           "follow": "Follow us on the road:", "tagline": "Research before you go, leave no trace.",
+           "explore": "Explore", "followh": "Follow", "rights": "All rights reserved.",
+           "privacy": "Privacy notice (in Turkish)", "privacy_href": "/gizlilik/",
+           "switch": "Türkçe", "switch_home": "/", "locale": "en_GB", "read": "Read more →"},
+}
+
+
+def page(path, title, description, body, og_image="hero.jpg", jsonld=None, active=None, lang="tr", alt=None):
+    L = STR[lang]
+    navlist = NAV_EN if lang == "en" else NAV
     full_title = title if title.endswith(SITE_NAME) else f"{title} | {SITE_NAME}"
     nav = "".join(
-        f'<li><a href="{h}"{" aria-current=\"page\"" if h == active else ""}>{esc(t)}</a></li>' for h, t in NAV
+        f'<li><a href="{h}"{" aria-current=\"page\"" if h == active else ""}>{esc(t)}</a></li>' for h, t in navlist
     )
+    foot_links = "".join(f'<li><a href="{h}">{esc(t)}</a></li>' for h, t in navlist[1:])
+    switch_href = alt or L["switch_home"]
+    hreflang = ""
+    if alt:
+        tr_url, en_url = (path, alt) if lang == "tr" else (alt, path)
+        hreflang = (f'<link rel="alternate" hreflang="tr" href="{SITE_URL}{tr_url}">\n'
+                    f'<link rel="alternate" hreflang="en" href="{SITE_URL}{en_url}">\n'
+                    f'<link rel="alternate" hreflang="x-default" href="{SITE_URL}{tr_url}">')
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
     year = date.today().year
     doc = f"""<!DOCTYPE html>
-<html lang="tr">
+<html lang="{lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(full_title)}</title>
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{SITE_URL}{path}">
-<meta property="og:type" content="{'article' if path.startswith('/yazi/') else 'website'}">
+{hreflang}
+<meta property="og:type" content="{'article' if ('/yazi/' in path or '/blog/' in path) else 'website'}">
 <meta property="og:site_name" content="{SITE_NAME}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{SITE_URL}{path}">
 <meta property="og:image" content="{SITE_URL}/img/{og_image}">
-<meta property="og:locale" content="tr_TR">
+<meta property="og:locale" content="{L['locale']}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/img/favicon.png">
 <link rel="preconnect" href="https://fonts.bunny.net">
@@ -279,17 +315,18 @@ def page(path, title, description, body, og_image="hero.jpg", jsonld=None, activ
 {ld}
 </head>
 <body>
-<a class="skip" href="#icerik">İçeriğe geç</a>
+<a class="skip" href="#icerik">{L['skip']}</a>
 <header class="site-header">
   <div class="wrap header-row">
-    <a class="logo" href="/" aria-label="Adventruck ana sayfa"><img src="/img/logo.png" alt="Adventruck" width="120" height="78"></a>
-    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menü</button>
-    <nav id="menu" aria-label="Ana menü"><ul>{nav}</ul></nav>
+    <a class="logo" href="{navlist[0][0]}" aria-label="{L['home_aria']}"><img src="/img/logo.png" alt="Adventruck" width="120" height="78"></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">{L['menu']}</button>
+    <nav id="menu" aria-label="{L['menu_aria']}"><ul>{nav}</ul></nav>
   </div>
   <div class="wrap social-row">
-    <span>Yolda bizi takip edin:</span>
+    <span>{L['follow']}</span>
     <a class="chip" href="{YOUTUBE}" target="_blank" rel="noopener">YouTube {ICON_EXT}</a>
     <a class="chip" href="{INSTAGRAM}" target="_blank" rel="noopener">Instagram {ICON_EXT}</a>
+    <a class="chip lang" href="{switch_href}" hreflang="{'en' if lang == 'tr' else 'tr'}">{L['switch']}</a>
   </div>
 </header>
 <main id="icerik">
@@ -299,20 +336,14 @@ def page(path, title, description, body, og_image="hero.jpg", jsonld=None, activ
   <div class="wrap footer-grid">
     <div>
       <p class="brand">ADVENTRUCK</p>
-      <p>Yola çıkmadan araştır, doğada iz bırakma.</p>
+      <p>{L['tagline']}</p>
     </div>
     <div>
-      <p class="f-head">Keşfet</p>
-      <ul>
-        <li><a href="/hakkimizda/">Adventruck Kimdir?</a></li>
-        <li><a href="/kategori/ekipman-deneyimleri/">Ekipman Deneyimleri</a></li>
-        <li><a href="/kategori/arac-ve-karavan/">Araç ve Karavan</a></li>
-        <li><a href="/kategori/rehberler/">Rehberler</a></li>
-        <li><a href="/iletisim/">İletişim</a></li>
-      </ul>
+      <p class="f-head">{L['explore']}</p>
+      <ul>{foot_links}</ul>
     </div>
     <div>
-      <p class="f-head">Takip et</p>
+      <p class="f-head">{L['followh']}</p>
       <ul>
         <li><a href="{YOUTUBE}" target="_blank" rel="noopener">YouTube</a></li>
         <li><a href="{INSTAGRAM}" target="_blank" rel="noopener">Instagram</a></li>
@@ -321,8 +352,8 @@ def page(path, title, description, body, og_image="hero.jpg", jsonld=None, activ
     </div>
   </div>
   <div class="wrap footer-bottom">
-    <span>© {year} Adventruck. Tüm hakları saklıdır.</span>
-    <a href="/gizlilik/">Gizlilik ve KVKK Aydınlatma Metni</a>
+    <span>© {year} Adventruck. {L['rights']}</span>
+    <a href="{L['privacy_href']}">{L['privacy']}</a>
   </div>
 </footer>
 <script>
@@ -336,16 +367,25 @@ document.querySelector('.menu-btn').addEventListener('click',function(){{var o=d
     target.write_text(doc, encoding="utf-8")
 
 
-def card(p):
-    cats = " / ".join(CATEGORIES[c]["title"] for c in p["cats"])
+def post_url(p, lang="tr"):
+    return f"/en/blog/{p['slug']}/" if lang == "en" else f"/yazi/{p['slug']}/"
+
+
+def cat_url(c, lang="tr"):
+    return f"/en/category/{EN_CAT_SLUG[c]}/" if lang == "en" else f"/kategori/{c}/"
+
+
+def card(p, lang="tr"):
+    cmap = EN_CATEGORIES if lang == "en" else CATEGORIES
+    cats = " / ".join(cmap[c]["title"] for c in p["cats"])
     return f"""<article class="card">
-  <a href="/yazi/{p['slug']}/" class="card-link">
+  <a href="{post_url(p, lang)}" class="card-link">
     <div class="card-img">{img(p.get('card_image', p['image']), p['card_title'])}</div>
     <div class="card-body">
       <p class="eyebrow">{esc(cats)}</p>
       <h3>{esc(p['card_title'])}</h3>
       <p>{esc(p['summary'])}</p>
-      <span class="more">Yazıyı oku →</span>
+      <span class="more">{STR[lang]['read']}</span>
     </div>
   </a>
 </article>"""
@@ -363,6 +403,7 @@ def build():
         shutil.copytree(ROOT / "assets" / "img", OUT / "img", dirs_exist_ok=True)
 
     posts = sorted(POSTS, key=lambda p: p["date"], reverse=True)
+    en_by_tr = {p["tr_slug"]: p for p in EN_POSTS}
 
     # Ana sayfa
     latest = "".join(card(p) for p in [q for q in posts if "rehberler" not in q["cats"]][:3])
@@ -428,7 +469,7 @@ def build():
     page("/", "Kamp, Araç Hazırlığı ve Ekipman Deneyimleri",
          "Adventruck: kamp ve yol hikâyeleri, Hilux araç hazırlığı ve gerçek kullanımla test edilmiş kamp ekipmanı deneyimleri.",
          home, jsonld={"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": SITE_URL},
-         active="/")
+         active="/", alt="/en/")
 
     # Kategori sayfaları
     for slug, c in CATEGORIES.items():
@@ -441,7 +482,7 @@ def build():
 </div></section>
 <section class="section"><div class="wrap"><div class="grid three">{''.join(card(p) for p in items)}</div></div></section>
 """
-        page(f"/kategori/{slug}/", c["title"], c["intro"][:155], body, active=f"/kategori/{slug}/")
+        page(f"/kategori/{slug}/", c["title"], c["intro"][:155], body, active=f"/kategori/{slug}/", alt=cat_url(slug, "en"))
 
     # Yazılar
     for p in posts:
@@ -467,16 +508,18 @@ def build():
         ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"],
               "description": p["summary"], "datePublished": p["date"], "image": f"{SITE_URL}/img/{p['image']}",
               "author": {"@type": "Organization", "name": SITE_NAME}, "mainEntityOfPage": f"{SITE_URL}/yazi/{p['slug']}/"}
-        page(f"/yazi/{p['slug']}/", p.get("seo_title", p["title"]), p.get("meta", p["summary"]), body, og_image=p["image"], jsonld=ld)
+        enp = en_by_tr.get(p["slug"])
+        page(f"/yazi/{p['slug']}/", p.get("seo_title", p["title"]), p.get("meta", p["summary"]), body, og_image=p["image"], jsonld=ld,
+             alt=post_url(enp, "en") if enp else None)
 
     # Hakkımızda
     page("/hakkimizda/", "Adventruck Kimdir?",
          "Adventruck, şehir hayatına kısa bir mola verip doğada vakit geçirmeyi sevenlerin yol hikâyesi. Ekibimizi ve bu sitede neler bulacağınızı tanıyın.",
-         (ROOT / "assets" / "hakkimizda.html").read_text(encoding="utf-8"), active="/hakkimizda/")
+         (ROOT / "assets" / "hakkimizda.html").read_text(encoding="utf-8"), active="/hakkimizda/", alt="/en/about/")
 
     # İletişim
     contact = (ROOT / "assets" / "iletisim.html").read_text(encoding="utf-8").replace("{FORM_EMAIL}", FORM_EMAIL).replace("{SITE_URL}", SITE_URL)
-    page("/iletisim/", "İletişim", "Kamp ve içerikler hakkında genel sorularınız veya marka proje talepleriniz için Adventruck'a yazın.", contact, active="/iletisim/")
+    page("/iletisim/", "İletişim", "Kamp ve içerikler hakkında genel sorularınız veya marka proje talepleriniz için Adventruck'a yazın.", contact, active="/iletisim/", alt="/en/contact/")
     page("/iletisim/tesekkurler/", "Mesajınız alındı", "Mesajınız Adventruck'a ulaştı.",
          '<section class="section"><div class="wrap narrow"><h1>Teşekkürler!</h1><p class="lead">Mesajınız bize ulaştı. En kısa sürede dönüş yapacağız.</p><a class="btn" href="/">Ana sayfaya dön →</a></div></section>')
 
@@ -488,8 +531,10 @@ def build():
     page("/404.html", "Sayfa bulunamadı", "Aradığınız sayfa bulunamadı.",
          '<section class="section"><div class="wrap narrow"><h1>Bu rota kapalı görünüyor.</h1><p class="lead">Aradığınız sayfa taşınmış ya da hiç var olmamış olabilir.</p><a class="btn" href="/">Ana sayfaya dön →</a></div></section>')
 
+    en_urls = build_en(posts)
+
     # sitemap, robots, CNAME
-    urls = ["/", "/hakkimizda/", "/iletisim/", "/gizlilik/"] + [f"/kategori/{c}/" for c in CATEGORIES] + [f"/yazi/{p['slug']}/" for p in posts]
+    urls = ["/", "/hakkimizda/", "/iletisim/", "/gizlilik/"] + [f"/kategori/{c}/" for c in CATEGORIES] + [f"/yazi/{p['slug']}/" for p in posts] + en_urls
     sm = "".join(f"<url><loc>{SITE_URL}{u}</loc></url>" for u in urls)
     (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>', encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
@@ -502,6 +547,139 @@ def build():
             f.write_text(h, encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
     print(f"Site oluşturuldu: {len(urls)} sayfa -> {OUT}")
+
+
+def build_en(tr_posts):
+    """İngilizce sayfalar: /en/ altında."""
+    tr_by_slug = {p["slug"]: p for p in tr_posts}
+    merged = []
+    for p in EN_POSTS:
+        tr = tr_by_slug[p["tr_slug"]]
+        base = {k: tr[k] for k in ("image", "card_image", "date", "cats") if k in tr}
+        merged.append({**base, **p})
+    order = [q["slug"] for q in tr_posts]
+    posts = sorted(merged, key=lambda p: order.index(p["tr_slug"]))
+    urls = ["/en/", "/en/about/", "/en/contact/"]
+
+    latest = "".join(card(p, "en") for p in [q for q in posts if "rehberler" not in q["cats"]][:3])
+    home = f"""
+<section class="hero">
+  {img('hero.jpg', 'Toyota Hilux with a camp set up in a forest', 'hero-img', eager=True)}
+  <div class="wrap hero-text">
+    <p class="eyebrow light">Camping / Nature / Overland</p>
+    <h1>Our Route Is Nature</h1>
+    <p class="lead">Camp stories, vehicle builds and honest gear reviews from the road, from an overland crew based in Türkiye.</p>
+    <div class="btns">
+      <a class="btn" href="#latest">Explore the stories →</a>
+      <a class="btn ghost" href="{YOUTUBE}" target="_blank" rel="noopener">Watch on YouTube {ICON_EXT}</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <p class="eyebrow">Where to start?</p>
+    <h2>Start wherever you're curious.</h2>
+    <div class="grid three">
+      <a class="tile" href="/en/category/gear/">{img('kategori-ekipman.jpg', 'Awning and vehicles at a campsite')}<span><strong>Gear Reviews</strong><em>The kit we use and what we learned in the field →</em></span></a>
+      <a class="tile" href="/en/category/vehicles/">{img('kategori-arac.jpg', 'Camper and Adventruck cooler at a campsite')}<span><strong>Vehicles & Campers</strong><em>Our Hilux and the rigs we've reviewed →</em></span></a>
+      <a class="tile" href="/en/category/guides/">{img('karli-kamp.jpg', 'Camping in a snowy forest')}<span><strong>Guides</strong><em>Off-road driving, tyre pressure, winter camping and more →</em></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="latest">
+  <div class="wrap">
+    <h2>Latest Stories</h2>
+    <div class="grid three">{latest}</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">On the road together</p>
+      <h2>The Adventruck Crew</h2>
+      <p>Meet the people behind the idea of camping, exploring and sharing what we learn along the way.</p>
+      <a class="btn" href="/en/about/">About us →</a>
+    </div>
+    {img('ekip-kamp.jpg', 'The Adventruck crew chatting in camp chairs')}
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap cta-row">
+    <div>
+      <h2>The road stories continue.</h2>
+      <p>Watch our camp videos on YouTube and follow our daily updates from the road on Instagram.</p>
+    </div>
+    <div class="btns">
+      <a class="btn" href="{YOUTUBE}" target="_blank" rel="noopener">YouTube {ICON_EXT}</a>
+      <a class="btn" href="{INSTAGRAM}" target="_blank" rel="noopener">Instagram {ICON_EXT}</a>
+      <a class="btn ghost" href="/en/contact/">Get in touch →</a>
+    </div>
+  </div>
+</section>
+"""
+    page("/en/", "Overland Camping, Vehicle Builds and Gear Reviews",
+         "Adventruck: overland camping stories from Türkiye, Toyota Hilux and camper builds, and gear reviews tested in real use.",
+         home, jsonld={"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": f"{SITE_URL}/en/", "inLanguage": "en"},
+         active="/en/", lang="en", alt="/")
+
+    for key, c in EN_CATEGORIES.items():
+        items = [p for p in posts if key in p["cats"]]
+        if not items:
+            continue
+        body = f"""
+<section class="page-head"><div class="wrap">
+  <p class="eyebrow light">Adventruck / Stories</p>
+  <h1>{esc(c['title'])}</h1>
+  <p class="lead">{esc(c['intro'])}</p>
+</div></section>
+<section class="section"><div class="wrap"><div class="grid three">{''.join(card(p, 'en') for p in items)}</div></div></section>
+"""
+        u = cat_url(key, "en")
+        page(u, c["title"], c["intro"][:155], body, active=u, lang="en", alt=f"/kategori/{key}/")
+        urls.append(u)
+
+    for p in posts:
+        cats = " / ".join(f'<a href="{cat_url(c, "en")}">{esc(EN_CATEGORIES[c]["title"])}</a>' for c in p["cats"])
+        related = [q for q in posts if q is not p and set(q["cats"]) & set(p["cats"])][:3]
+        body = f"""
+<article class="post">
+  <header class="wrap narrow post-head">
+    <a class="back" href="{cat_url(p['cats'][0], 'en')}">← {esc(EN_CATEGORIES[p['cats'][0]]['title'])}</a>
+    <p class="eyebrow">{cats}</p>
+    <h1>{esc(p['title'])}</h1>
+    <p class="lead">{esc(p['summary'])}</p>
+  </header>
+  <figure class="wrap post-cover">{img(p['image'], p['title'], eager=True)}</figure>
+  <div class="wrap narrow prose">{read_body(p['file'])}</div>
+</article>
+<section class="section alt"><div class="wrap">
+  <h2>Related stories</h2>
+  <div class="grid three">{''.join(card(q, 'en') for q in related)}</div>
+</div></section>
+"""
+        u = post_url(p, "en")
+        ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"], "inLanguage": "en",
+              "description": p["summary"], "datePublished": p["date"], "image": f"{SITE_URL}/img/{p['image']}",
+              "author": {"@type": "Organization", "name": SITE_NAME}, "mainEntityOfPage": f"{SITE_URL}{u}"}
+        tr = tr_by_slug.get(p["tr_slug"])
+        page(u, p.get("seo_title", p["title"]), p.get("meta", p["summary"]), body, og_image=p["image"], jsonld=ld,
+             lang="en", alt=post_url(tr) if tr else None)
+        urls.append(u)
+
+    page("/en/about/", "About Us",
+         "Adventruck is the road story of people who love trading city life for time outdoors. Meet the crew and see what you'll find here.",
+         (ROOT / "assets" / "en" / "about.html").read_text(encoding="utf-8"), active="/en/about/", lang="en", alt="/hakkimizda/")
+    contact = (ROOT / "assets" / "en" / "contact.html").read_text(encoding="utf-8").replace("{FORM_EMAIL}", FORM_EMAIL).replace("{SITE_URL}", SITE_URL)
+    page("/en/contact/", "Contact", "Questions about camping and our stories, or brand partnership requests: get in touch with Adventruck.",
+         contact, active="/en/contact/", lang="en", alt="/iletisim/")
+    page("/en/contact/thanks/", "Message received", "Your message has reached Adventruck.",
+         '<section class="section"><div class="wrap narrow"><h1>Thank you!</h1><p class="lead">Your message has reached us. We will get back to you as soon as we can.</p><a class="btn" href="/en/">Back to home →</a></div></section>',
+         lang="en")
+    return urls
 
 
 if __name__ == "__main__":
