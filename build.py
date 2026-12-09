@@ -124,8 +124,8 @@ POSTS = [
     {
         "slug": "arb-base-rack-hilux",
         "file": "02-arb-base-rack.md",
-        "title": "ARB BASE Rack: Hilux'a Tavan Taşıma Platform Çözümü",
-        "card_title": "ARB BASE Rack: Hilux'ta Tavan Taşıma Deneyimimiz",
+        "title": "ARB BASE Rack: Hilux'un Tavanına Alüminyum Platform Montajı",
+        "card_title": "ARB BASE Rack: Hilux'un Tavanına Alüminyum Platform Montajı Yaptık",
         "summary": "ARB BASE Rack'in Hilux üzerindeki kurulumu, kamp ekipmanlarına sağladığı alan ve kullanım deneyimimiz.",
         "cats": ["ekipman-deneyimleri", "arac-ve-karavan"],
         "image": "arb-base-rack.jpg",

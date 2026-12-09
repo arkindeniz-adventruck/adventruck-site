@@ -1,6 +1,6 @@
 ---
-baslik: "ARB BASE Rack: Hilux'a Tavan Taşıma Platform Çözümü"
-kart_basligi: "ARB BASE Rack: Hilux'ta Tavan Taşıma Deneyimimiz"
+baslik: "ARB BASE Rack: Hilux'un Tavanına Alüminyum Platform Montajı"
+kart_basligi: "ARB BASE Rack: Hilux'un Tavanına Alüminyum Platform Montajı Yaptık"
 kategori: [Ekipman Deneyimleri, Araç]
 ozet: "ARB BASE Rack'in Hilux üzerindeki kurulumu, kamp ekipmanlarına sağladığı alan ve kullanım deneyimimiz."
 gorseller: [kapak - "Hilux Tavan Sepeti Çözümü / ARB BASE Rack Montajı" kolajı]
