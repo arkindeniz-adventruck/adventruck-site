@@ -154,7 +154,7 @@ POSTS = [
         "title": "ARB BASE Rack: Hilux'un Tavanına Alüminyum Platform Montajı",
         "card_title": "ARB BASE Rack: Hilux'un Tavanına Alüminyum Platform Montajı Yaptık",
         "summary": "ARB BASE Rack'in Hilux üzerindeki kurulumu, kamp ekipmanlarına sağladığı alan ve kullanım deneyimimiz.",
-        "cats": ["ekipman-deneyimleri", "arac-ve-karavan"],
+        "cats": ["ekipman-deneyimleri"],
         "image": "arb-base-rack.jpg",
         "date": "2026-11-05",
     },
