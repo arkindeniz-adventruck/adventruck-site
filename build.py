@@ -44,6 +44,18 @@ CATEGORIES = {
 # Yazılar: en yeni en üstte. "tarih" sıralama ve sitemap için kullanılır.
 POSTS = [
     {
+        "slug": "kampciya-hediye-rehberi",
+        "file": "13-kampciya-hediye-rehberi.md",
+        "title": "Kampçıya Yılbaşı Hediyesi: Ne Alınır?",
+        "card_title": "Kampçıya Yılbaşı Hediyesi: Ne Alınır?",
+        "seo_title": "Kampçıya Hediye: Yılbaşı İçin Kamp ve Off-Road Hediye Fikirleri (2026)",
+        "meta": "Kamp ve araçla doğa tutkunlarına yılbaşı hediyesi mi arıyorsunuz? Küçük, orta ve büyük bütçe için kendi kullandığımız ekipmanlardan derlediğimiz kamp hediye rehberi.",
+        "summary": "Küçük, orta ve büyük bütçe için kendi kullandığımız ekipmanlardan derlediğimiz kamp ve off-road hediye fikirleri.",
+        "cats": ["rehberler", "ekipman-deneyimleri"],
+        "image": "kamp-alani.jpg",
+        "date": "2026-12-09",
+    },
+    {
         "slug": "kis-kampi-malzemeleri",
         "file": "09-kis-kampi-malzemeleri.md",
         "title": 'Kış Kampı: Hangi Ekipmanlar Gerekir, Nelere Dikkat Edilmeli?',
