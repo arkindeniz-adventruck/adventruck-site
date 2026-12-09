@@ -44,6 +44,18 @@ CATEGORIES = {
 # Yazılar: en yeni en üstte. "tarih" sıralama ve sitemap için kullanılır.
 POSTS = [
     {
+        "slug": "nerede-kamp-yapilir-nerede-yasak",
+        "file": "15-nerede-kamp-yapilir.md",
+        "title": "Nerede Kamp Yapılır, Nerede Yasak?",
+        "card_title": "Nerede Kamp Yapılır, Nerede Yasak?",
+        "seo_title": "Nerede Kamp Yapılır? Orman Yasakları, Serbest Kamp ve Karavan Kuralları (2026 Rehberi)",
+        "meta": "Türkiye'de nerede kamp yapmak serbest, nerede yasak? Orman yasakları, cezalar, milli parklarda kamp ve karavanla konaklama kuralları; kampa çıkmadan önce kontrol listesi.",
+        "summary": "Orman yasakları, cezalar, milli parklarda kamp ve karavanla konaklama kuralları; kampa çıkmadan önce kontrol listesi.",
+        "cats": ["rehberler"],
+        "image": "ates-kazani.jpg",
+        "date": "2026-12-09",
+    },
+    {
         "slug": "kampciya-hediye-rehberi",
         "file": "13-kampciya-hediye-rehberi.md",
         "title": "Kampçıya Yılbaşı Hediyesi: Ne Alınır?",
