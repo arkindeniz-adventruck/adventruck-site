@@ -27,6 +27,8 @@ Yokuşa çapraz girmek aracın ağırlık merkezini yana kaydırır ve devrilme 
 
 Zemin yumuşadıkça lastik basıncını biraz düşürmek, lastiğin yere değen yüzeyini büyütür ve çekişi belirgin şekilde artırır. Ne kadar indireceğinizi [arazide lastik basıncı rehberimizde](/yazi/arazide-lastik-basinci/) anlattık.
 
+<img src="/img/kumda-surus.jpg" alt="Römorklu Hilux göl kıyısındaki kumlu toprak yolda, havadan görünüm" loading="lazy">
+
 ## 7. Bilmediğiniz suya girmeyin
 
 Suyun derinliğini ve zeminini görmeden geçmeyin; mümkünse önce yürüyerek ya da bir sopayla kontrol edin. Aracınızın su geçiş derinliğini kılavuzdan öğrenin. Şnorkel yoksa bu sınırın çok altında kalın.
@@ -34,6 +36,8 @@ Suyun derinliğini ve zeminini görmeden geçmeyin; mümkünse önce yürüyerek
 ## 8. Asla tek araç gitmeyin
 
 Saplandığınızda sizi çekecek ikinci bir araç, arazideki en iyi güvenlik ekipmanıdır. Önünüzdeki araçla aranızda mesafe bırakın; o saplanırsa siz de aynı yere girmeyin.
+
+<img src="/img/orman-yolu-konvoy.jpg" alt="Orman yolunda konvoy halinde ilerleyen Land Cruiser karavan, Hilux ve kamyon" loading="lazy">
 
 ## 9. Yönlendirici (spotter) kullanın
 

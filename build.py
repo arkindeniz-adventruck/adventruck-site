@@ -62,7 +62,7 @@ POSTS = [
         "meta": 'Toprak yol, çamur, kum ve kar için lastik havası kaç bar/psi olmalı? Arazide lastik indirmenin faydaları, sınırları ve dikkat edilmesi gerekenler.',
         "summary": 'Toprak yol, çamur, kum ve kar için lastik basıncı tablosu; indirme yöntemi, sınırlar ve asfalta dönmeden önce yapılması gerekenler.',
         "cats": ["rehberler"],
-        "image": "evo-yakin.jpg",
+        "image": "lastik-camur.jpg",
         "date": "2026-12-09",
     },
     {
@@ -74,7 +74,7 @@ POSTS = [
         "meta": '4x4 aracınızla ilk kez araziye mi çıkıyorsunuz? Yavaş sürüşten 4L kullanımına, eğimden suya kadar yeni başlayanlar için 10 temel kural.',
         "summary": '4L kullanımından eğim ve su geçişine, kurtarma setinden doğaya saygıya: 4x4 ile ilk kez araziye çıkacaklar için 10 temel kural.',
         "cats": ["rehberler"],
-        "image": "arb-demo-hilux.jpg",
+        "image": "konvoy-yayla.jpg",
         "date": "2026-12-09",
     },
     {
@@ -86,7 +86,7 @@ POSTS = [
         "meta": 'Araç üstü çadır almadan önce bilmeniz gerekenler: kurulum süresi, konfor, ağırlık, otopark yüksekliği ve maliyet. Yer çadırıyla karşılaştırma.',
         "summary": 'Kurulum, konfor, ağırlık, otopark yüksekliği ve maliyet açısından karşılaştırma; ARB Esperance V2 ile kendi deneyimimiz.',
         "cats": ["rehberler"],
-        "image": "arb-demo-kamp-gunduz.jpg",
+        "image": "sisli-kamp.jpg",
         "date": "2026-12-09",
     },
     {
@@ -98,7 +98,7 @@ POSTS = [
         "meta": 'Araçla kampa çıkarken neleri almalı? Barınma, mutfak, enerji, su, kurtarma ve güvenlik başlıklarında araçla kamp malzeme listesi.',
         "summary": 'Barınma, mutfak, enerji, su, kurtarma ve güvenlik başlıklarında araçla kamp malzeme listesi ve paketleme ipuçları.',
         "cats": ["rehberler"],
-        "image": "kamp-alani.jpg",
+        "image": "arb-touring-kamp.jpg",
         "date": "2026-12-09",
     },
     {
