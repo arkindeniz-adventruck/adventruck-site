@@ -15,6 +15,8 @@ import markdown
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "docs"
+import hashlib
+CSS_V = hashlib.md5((ROOT / "assets" / "style.css").read_bytes()).hexdigest()[:8]
 SITE_URL = "https://adventruck.com"
 SITE_NAME = "Adventruck"
 FORM_EMAIL = "adventruck@gmail.com"
@@ -224,7 +226,7 @@ def page(path, title, description, body, og_image="hero.jpg", jsonld=None, activ
 <link rel="icon" href="/img/favicon.png">
 <link rel="preconnect" href="https://fonts.bunny.net">
 <link rel="stylesheet" href="https://fonts.bunny.net/css?family=fraunces:600,700|work-sans:400,500,600&display=swap">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v={CSS_V}">
 {ld}
 </head>
 <body>
