@@ -28,7 +28,7 @@ h3{font-size:1.2rem}
 .site-header{background:var(--forest);color:#fff}
 .header-row{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:14px;padding-bottom:8px}
 .logo img{width:7rem;height:auto}
-nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px 26px;margin:0;padding:0}
+nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px 20px;margin:0;padding:0}
 nav a{color:#fff;text-decoration:none;font-size:.95rem;padding:4px 0;border-bottom:2px solid transparent}
 nav a:hover,nav a[aria-current=page]{border-color:var(--rust)}
 .menu-btn{display:none;background:none;border:1px solid #ffffff55;color:#fff;font:inherit;padding:6px 14px;border-radius:var(--radius);cursor:pointer}
