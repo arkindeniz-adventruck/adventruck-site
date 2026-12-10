@@ -39,3 +39,4 @@ Ironman 270 XL tente ve uyumlu yan duvar seçeneklerini Hüma Oto üzerinden inc
 
 <p><a class="btn" href="https://www.humaoto.com/urun/iawn270l045buxl-deltawing-270-sol-taraftan-x-large-tente" target="_blank" rel="noopener">Ürünü Hüma Oto'da İncele ↗</a></p>
 
+<figure><img src="/img/ironman-kapali.jpg" alt="Orman yolunda arkadan Hilux; tavandaki Ironman 270 XL tente kapalı ve kılıfında" loading="lazy"><figcaption>Tentenin kapalı hali: yolculukta tavan platformunda kılıfının içinde duruyor.</figcaption></figure>

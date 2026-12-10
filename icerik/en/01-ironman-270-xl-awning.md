@@ -28,3 +28,5 @@ We started with the standard model and improved the setup with the XL version an
 If you are in Türkiye, you can check the Ironman 270 XL awning and compatible side walls at Hüma Oto, who can also advise on fitting and product choice for your vehicle.
 
 <p><a class="btn" href="https://www.humaoto.com/urun/iawn270l045buxl-deltawing-270-sol-taraftan-x-large-tente" target="_blank" rel="noopener">View at Hüma Oto (Turkish store) ↗</a></p>
+
+<figure><img src="/img/ironman-kapali.jpg" alt="Hilux from behind on a forest track, with the Ironman 270 XL awning closed in its cover on the roof" loading="lazy"><figcaption>The awning closed: on the road it stays packed in its cover on the roof platform.</figcaption></figure>
