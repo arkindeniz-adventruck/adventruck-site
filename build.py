@@ -332,15 +332,45 @@ NAV_EN = [
 STR = {
     "tr": {"skip": "İçeriğe geç", "home_aria": "Adventruck ana sayfa", "menu": "Menü", "menu_aria": "Ana menü",
            "follow": "Yolda bizi takip edin:", "tagline": "Yola çıkmadan araştır, doğada iz bırakma.",
-           "explore": "Keşfet", "followh": "Takip et", "rights": "Tüm hakları saklıdır.",
+           "explore": "Keşfet", "followh": "Takip et", "rights": "Tüm hakları saklıdır.", "usage": "Sitedeki fotoğraf ve yazılar izinsiz kullanılamaz. İzin için",
            "privacy": "Gizlilik ve KVKK Aydınlatma Metni", "privacy_href": "/gizlilik/",
            "switch": "English", "switch_home": "/en/", "locale": "tr_TR", "read": "Yazıyı oku →"},
     "en": {"skip": "Skip to content", "home_aria": "Adventruck home", "menu": "Menu", "menu_aria": "Main menu",
            "follow": "Follow us on the road:", "tagline": "Research before you go, leave no trace.",
-           "explore": "Explore", "followh": "Follow", "rights": "All rights reserved.",
+           "explore": "Explore", "followh": "Follow", "rights": "All rights reserved.", "usage": "Photos and text on this site may not be used without permission. For permission:",
            "privacy": "Privacy notice (in Turkish)", "privacy_href": "/gizlilik/",
            "switch": "Türkçe", "switch_home": "/", "locale": "en_GB", "read": "Read more →"},
 }
+
+
+def stamp_copyright(folder):
+    """JPEG'lere yeniden sıkıştırmadan EXIF telif bilgisi yazar (APP1 segmentini değiştirir)."""
+    from PIL import Image as _I
+    ex = _I.Exif()
+    ex[0x013B] = "Adventruck"                                   # Artist
+    ex[0x8298] = f"© {date.today().year} Adventruck - adventruck.com. Izinsiz kullanilamaz / All rights reserved."  # Copyright
+    ex[0x010E] = "adventruck.com"                               # ImageDescription
+    payload = b"Exif\x00\x00" + ex.tobytes()
+    seg = b"\xff\xe1" + (len(payload) + 2).to_bytes(2, "big") + payload
+    for f in folder.glob("*.jpg"):
+        d = f.read_bytes()
+        if d[:2] != b"\xff\xd8":
+            continue
+        i, out = 2, bytearray(b"\xff\xd8")
+        while i + 4 <= len(d) and d[i] == 0xFF and d[i + 1] not in (0xDA, 0xD9):
+            ln = int.from_bytes(d[i + 2:i + 4], "big")
+            segm = d[i:i + 2 + ln]
+            if not (d[i + 1] == 0xE1 and segm[4:10] == b"Exif\x00\x00"):
+                out += segm
+            i += 2 + ln
+        # APP0 (JFIF) varsa ondan sonra, yoksa başa ekle
+        rest = bytes(out[2:])
+        if rest[:2] == b"\xff\xe0":
+            l0 = 2 + int.from_bytes(rest[2:4], "big")
+            new = b"\xff\xd8" + rest[:l0] + seg + rest[l0:] + d[i:]
+        else:
+            new = b"\xff\xd8" + seg + rest + d[i:]
+        f.write_bytes(new)
 
 
 def page(path, title, description, body, og_image="hero.jpg", jsonld=None, active=None, lang="tr", alt=None):
@@ -437,7 +467,7 @@ def page(path, title, description, body, og_image="hero.jpg", jsonld=None, activ
     </div>
   </div>
   <div class="wrap footer-bottom">
-    <span>© {year} Adventruck. {L['rights']}</span>
+    <span>© {year} Adventruck. {L['rights']} {L['usage']} <a href="mailto:adventruck@gmail.com">adventruck@gmail.com</a></span>
     <a href="{L['privacy_href']}">{L['privacy']}</a>
   </div>
 </footer>
@@ -487,6 +517,7 @@ def build():
     shutil.copy(ROOT / "assets" / "style.css", OUT / "style.css")
     if (ROOT / "assets" / "img").exists():
         shutil.copytree(ROOT / "assets" / "img", OUT / "img", dirs_exist_ok=True)
+        stamp_copyright(OUT / "img")
 
     posts = sorted(POSTS, key=lambda p: p["date"], reverse=True)
     en_by_tr = {p["tr_slug"]: p for p in EN_POSTS}
