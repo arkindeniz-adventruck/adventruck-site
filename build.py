@@ -335,12 +335,12 @@ NAV_EN = [
 
 STR = {
     "tr": {"skip": "İçeriğe geç", "home_aria": "Adventruck ana sayfa", "menu": "Menü", "menu_aria": "Ana menü",
-           "follow": "Yolda bizi takip edin:", "tagline": "Yola çıkmadan araştır, doğada iz bırakma.",
+           "follow": "Yolda bizi takip edin:", "tagline": "Doğada yaşananlar doğada kalmasın.",
            "explore": "Keşfet", "followh": "Takip et", "rights": "Tüm hakları saklıdır.", "usage": "Sitedeki fotoğraf ve yazılar izinsiz kullanılamaz. İzin için",
            "privacy": "Gizlilik ve KVKK Aydınlatma Metni", "privacy_href": "/gizlilik/",
            "switch": "English", "switch_home": "/en/", "locale": "tr_TR", "read": "Yazıyı oku →"},
     "en": {"skip": "Skip to content", "home_aria": "Adventruck home", "menu": "Menu", "menu_aria": "Main menu",
-           "follow": "Follow us on the road:", "tagline": "Research before you go, leave no trace.",
+           "follow": "Follow us on the road:", "tagline": "What happens in nature shouldn't stay in nature.",
            "explore": "Explore", "followh": "Follow", "rights": "All rights reserved.", "usage": "Photos and text on this site may not be used without permission. For permission:",
            "privacy": "Privacy notice (in Turkish)", "privacy_href": "/gizlilik/",
            "switch": "Türkçe", "switch_home": "/", "locale": "en_GB", "read": "Read more →"},
