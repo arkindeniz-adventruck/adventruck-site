@@ -50,6 +50,18 @@ CATEGORIES = {
 # Yazılar: en yeni en üstte. "tarih" sıralama ve sitemap için kullanılır.
 POSTS = [
     {
+        "slug": "arb-swag-cadir",
+        "file": "19-arb-swag-cadir.md",
+        "title": "ARB Swag Çadır: Overlander'ların En Sevdiği Çadır",
+        "card_title": "ARB Swag Çadır: Overlander'ların En Sevdiği Çadır",
+        "seo_title": "Swag Çadır Nedir? ARB SkyDome Swag ve Kampet Deneyimimiz",
+        "meta": "Swag çadır nedir, adı nereden gelir? Kendi yatağıyla katlanan ARB SkyDome swag çadırı ARB kampetle nasıl kullandığımızı, ölçülerini ve kimlere uygun olduğunu anlattık.",
+        "summary": "Kendi süngerli yatağıyla katlanan, kampetin üzerinde ev yatağı konforu veren swag çadır: ne olduğu, adının hikâyesi ve ARB deneyimimiz.",
+        "cats": ["ekipman-deneyimleri"],
+        "image": "arb-swag-kampet.jpg",
+        "date": "2026-12-10",
+    },
+    {
         "slug": "sinekli-yaylasi-kar-kampi",
         "file": "16-sinekli-yaylasi-kar-kampi.md",
         "title": "Sinekli Yaylası'nda Kar Kampı: Karavanın Ayağını Kırdık",

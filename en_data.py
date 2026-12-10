@@ -28,6 +28,16 @@ EN_CATEGORIES = {
 
 EN_POSTS = [
     {
+        "slug": "arb-swag",
+        "tr_slug": "arb-swag-cadir",
+        "file": "en/19-arb-swag.md",
+        "title": "The ARB Swag: The Overlander's Favourite Tent",
+        "card_title": "The ARB Swag: The Overlander's Favourite Tent",
+        "seo_title": "What Is a Swag? Our ARB SkyDome Swag and Camp Stretcher Experience",
+        "meta": "What is a swag and where does the name come from? How we use the ARB SkyDome swag on an ARB camp stretcher, its sizes, and who it suits.",
+        "summary": "A tent that rolls up with its own foam mattress and sleeps like a home bed on a stretcher: what a swag is, where the name comes from, and our ARB experience.",
+    },
+    {
         "slug": "sinekli-plateau-snow-camp",
         "tr_slug": "sinekli-yaylasi-kar-kampi",
         "file": "en/16-sinekli-plateau-snow-camp.md",
