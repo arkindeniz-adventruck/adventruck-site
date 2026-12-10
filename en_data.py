@@ -1,12 +1,17 @@
 """İngilizce site verileri. Görsel, tarih ve kategoriler Türkçe karşılığından (tr_slug) alınır."""
 
 EN_CAT_SLUG = {
+    "kamp-ve-yol-hikayeleri": "stories",
     "rehberler": "guides",
     "ekipman-deneyimleri": "gear",
     "arac-ve-karavan": "vehicles",
 }
 
 EN_CATEGORIES = {
+    "kamp-ve-yol-hikayeleri": {
+        "title": "Camp & Road Stories",
+        "intro": "Where we've been, the camps we've set up and what happened on the way. Every story opens with a route card and ends with what we learned and the video.",
+    },
     "rehberler": {
         "title": "Guides",
         "intro": "From off-road driving to winter camping, tyre pressure to packing lists: what you need to know before you set off, based on our own experience.",
@@ -22,6 +27,36 @@ EN_CATEGORIES = {
 }
 
 EN_POSTS = [
+    {
+        "slug": "sinekli-plateau-snow-camp",
+        "tr_slug": "sinekli-yaylasi-kar-kampi",
+        "file": "en/16-sinekli-plateau-snow-camp.md",
+        "title": "Snow Camping on Sinekli Plateau: We Broke the Caravan's Leg",
+        "card_title": "Snow Camping on Sinekli Plateau: We Broke the Caravan's Leg",
+        "seo_title": "Sinekli Plateau Snow Camp, Bolu: Two Nights with a Trailer Caravan and Six 4x4s",
+        "meta": "Snow camping on Sinekli Plateau in Bolu, Türkiye, with six off-road vehicles and a sub-750 kg trailer caravan: route card, road conditions, chains, winching and lessons learned.",
+        "summary": "Two nights at 1,400 m with six vehicles and a trailer caravan: chains, winching, a frozen tap and a broken caravan leg.",
+    },
+    {
+        "slug": "papaz-bay-beach-camp",
+        "tr_slug": "papaz-koyu-deniz-kampi",
+        "file": "en/17-papaz-bay-beach-camp.md",
+        "title": "Papaz Bay, Urla: A Quiet Beach Camp on the Aegean",
+        "card_title": "Papaz Bay, Urla: A Quiet Beach Camp on the Aegean",
+        "seo_title": "Papaz Bay Camping, Urla (İzmir): 4x4 Beach Camp, Road Conditions and Tips",
+        "meta": "A 4x4 beach camp at Papaz Bay in Urla, İzmir: the track down to the bay, water and rubbish, when to go, surf casting and what we learned. Route card and video.",
+        "summary": "A rocky descent, a windy beach and a sea bream on the first cast: three days at Papaz Bay in April.",
+    },
+    {
+        "slug": "turnalik-plateau-snow-camp",
+        "tr_slug": "turnalik-yaylasi-kar-kampi",
+        "file": "en/18-turnalik-plateau-snow-camp.md",
+        "title": "It Took Us 10 Hours to Reach Turnalık Plateau",
+        "card_title": "It Took Us 10 Hours to Reach Turnalık Plateau",
+        "seo_title": "Turnalık Plateau Snow Camp, Akyazı: Nine 4x4s and a 10-Hour Fight Through the Snow",
+        "meta": "We needed 10 hours and nine off-road vehicles to reach Turnalık Plateau in Akyazı, Sakarya: route card, a wrong turn, winching and chains, and lessons learned.",
+        "summary": "A wrong turn, a winch remote that failed and untouched hard snow: nine vehicles, 10 hours to the plateau.",
+    },
     {
         "slug": "land-cruiser-79-bimobil-camper",
         "tr_slug": "toyota-land-cruiser-79-bimobil",

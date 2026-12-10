@@ -29,6 +29,10 @@ YOUTUBE = "https://www.youtube.com/@adventruck"
 INSTAGRAM = "https://www.instagram.com/adventruck/"
 
 CATEGORIES = {
+    "kamp-ve-yol-hikayeleri": {
+        "title": "Kamp ve Yol Hikâyeleri",
+        "intro": "Gittiğimiz yerler, kurduğumuz kamplar ve yolda başımıza gelenler. Her hikâyenin başında rota kartı, sonunda öğrendiklerimiz ve videosu var.",
+    },
     "rehberler": {
         "title": "Rehberler",
         "intro": "Arazide araç kullanımından kış kampına, lastik basıncından kamp malzeme listesine: yola çıkmadan önce bilmeniz gerekenleri kendi deneyimlerimizle anlattığımız rehberler.",
@@ -45,6 +49,42 @@ CATEGORIES = {
 
 # Yazılar: en yeni en üstte. "tarih" sıralama ve sitemap için kullanılır.
 POSTS = [
+    {
+        "slug": "sinekli-yaylasi-kar-kampi",
+        "file": "16-sinekli-yaylasi-kar-kampi.md",
+        "title": "Sinekli Yaylası'nda Kar Kampı: Karavanın Ayağını Kırdık",
+        "card_title": "Sinekli Yaylası'nda Kar Kampı: Karavanın Ayağını Kırdık",
+        "seo_title": "Bolu Sinekli Yaylası Kar Kampı: Çekme Karavan, Zincir ve 4x4 ile 2 Gece",
+        "meta": "Bolu Sinekli Yaylası'nda 6 arazi aracı ve 750 kg altı çekme karavanla kar kampı: rota kartı, yol durumu, zincir ve vinç deneyimi, öğrendiklerimiz ve video.",
+        "summary": "1.400 metrede 6 araç ve bir çekme karavanla iki gece: zincir, vinç, donan musluk ve kırılan karavan ayağı.",
+        "cats": ["kamp-ve-yol-hikayeleri"],
+        "image": "hikaye-sinekli-kapak.jpg",
+        "date": "2026-12-10",
+    },
+    {
+        "slug": "papaz-koyu-deniz-kampi",
+        "file": "17-papaz-koyu-deniz-kampi.md",
+        "title": "Urla Papaz Koyu: Ege'de Sakin Bir Deniz Kampı",
+        "card_title": "Urla Papaz Koyu: Ege'de Sakin Bir Deniz Kampı",
+        "seo_title": "Papaz Koyu Kamp Rehberi: Urla'da 4x4 ile Deniz Kampı, Yol Durumu ve İpuçları",
+        "meta": "İzmir Urla Papaz Koyu'nda 4x4 deniz kampı: koya iniş yolu, su ve çöp durumu, ne zaman gidilir, surf casting ve öğrendiklerimiz. Rota kartı ve video.",
+        "summary": "Taşlı bir iniş, rüzgârlı bir kumsal ve ilk atışta gelen kum çuprası: nisanda Papaz Koyu'nda üç gün.",
+        "cats": ["kamp-ve-yol-hikayeleri"],
+        "image": "hikaye-papaz-kapak.jpg",
+        "date": "2026-12-10",
+    },
+    {
+        "slug": "turnalik-yaylasi-kar-kampi",
+        "file": "18-turnalik-yaylasi-kar-kampi.md",
+        "title": "Turnalık Yaylası'na 10 Saatte Ulaştık",
+        "card_title": "Turnalık Yaylası'na 10 Saatte Ulaştık",
+        "seo_title": "Akyazı Turnalık Yaylası Kar Kampı: 9 Araçla 10 Saatlik 4x4 Mücadele",
+        "meta": "Sakarya Akyazı Turnalık Yaylası'na karlı yollarda 9 arazi aracıyla 10 saatte ulaştık: rota kartı, yanlış sapak, vinç ve zincir deneyimi, öğrendiklerimiz ve video.",
+        "summary": "Yanlış bir sapak, çalışmayan bir vinç kumandası ve el değmemiş sert kar: 9 araçla yaylaya 10 saatte vardık.",
+        "cats": ["kamp-ve-yol-hikayeleri"],
+        "image": "hikaye-turnalik-kapak.jpg",
+        "date": "2026-12-10",
+    },
     {
         "slug": "nerede-kamp-yapilir-nerede-yasak",
         "file": "15-nerede-kamp-yapilir.md",
@@ -244,6 +284,7 @@ ICON_EXT = '<svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12"><
 NAV = [
     ("/", "Ana Sayfa"),
     ("/hakkimizda/", "Adventruck Kimdir?"),
+    ("/kategori/kamp-ve-yol-hikayeleri/", "Kamp ve Yol Hikâyeleri"),
     ("/kategori/ekipman-deneyimleri/", "Ekipman Deneyimleri"),
     ("/kategori/arac-ve-karavan/", "Araç ve Karavan"),
     ("/kategori/rehberler/", "Rehberler"),
@@ -254,6 +295,7 @@ NAV = [
 NAV_EN = [
     ("/en/", "Home"),
     ("/en/about/", "About Us"),
+    ("/en/category/stories/", "Camp & Road Stories"),
     ("/en/category/gear/", "Gear Reviews"),
     ("/en/category/vehicles/", "Vehicles & Campers"),
     ("/en/category/guides/", "Guides"),
@@ -425,7 +467,8 @@ def build():
   <div class="wrap">
     <p class="eyebrow">Nereden başlamalı?</p>
     <h2>Merak ettiğin yerden başla.</h2>
-    <div class="grid three">
+    <div class="grid four">
+      <a class="tile" href="/kategori/kamp-ve-yol-hikayeleri/">{img('hikaye-papaz-kapak.jpg', 'Papaz Koyu kumsalında kurulmuş kamp, havadan görünüm')}<span><strong>Kamp ve Yol Hikâyeleri</strong><em>Gittiğimiz yerler ve yolda yaşadıklarımız →</em></span></a>
       <a class="tile" href="/kategori/ekipman-deneyimleri/">{img('kategori-ekipman.jpg', 'Kamp alanında kurulu tente ve araçlar')}<span><strong>Ekipman Deneyimleri</strong><em>Kullandığımız ürünler ve gerçek kullanım notlarımız →</em></span></a>
       <a class="tile" href="/kategori/arac-ve-karavan/">{img('kategori-arac.jpg', 'Kamp alanında karavan ve Adventruck soğutucusu')}<span><strong>Araç ve Karavan</strong><em>Hilux'ımız ve incelediğimiz karavanlar →</em></span></a>
       <a class="tile" href="/kategori/rehberler/">{img('karli-kamp.jpg', 'Karlı ormanda kamp')}<span><strong>Rehberler</strong><em>Arazi sürüşü, lastik basıncı, kış kampı ve daha fazlası →</em></span></a>
@@ -580,7 +623,8 @@ def build_en(tr_posts):
   <div class="wrap">
     <p class="eyebrow">Where to start?</p>
     <h2>Start wherever you're curious.</h2>
-    <div class="grid three">
+    <div class="grid four">
+      <a class="tile" href="/en/category/stories/">{img('hikaye-papaz-kapak.jpg', 'Aerial view of a camp on the beach at Papaz Bay')}<span><strong>Camp & Road Stories</strong><em>Where we've been and what happened on the way →</em></span></a>
       <a class="tile" href="/en/category/gear/">{img('kategori-ekipman.jpg', 'Awning and vehicles at a campsite')}<span><strong>Gear Reviews</strong><em>The kit we use and what we learned in the field →</em></span></a>
       <a class="tile" href="/en/category/vehicles/">{img('kategori-arac.jpg', 'Camper and Adventruck cooler at a campsite')}<span><strong>Vehicles & Campers</strong><em>Our Hilux and the rigs we've reviewed →</em></span></a>
       <a class="tile" href="/en/category/guides/">{img('karli-kamp.jpg', 'Camping in a snowy forest')}<span><strong>Guides</strong><em>Off-road driving, tyre pressure, winter camping and more →</em></span></a>
