@@ -87,7 +87,8 @@ nav a:hover,nav a[aria-current=page]{border-color:var(--rust)}
 /* Post */
 .post-head{padding-top:40px}
 .back{display:inline-block;margin-bottom:22px;font-size:.95rem}
-.post-cover{margin:28px auto 8px;max-width:calc(54rem + 2*clamp(24px,3vw,56px))}
+.post-cover{margin:28px auto 8px;max-width:calc(48rem + 2*clamp(24px,3vw,56px))}
+@media (min-width:1440px){.post-cover{max-width:calc(52rem + 2*clamp(24px,3vw,56px))}}
 .post-cover img{width:100%;border-radius:var(--radius);max-height:560px;object-fit:cover}
 .prose{padding-bottom:64px;font-size:1.06rem}
 .prose h2{margin-top:1.8em;font-size:1.6rem}
