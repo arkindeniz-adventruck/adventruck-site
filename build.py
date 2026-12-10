@@ -94,7 +94,7 @@ POSTS = [
         "meta": "İzmir Urla Papaz Koyu'nda 4x4 deniz kampı: koya iniş yolu, su ve çöp durumu, ne zaman gidilir, surf casting ve öğrendiklerimiz. Rota kartı ve video.",
         "summary": "Taşlı bir iniş, rüzgârlı bir kumsal ve ilk atışta gelen kum çuprası: nisanda Papaz Koyu'nda üç gün.",
         "cats": ["kamp-ve-yol-hikayeleri"],
-        "image": "hikaye-papaz-kapak.jpg",
+        "image": "hikaye-papaz-kapak2.jpg",
         "date": "2026-12-10",
     },
     {
@@ -492,7 +492,7 @@ def build():
     <p class="eyebrow">Nereden başlamalı?</p>
     <h2>Merak ettiğin yerden başla.</h2>
     <div class="grid four">
-      <a class="tile" href="/kategori/kamp-ve-yol-hikayeleri/">{img('hikaye-papaz-kapak.jpg', 'Papaz Koyu kumsalında kurulmuş kamp, havadan görünüm')}<span><strong>Kamp ve Yol Hikâyeleri</strong><em>Gittiğimiz yerler ve yolda yaşadıklarımız →</em></span></a>
+      <a class="tile" href="/kategori/kamp-ve-yol-hikayeleri/">{img('hikaye-papaz-kapak2.jpg', 'Papaz Koyu turkuaz suyu ve kumsaldaki kamp, havadan görünüm')}<span><strong>Kamp ve Yol Hikâyeleri</strong><em>Gittiğimiz yerler ve yolda yaşadıklarımız →</em></span></a>
       <a class="tile" href="/kategori/ekipman-deneyimleri/">{img('kategori-ekipman.jpg', 'Kamp alanında kurulu tente ve araçlar')}<span><strong>Ekipman Deneyimleri</strong><em>Kullandığımız ürünler ve gerçek kullanım notlarımız →</em></span></a>
       <a class="tile" href="/kategori/arac-ve-karavan/">{img('kategori-arac.jpg', 'Kamp alanında karavan ve Adventruck soğutucusu')}<span><strong>Araç ve Karavan</strong><em>Hilux'ımız ve incelediğimiz karavanlar →</em></span></a>
       <a class="tile" href="/kategori/rehberler/">{img('karli-kamp.jpg', 'Karlı ormanda kamp')}<span><strong>Rehberler</strong><em>Arazi sürüşü, lastik basıncı, kış kampı ve daha fazlası →</em></span></a>
@@ -648,7 +648,7 @@ def build_en(tr_posts):
     <p class="eyebrow">Where to start?</p>
     <h2>Start wherever you're curious.</h2>
     <div class="grid four">
-      <a class="tile" href="/en/category/stories/">{img('hikaye-papaz-kapak.jpg', 'Aerial view of a camp on the beach at Papaz Bay')}<span><strong>Camp & Road Stories</strong><em>Where we've been and what happened on the way →</em></span></a>
+      <a class="tile" href="/en/category/stories/">{img('hikaye-papaz-kapak2.jpg', 'Aerial view of Papaz Bay's turquoise water and the camp on the beach')}<span><strong>Camp & Road Stories</strong><em>Where we've been and what happened on the way →</em></span></a>
       <a class="tile" href="/en/category/gear/">{img('kategori-ekipman.jpg', 'Awning and vehicles at a campsite')}<span><strong>Gear Reviews</strong><em>The kit we use and what we learned in the field →</em></span></a>
       <a class="tile" href="/en/category/vehicles/">{img('kategori-arac.jpg', 'Camper and Adventruck cooler at a campsite')}<span><strong>Vehicles & Campers</strong><em>Our Hilux and the rigs we've reviewed →</em></span></a>
       <a class="tile" href="/en/category/guides/">{img('karli-kamp.jpg', 'Camping in a snowy forest')}<span><strong>Guides</strong><em>Off-road driving, tyre pressure, winter camping and more →</em></span></a>

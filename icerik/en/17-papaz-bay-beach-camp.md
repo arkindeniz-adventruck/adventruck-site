@@ -46,6 +46,11 @@ Kürşat lives in Urla and does surf casting: he casts bait more than a hundred 
 
 In the evening we sat around the fire as the sun set behind the bay. The next day, when the wind picked up, some of us moved in among the trees, where the vehicles blocked the wind. Our beach camp had turned into a forest camp.
 
+<figure>
+<img src="/img/hikaye-papaz-gunbatimi.jpg" alt="Papaz Bay at sunset between green hillsides, with camp vehicles on the beach and turquoise water" loading="lazy">
+<figcaption>Papaz Bay at sunset: our camp at the back of the beach, under the trees.</figcaption>
+</figure>
+
 ## Leaving the bay clean
 
 The real value of this place is its quiet. Friends told us that in summer, when the tour boats arrive, the bay gets very crowded and dirty. We saw none of that in April. If you're thinking of going, choose spring or autumn rather than midsummer.

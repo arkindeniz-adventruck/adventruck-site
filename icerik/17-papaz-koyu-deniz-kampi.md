@@ -47,6 +47,11 @@ Kürşat Urla'da yaşıyor ve surf casting yapıyor: dört metreyi aşan kamış
 
 Akşam ateşin başında oturduk, güneş koyun arkasında battı. Ertesi gün rüzgâr artınca bazılarımız ağaçların arasına, araçların rüzgârı kestiği bir yere taşındı. Deniz kampından orman kampına geçmiş olduk.
 
+<figure>
+<img src="/img/hikaye-papaz-gunbatimi.jpg" alt="Gün batımında yeşil yamaçların arasındaki Papaz Koyu, kumsalda kurulu kamp araçları ve turkuaz deniz" loading="lazy">
+<figcaption>Gün batarken Papaz Koyu: kamp kumsalın arkasında, ağaçların dibinde.</figcaption>
+</figure>
+
 ## Koyu temiz bırakmak
 
 Buranın değeri sessizliği. Arkadaşların anlattığına göre yazın tur tekneleri gelince koy çok kalabalıklaşıyor ve kirleniyor. Nisan ayında bunu hiç yaşamadık. Gitmeyi düşünüyorsanız yaz ortası yerine bahar ya da sonbaharı seçin.
