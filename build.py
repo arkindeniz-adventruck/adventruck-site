@@ -619,7 +619,7 @@ def build():
     en_urls = build_en(posts)
 
     # sitemap, robots, CNAME
-    urls = ["/", "/hakkimizda/", "/iletisim/", "/gizlilik/"] + [f"/kategori/{c}/" for c in CATEGORIES] + [f"/yazi/{p['slug']}/" for p in posts] + en_urls
+    urls = ["/", "/hakkimizda/", "/kamp-araci-agirlik-hesaplayici/", "/iletisim/", "/gizlilik/"] + [f"/kategori/{c}/" for c in CATEGORIES] + [f"/yazi/{p['slug']}/" for p in posts] + en_urls
     sm = "".join(f"<url><loc>{SITE_URL}{u}</loc></url>" for u in urls)
     (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>', encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
