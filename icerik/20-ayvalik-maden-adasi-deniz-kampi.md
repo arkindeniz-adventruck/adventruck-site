@@ -3,12 +3,12 @@ baslik: "Ayvalık Maden Adası: Rüzgârdan Kaçarken Bir Deniz Kampı"
 kategori: [Kamp ve Yol Hikâyeleri]
 ---
 
-Rotamız Biga'ydı ama kuzey rüzgârı planı değiştirdi. Güneye bakan bir koy aradık ve Ayvalık'ta, Maden Adası'nın karşısında bulduk. Bu kampa yeni bir de misafirimiz vardı: Çarpışan Türk'ün offroad çekme karavanı Cross.
+Rotamız Biga'ydı ama kuzey rüzgârı planı değiştirdi. Güneye bakan bir koy aradık ve Ayvalık'ta, Maden Adası'nın karşısındaki Ladik Plajı'nı bulduk. Bu kampa yeni bir de misafirimiz vardı: Çarpışan Türk'ün offroad çekme karavanı Cross.
 
 | Rota kartı | |
 | --- | --- |
 | Tarih | Haziran 2026, 2 gece |
-| Bölge | Balıkesir, Ayvalık, Maden Adası'nın karşısındaki kumsal |
+| Bölge | Balıkesir, Ayvalık, Maden Adası'nın karşısındaki Ladik Plajı |
 | Ekip | 5–6 araç: Hilux ve Cross çekme karavan, Raptor, Grand California, Hilux Invincible, Navara ve üzerinde pop-up camper |
 | Yol | İstanbul'dan Yalova feribotu, sonra Bursa–Balıkesir otoyolu ve İvrindi yolu. Kumsala giriş yumuşak kum; alçak araçlar ve karavanlar için dikkat ister. |
 | Hava | Sıcak ve güneşli. Üç gün boyunca kuzeydoğudan rüzgâr. |

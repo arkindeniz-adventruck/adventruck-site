@@ -2,12 +2,12 @@
 baslik: "Maden Island, Ayvalık: A Beach Camp While Dodging the Wind"
 ---
 
-Our plan was Biga, but the north wind changed it. We looked for a bay facing south and found one in Ayvalık, opposite Maden Island. We also had a new guest on this trip: the Cross, an off-road trailer caravan made by Çarpışan Türk.
+Our plan was Biga, but the north wind changed it. We looked for a bay facing south and found Ladik Beach in Ayvalık, opposite Maden Island. We also had a new guest on this trip: the Cross, an off-road trailer caravan made by Çarpışan Türk.
 
 | Route card | |
 | --- | --- |
 | Date | June 2026, 2 nights |
-| Area | Balıkesir, Ayvalık, the beach opposite Maden Island |
+| Area | Balıkesir, Ayvalık, Ladik Beach opposite Maden Island |
 | Crew | 5–6 vehicles: a Hilux with the Cross trailer caravan, a Raptor, a Grand California, a Hilux Invincible, and a Navara with a pop-up camper |
 | Road | Ferry from Istanbul to Yalova, then the Bursa–Balıkesir motorway and the İvrindi road. Soft sand on the way onto the beach; low vehicles and caravans need care. |
 | Weather | Hot and sunny. Wind from the north-east for all three days. |
