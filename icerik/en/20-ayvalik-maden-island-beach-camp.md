@@ -1,5 +1,5 @@
 ---
-baslik: "Maden Island, Ayvalık: A Beach Camp While Dodging the Wind"
+baslik: "Maden Island, Ayvalık: A Windy Beach Camp"
 ---
 
 Our plan was Biga, but the north wind changed it. We looked for a bay facing south and found Ladik Beach in Ayvalık, opposite Maden Island. We also had a new guest on this trip: the Cross, an off-road trailer caravan made by Çarpışan Türk.
@@ -12,6 +12,12 @@ Our plan was Biga, but the north wind changed it. We looked for a bay facing sou
 | Road | Ferry from Istanbul to Yalova, then the Bursa–Balıkesir motorway and the İvrindi road. Soft sand on the way onto the beach; low vehicles and caravans need care. |
 | Weather | Hot and sunny. Wind from the north-east for all three days. |
 | Campsite | A beach with flat ground behind it. No facilities, water or bins. |
+
+## Where does the name Maden Island come from?
+
+Büyük Maden Island sits right next to Cunda, between Cunda and Küçük Maden Island. It's an uninhabited island of about 3 km², less than 200 metres from Cunda. "Maden" means "mine" in Turkish, and the island takes its name from the old mine workings on it, long since abandoned. Some of its rocks still show the green traces of malachite, a copper mineral.
+
+Its old Greek name is Pyrgos, meaning "tower". The bay between Cunda and Maden Island also appears in the Kitab-ı Bahriye of the Ottoman navigator Piri Reis. He calls it the harbour of Pirgos and writes that it could easily shelter a hundred ships. It has also been suggested that the ancient city of Pordoselene, which paid tribute to Athens, stood on this island. But the archaeological evidence points more to Cunda.
 
 ## From Biga to Ayvalık
 
@@ -38,7 +44,7 @@ The night was a different story. Sarp, arriving late in his Navara, took a wrong
 
 ## Paddling to Maden Island
 
-On the second morning we pumped up our inflatable SUPs and paddled over to Maden Island. It took about half an hour. You can also walk across to the island from the opposite shore, and plenty of people come at weekends. There are no facilities on the island; it's completely natural. Unfortunately, the bottles, cans and jerry cans left by visitors were there too.
+On the second morning we pumped up our inflatable SUPs and paddled over to Maden Island. It took about half an hour. You can also wade across to the island through the shallows from the Cunda side, and plenty of people come at weekends. Don't underestimate the current, though: in summer 2025 a man died here trying to rescue a child who had been swept away. Take particular care if you cross with children. There are no facilities on the island; it's completely natural. Unfortunately, the bottles, cans and jerry cans left by visitors were there too.
 
 <figure>
 <img src="/img/hikaye-ayvalik-maden.jpg" alt="Someone swimming in a calm sea, with the shore of Maden Island and a cloudy sky behind" loading="lazy">

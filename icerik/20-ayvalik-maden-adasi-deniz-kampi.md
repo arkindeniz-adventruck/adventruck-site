@@ -1,5 +1,5 @@
 ---
-baslik: "Ayvalık Maden Adası: Rüzgârdan Kaçarken Bir Deniz Kampı"
+baslik: "Ayvalık Maden Adası: Rüzgârlı Bir Deniz Kampı"
 kategori: [Kamp ve Yol Hikâyeleri]
 ---
 
@@ -13,6 +13,12 @@ Rotamız Biga'ydı ama kuzey rüzgârı planı değiştirdi. Güneye bakan bir k
 | Yol | İstanbul'dan Yalova feribotu, sonra Bursa–Balıkesir otoyolu ve İvrindi yolu. Kumsala giriş yumuşak kum; alçak araçlar ve karavanlar için dikkat ister. |
 | Hava | Sıcak ve güneşli. Üç gün boyunca kuzeydoğudan rüzgâr. |
 | Kamp alanı | Kumsal ve arkasında düzlük. Tesis, su ve çöp kutusu yok. |
+
+## Maden Adası'nın adı nereden geliyor?
+
+Büyük Maden Adası, Cunda'nın hemen yanında, Cunda ile Küçük Maden Adası'nın arasında duran yaklaşık 3 km²'lik ıssız bir ada. Cunda'ya uzaklığı 200 metreden az. Adını, üzerindeki artık kullanılmayan eski maden ocaklarından alıyor. Bazı kayalarında hâlâ bakır minerali malakitin yeşil izleri görülüyor.
+
+Adanın eski Rumca adı Pirgos, yani "kule". Cunda ile Maden Adası arasındaki koy, Osmanlı denizcisi Piri Reis'in Kitab-ı Bahriye'sinde de geçiyor. Piri Reis buraya "Pirgoslu limanı" diyor ve limanın yüz gemiyi rahatça alabileceğini yazıyor. Antik çağda Atina'ya vergi ödeyen Pordoselene kentinin bu adada olabileceği de düşünülmüş. Ama arkeolojik bulgular kentin daha çok Cunda'da olduğunu gösteriyor.
 
 ## Biga'dan Ayvalık'a
 
@@ -39,7 +45,7 @@ Gece ise işler o kadar kolay değildi. Sarp, Navara'sıyla geç saatte gelirken
 
 ## Maden Adası'na kürekle
 
-İkinci sabah şişme SUP'larımızı hazırladık ve Maden Adası'na kürek çektik. Yaklaşık yarım saat sürdü. Adaya karşı kıyıdan yürüyerek de geçilebiliyor, hafta sonları gelen çok oluyor. Adada hiçbir tesis yok, her yer doğal. Ama gelenlerin bıraktığı şişeler, kutular ve bidonlar da maalesef oradaydı.
+İkinci sabah şişme SUP'larımızı hazırladık ve Maden Adası'na kürek çektik. Yaklaşık yarım saat sürdü. Cunda tarafından sığ suyun içinden yürüyerek de geçilebiliyor, hafta sonları gelen çok oluyor. Yalnız akıntıyı hafife almamak gerek: 2025 yazında burada akıntıya kapılan bir çocuğu kurtarmaya çalışan bir kişi hayatını kaybetti. Özellikle çocuklarla geçecekseniz dikkatli olun. Adada hiçbir tesis yok, her yer doğal. Ama gelenlerin bıraktığı şişeler, kutular ve bidonlar da maalesef oradaydı.
 
 <figure>
 <img src="/img/hikaye-ayvalik-maden.jpg" alt="Sakin denizde yüzen biri, arkada Maden Adası kıyısı ve bulutlu gökyüzü" loading="lazy">

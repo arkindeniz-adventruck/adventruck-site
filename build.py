@@ -52,8 +52,8 @@ POSTS = [
     {
         "slug": "ayvalik-maden-adasi-deniz-kampi",
         "file": "20-ayvalik-maden-adasi-deniz-kampi.md",
-        "title": "Ayvalık Maden Adası: Rüzgârdan Kaçarken Bir Deniz Kampı",
-        "card_title": "Ayvalık Maden Adası: Rüzgârdan Kaçarken Bir Deniz Kampı",
+        "title": "Ayvalık Maden Adası: Rüzgârlı Bir Deniz Kampı",
+        "card_title": "Ayvalık Maden Adası: Rüzgârlı Bir Deniz Kampı",
         "seo_title": "Ayvalık Ladik Plajı ve Maden Adası Deniz Kampı: Çekme Karavanla 2 Gece",
         "meta": "Ayvalık'ta Maden Adası'nın karşısındaki Ladik Plajı'nda 4x4 ve çekme karavanla deniz kampı: rota kartı, rüzgâra göre koy seçimi, kumsala giriş, SUP ile adaya geçiş ve öğrendiklerimiz.",
         "summary": "Kuzey rüzgârından kaçıp Ayvalık'ta güneye bakan bir koya kurulduk: kumsalda karavan, SUP ile Maden Adası ve denizin içinde gölgelik.",
