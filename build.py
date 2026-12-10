@@ -54,7 +54,7 @@ POSTS = [
         "file": "21-borka-pro-offroad-romork.md",
         "title": "Borka Pro: Karavan Yerine Offroad Kamp Römorku",
         "card_title": "Borka Pro: Karavan Yerine Offroad Kamp Römorku",
-        "seo_title": "ÇARPIŞANTÜRK Borka Pro İnceleme: Bağımsız Süspansiyonlu Offroad Kamp Römorku",
+        "seo_title": "ÇARPIŞANTÜRK Borka Pro İnceleme: Offroad Kamp Römorku",
         "meta": "ÇARPIŞANTÜRK Borka Pro offroad kamp römorkunu Ayvalık Badavut'ta deniz kampında denedik: bağımsız süspansiyon, arka mutfak, araç üstü çadır, buzdolabı, su ve enerji sistemi, kimler için uygun.",
         "summary": "Ayvalık Badavut'ta ÇARPIŞANTÜRK'ün bağımsız süspansiyonlu offroad kamp römorkunu denedik: mutfağı, çadırı, yük bölmesi ve kimler için biçilmiş kaftan olduğu.",
         "cats": ["arac-ve-karavan"],
@@ -66,7 +66,7 @@ POSTS = [
         "file": "20-ayvalik-maden-adasi-deniz-kampi.md",
         "title": "Ayvalık Maden Adası: Rüzgârlı Bir Deniz Kampı",
         "card_title": "Ayvalık Maden Adası: Rüzgârlı Bir Deniz Kampı",
-        "seo_title": "Ayvalık Ladik Plajı ve Maden Adası Deniz Kampı: Çekme Karavanla 2 Gece",
+        "seo_title": "Ayvalık Maden Adası Deniz Kampı: Ladik Plajı",
         "meta": "Ayvalık'ta Maden Adası'nın karşısındaki Ladik Plajı'nda 4x4 ve çekme karavanla deniz kampı: rota kartı, rüzgâra göre koy seçimi, kumsala giriş, SUP ile adaya geçiş ve öğrendiklerimiz.",
         "summary": "Kuzey rüzgârından kaçıp Ayvalık'ta güneye bakan bir koya kurulduk: kumsalda karavan, SUP ile Maden Adası ve denizin içinde gölgelik.",
         "cats": ["kamp-ve-yol-hikayeleri"],
@@ -78,7 +78,7 @@ POSTS = [
         "file": "19-arb-swag-cadir.md",
         "title": "ARB Swag Çadır: Overlander'ların En Sevdiği Çadır",
         "card_title": "ARB Swag Çadır: Overlander'ların En Sevdiği Çadır",
-        "seo_title": "Swag Çadır Nedir? ARB SkyDome Swag ve Kampet Deneyimimiz",
+        "seo_title": "Swag Çadır Nedir? ARB SkyDome Swag Deneyimimiz",
         "meta": "Swag çadır nedir, adı nereden gelir? Kendi yatağıyla katlanan ARB SkyDome swag çadırı ARB kampetle nasıl kullandığımızı, ölçülerini ve kimlere uygun olduğunu anlattık.",
         "summary": "Kendi süngerli yatağıyla katlanan, kampetin üzerinde ev yatağı konforu veren swag çadır: ne olduğu, adının hikâyesi ve ARB deneyimimiz.",
         "cats": ["ekipman-deneyimleri"],
@@ -90,7 +90,7 @@ POSTS = [
         "file": "16-sinekli-yaylasi-kar-kampi.md",
         "title": "Sinekli Yaylası'nda Kar Kampı: Karavanın Ayağını Kırdık",
         "card_title": "Sinekli Yaylası'nda Kar Kampı: Karavanın Ayağını Kırdık",
-        "seo_title": "Bolu Sinekli Yaylası Kar Kampı: Çekme Karavan, Zincir ve 4x4 ile 2 Gece",
+        "seo_title": "Sinekli Yaylası Kar Kampı: Karavan ve 4x4 ile 2 Gece",
         "meta": "Bolu Sinekli Yaylası'nda 6 arazi aracı ve 750 kg altı çekme karavanla kar kampı: rota kartı, yol durumu, zincir ve vinç deneyimi, öğrendiklerimiz ve video.",
         "summary": "1.400 metrede 6 araç ve bir çekme karavanla iki gece: zincir, vinç, donan musluk ve kırılan karavan ayağı.",
         "cats": ["kamp-ve-yol-hikayeleri"],
@@ -102,7 +102,7 @@ POSTS = [
         "file": "17-papaz-koyu-deniz-kampi.md",
         "title": "Urla Papaz Koyu: Ege'de Sakin Bir Deniz Kampı",
         "card_title": "Urla Papaz Koyu: Ege'de Sakin Bir Deniz Kampı",
-        "seo_title": "Papaz Koyu Kamp Rehberi: Urla'da 4x4 ile Deniz Kampı, Yol Durumu ve İpuçları",
+        "seo_title": "Papaz Koyu Kamp Rehberi: Urla'da 4x4 ile Deniz Kampı",
         "meta": "İzmir Urla Papaz Koyu'nda 4x4 deniz kampı: koya iniş yolu, su ve çöp durumu, ne zaman gidilir, surf casting ve öğrendiklerimiz. Rota kartı ve video.",
         "summary": "Taşlı bir iniş, rüzgârlı bir kumsal ve ilk atışta gelen kum çuprası: nisanda Papaz Koyu'nda üç gün.",
         "cats": ["kamp-ve-yol-hikayeleri"],
@@ -114,7 +114,7 @@ POSTS = [
         "file": "18-turnalik-yaylasi-kar-kampi.md",
         "title": "Turnalık Yaylası'na 10 Saatte Ulaştık",
         "card_title": "Turnalık Yaylası'na 10 Saatte Ulaştık",
-        "seo_title": "Akyazı Turnalık Yaylası Kar Kampı: 9 Araçla 10 Saatlik 4x4 Mücadele",
+        "seo_title": "Turnalık Yaylası Kar Kampı: 9 Araçla 4x4 Mücadele",
         "meta": "Sakarya Akyazı Turnalık Yaylası'na karlı yollarda 9 arazi aracıyla 10 saatte ulaştık: rota kartı, yanlış sapak, vinç ve zincir deneyimi, öğrendiklerimiz ve video.",
         "summary": "Yanlış bir sapak, çalışmayan bir vinç kumandası ve el değmemiş sert kar: 9 araçla yaylaya 10 saatte vardık.",
         "cats": ["kamp-ve-yol-hikayeleri"],
@@ -126,7 +126,7 @@ POSTS = [
         "file": "15-nerede-kamp-yapilir.md",
         "title": "Nerede Kamp Yapılır, Nerede Yasak?",
         "card_title": "Nerede Kamp Yapılır, Nerede Yasak?",
-        "seo_title": "Nerede Kamp Yapılır? Orman Yasakları, Serbest Kamp ve Karavan Kuralları (2026 Rehberi)",
+        "seo_title": "Nerede Kamp Yapılır? Kamp Yasakları ve Kurallar 2026",
         "meta": "Türkiye'de nerede kamp yapmak serbest, nerede yasak? Orman yasakları, cezalar, milli parklarda kamp ve karavanla konaklama kuralları; kampa çıkmadan önce kontrol listesi.",
         "summary": "Orman yasakları, cezalar, milli parklarda kamp ve karavanla konaklama kuralları; kampa çıkmadan önce kontrol listesi.",
         "cats": ["rehberler"],
@@ -138,7 +138,7 @@ POSTS = [
         "file": "13-kampciya-hediye-rehberi.md",
         "title": "Kampçıya Yılbaşı Hediyesi: Ne Alınır?",
         "card_title": "Kampçıya Yılbaşı Hediyesi: Ne Alınır?",
-        "seo_title": "Kampçıya Hediye: Yılbaşı İçin Kamp ve Off-Road Hediye Fikirleri (2026)",
+        "seo_title": "Kampçıya Hediye: Yılbaşı İçin Kamp Hediyeleri 2026",
         "meta": "Kamp ve araçla doğa tutkunlarına yılbaşı hediyesi mi arıyorsunuz? Küçük, orta ve büyük bütçe için kendi kullandığımız ekipmanlardan derlediğimiz kamp hediye rehberi.",
         "summary": "Küçük, orta ve büyük bütçe için kendi kullandığımız ekipmanlardan derlediğimiz kamp ve off-road hediye fikirleri.",
         "cats": ["rehberler", "ekipman-deneyimleri"],
@@ -150,7 +150,7 @@ POSTS = [
         "file": "09-kis-kampi-malzemeleri.md",
         "title": 'Kış Kampı: Hangi Ekipmanlar Gerekir, Nelere Dikkat Edilmeli?',
         "card_title": 'Kış Kampı: Hangi Ekipmanlar Gerekir, Nelere Dikkat Edilmeli?',
-        "seo_title": 'Kış Kampı Malzemeleri ve Güvenlik Rehberi: Karda Araçla Kamp',
+        "seo_title": "Kış Kampı Malzemeleri ve Karda Araçla Kamp Rehberi",
         "meta": 'Kış kampında hangi uyku tulumu, mat ve ısıtma seçenekleri kullanılır? Karbonmonoksit, yoğuşma ve araç hazırlığı dahil kış kampı rehberi.',
         "summary": 'Uyku tulumu ve mattan karbonmonoksit güvenliğine, yoğuşmadan araç hazırlığına kadar kış kampında bilmeniz gerekenler.',
         "cats": ["rehberler"],
@@ -162,7 +162,7 @@ POSTS = [
         "file": "07-arazide-lastik-basinci.md",
         "title": 'Arazide Lastik Havası: Ne Kadar İndirilir, Nasıl Geri Basılır?',
         "card_title": 'Arazide Lastik Havası: Ne Kadar İndirilir, Nasıl Geri Basılır?',
-        "seo_title": 'Arazide Lastik Basıncı Kaç Olmalı? Off-Road Lastik Havası Rehberi',
+        "seo_title": "Arazide Lastik Basıncı Kaç Olmalı? Off-Road Rehberi",
         "meta": 'Toprak yol, çamur, kum ve kar için lastik havası kaç bar/psi olmalı? Arazide lastik indirmenin faydaları, sınırları ve dikkat edilmesi gerekenler.',
         "summary": 'Toprak yol, çamur, kum ve kar için lastik basıncı tablosu; indirme yöntemi, sınırlar ve asfalta dönmeden önce yapılması gerekenler.',
         "cats": ["rehberler"],
@@ -174,7 +174,7 @@ POSTS = [
         "file": "06-arazide-arac-kullanimi.md",
         "title": 'Arazide Araç Kullanımı: Yeni Başlayanlar İçin 10 Temel Kural',
         "card_title": 'Arazide Araç Kullanımı: Yeni Başlayanlar İçin 10 Temel Kural',
-        "seo_title": 'Off-Road Nasıl Yapılır? Arazide Araç Kullanımı İçin 10 Temel Kural',
+        "seo_title": "Off-Road Nasıl Yapılır? Arazide Sürüşün 10 Kuralı",
         "meta": '4x4 aracınızla ilk kez araziye mi çıkıyorsunuz? Yavaş sürüşten 4L kullanımına, eğimden suya kadar yeni başlayanlar için 10 temel kural.',
         "summary": '4L kullanımından eğim ve su geçişine, kurtarma setinden doğaya saygıya: 4x4 ile ilk kez araziye çıkacaklar için 10 temel kural.',
         "cats": ["rehberler"],
@@ -186,7 +186,7 @@ POSTS = [
         "file": "10-arac-ustu-cadir-mi-yer-cadiri-mi.md",
         "title": 'Araç Üstü Çadır mı, Yer Çadırı mı?',
         "card_title": 'Araç Üstü Çadır mı, Yer Çadırı mı?',
-        "seo_title": 'Araç Üstü Çadır mı Yer Çadırı mı? Avantajlar, Dezavantajlar ve Deneyimimiz',
+        "seo_title": "Araç Üstü Çadır mı Yer Çadırı mı? Artı ve Eksiler",
         "meta": 'Araç üstü çadır almadan önce bilmeniz gerekenler: kurulum süresi, konfor, ağırlık, otopark yüksekliği ve maliyet. Yer çadırıyla karşılaştırma.',
         "summary": 'Kurulum, konfor, ağırlık, otopark yüksekliği ve maliyet açısından karşılaştırma; ARB Esperance V2 ile kendi deneyimimiz.',
         "cats": ["rehberler"],
@@ -198,7 +198,7 @@ POSTS = [
         "file": "08-aracla-kamp-malzeme-listesi.md",
         "title": 'Araçla Kamp Malzeme Listesi',
         "card_title": 'Araçla Kamp Malzeme Listesi',
-        "seo_title": 'Araçla Kamp Malzeme Listesi: Yola Çıkmadan Önce Kontrol Edin',
+        "seo_title": "Araçla Kamp Malzeme Listesi: Eksiksiz Kontrol Listesi",
         "meta": 'Araçla kampa çıkarken neleri almalı? Barınma, mutfak, enerji, su, kurtarma ve güvenlik başlıklarında araçla kamp malzeme listesi.',
         "summary": 'Barınma, mutfak, enerji, su, kurtarma ve güvenlik başlıklarında araçla kamp malzeme listesi ve paketleme ipuçları.',
         "cats": ["rehberler"],
@@ -210,7 +210,7 @@ POSTS = [
         "file": "14-land-cruiser-79-bimobil.md",
         "title": "Toyota Land Cruiser 79 ve Bimobil: Türkiye'de Bir İlk",
         "card_title": "Toyota Land Cruiser 79 ve Bimobil: Türkiye'de Bir İlk",
-        "seo_title": "Toyota Land Cruiser 79 Bimobil Karavan İncelemesi: Land Cruiser Tarihi ve Türkiye'deki Tek Örnek",
+        "seo_title": "Land Cruiser 79 Bimobil Karavan İncelemesi",
         "meta": "Türkiye'de pek görülmeyen Toyota Land Cruiser 79'u Bimobil karavan kabiniyle inceledik: 1951'den bugüne Land Cruiser tarihi, 2.8 dizel otomatik 79'un özellikleri ve aracın Avrupa'ya ve Türkiye'ye nasıl geldiği.",
         "summary": "Özel ithalatla gelen, Euro 6 uyumlu 2.8 dizel otomatik Land Cruiser 79 ve üzerindeki Alman Bimobil kabini; 1951'den bugüne Land Cruiser'ın hikâyesiyle birlikte.",
         "cats": ["arac-ve-karavan"],
@@ -222,7 +222,7 @@ POSTS = [
         "file": "12-mitsubishi-pajero-onur.md",
         "title": "Onur'un Mitsubishi Pajero'su: Dakar Efsanesinden Expedisyon Kamp Aracına",
         "card_title": "Onur'un Mitsubishi Pajero'su: Dakar Efsanesinden Kamp Aracına",
-        "seo_title": "Mitsubishi Pajero 3.2 Expedisyon Kamp Aracı İncelemesi: Dakar'ın 12 Zaferi ve Donanımlar",
+        "seo_title": "Mitsubishi Pajero Expedisyon Kamp Aracı İncelemesi",
         "meta": "Dakar'ı 12 kez kazanan Mitsubishi Pajero'yu expedisyon kamp aracına dönüştüren Onur'un aracını inceledik: ARB çadır, Old Man Emu, vinç, Dometic ve özel saklama çözümleri.",
         "summary": "Dakar'ı 12 kez kazanmış bir efsane olan Pajero'yu, Onur'un ARB çadır, Old Man Emu yükseltme ve özel saklama çözümleriyle hazırladığı expedisyon kamp aracı üzerinden anlattık.",
         "cats": ["arac-ve-karavan"],
@@ -234,7 +234,7 @@ POSTS = [
         "file": "11-volkswagen-grand-california.md",
         "title": "Ekibimizin Locası: Volkswagen Grand California",
         "card_title": "Ekibimizin Locası: Volkswagen Grand California",
-        "seo_title": "Volkswagen Grand California 600 4MOTION: Bir Kampçının Gözünden Deneyimimiz",
+        "seo_title": "VW Grand California 600 4MOTION Kamp Deneyimi",
         "meta": "VW Grand California 600 4MOTION'ı kampçı gözüyle anlattık: yüksek kabin, hazır bekleyen ikinci yatak, 4x4, teknik özellikler ve tek eleştirimiz.",
         "summary": "Yüksek kabinin sağladığı ferahlık, sürgüyle açılan ikinci yatak, 4MOTION dört çeker ve teknik özellikleriyle Grand California 600'ü bir kampçının gözünden anlattık.",
         "cats": ["arac-ve-karavan"],
@@ -256,6 +256,7 @@ POSTS = [
         "slug": "evo-corse-dakar-super-zero",
         "file": "03-evo-corse-dakar-super-zero.md",
         "title": "Evo Corse Dakar Super Zero: Hilux'a İtalyan Dokunuşu",
+        "seo_title": "Evo Corse Dakar Super Zero Jant: Hilux Deneyimi",
         "card_title": "EVO Corse Dakar Super Zero: Hilux'ta Neden Bu Jantı Seçtik?",
         "summary": "Hilux'ımızda Dakar Super Zero tercihimizin nedenleri, jant başına 2.000 kg taşıma kapasitesi ve spacer kullanmadan geçtiğimiz yeni kurulum.",
         "cats": ["ekipman-deneyimleri"],
@@ -266,6 +267,7 @@ POSTS = [
         "slug": "arb-base-rack-hilux",
         "file": "02-arb-base-rack.md",
         "title": "ARB BASE Rack: Hilux'un Tavanına Alüminyum Platform Montajı",
+        "seo_title": "ARB BASE Rack: Hilux'a Tavan Platformu Montajı",
         "card_title": "ARB BASE Rack: Hilux'un Tavanına Alüminyum Platform Montajı Yaptık",
         "summary": "ARB BASE Rack'in Hilux üzerindeki kurulumu, kamp ekipmanlarına sağladığı alan ve kullanım deneyimimiz.",
         "cats": ["ekipman-deneyimleri"],
@@ -276,6 +278,7 @@ POSTS = [
         "slug": "ironman-270-xl-tente",
         "file": "01-ironman-270-xl-tente.md",
         "title": "Ironman 270 XL Tente: Çok Büyük Bir Gölge Alanımız Var",
+        "seo_title": "Ironman 270 XL Tente İncelemesi",
         "card_title": "Ironman 270 XL Tente: Kampta Kullanım Deneyimimiz",
         "summary": "Standart modelden XL'a geçişimiz, yan duvarlarla değişen kamp alanımız ve 270 derece tentenin pikap kullanıcısına sağladığı avantaj.",
         "cats": ["ekipman-deneyimleri"],
@@ -286,6 +289,7 @@ POSTS = [
         "slug": "adventruck-hilux",
         "file": "04-adventruck-hilux.md",
         "title": "Adventruck Hilux: Yıllar İçinde Şekillenen Bir Kamp Aracı",
+        "seo_title": "Adventruck Hilux: Yıllar İçinde Şekillenen Kamp Aracı",
         "card_title": "Adventruck Hilux: Yıllar İçinde Şekillenen Bir Kamp Aracı",
         "summary": "Kasa kabini, süspansiyon, lastik ve jantlar, enerji ve su sistemi: Hilux'ımızı kamp aracına dönüştüren ekipmanlar.",
         "cats": ["arac-ve-karavan"],
@@ -389,10 +393,48 @@ def stamp_copyright(folder):
         f.write_bytes(new)
 
 
+IMG_SIZES = {}
+
+
+def make_variants(folder):
+    """Telefonlar için 800 px genişliğinde küçük kopyalar üretir (önbellekli)."""
+    from PIL import Image as _I
+    cache = ROOT / ".imgcache"
+    cache.mkdir(exist_ok=True)
+    for f in folder.glob("*.jpg"):
+        if f.stem.endswith("-800"):
+            continue
+        src = ROOT / "assets" / "img" / f.name
+        with _I.open(f) as im:
+            w, h = im.size
+        IMG_SIZES[f.name] = (w, h)
+        if w <= 1000:
+            continue
+        c = cache / f"{f.stem}-800.jpg"
+        if not c.exists() or (src.exists() and c.stat().st_mtime < src.stat().st_mtime):
+            with _I.open(f) as im:
+                im = im.convert("RGB")
+                im.thumbnail((800, 800 * h // w), _I.LANCZOS)
+                im.save(c, "JPEG", quality=78, optimize=True, progressive=True)
+        shutil.copy(c, folder / f"{f.stem}-800.jpg")
+
+
+def responsive(doc):
+    def rep(m):
+        tag, name = m.group(0), m.group(1)
+        if "srcset=" in tag or name not in IMG_SIZES or IMG_SIZES[name][0] <= 1000:
+            return tag
+        w = IMG_SIZES[name][0]
+        stem = name[:-4]
+        sizes = "100vw" if "hero-img" in tag else "(max-width: 900px) 100vw, 900px"
+        return tag.replace(f'src="/img/{name}"', f'src="/img/{name}" srcset="/img/{stem}-800.jpg 800w, /img/{name} {w}w" sizes="{sizes}"', 1)
+    return re.sub(r'<img [^>]*src="/img/([^"/]+\.jpg)"[^>]*>', rep, doc)
+
+
 def page(path, title, description, body, og_image="hero.jpg", jsonld=None, active=None, lang="tr", alt=None):
     L = STR[lang]
     navlist = NAV_EN if lang == "en" else NAV
-    full_title = title if title.endswith(SITE_NAME) else f"{title} | {SITE_NAME}"
+    full_title = title if (title.endswith(SITE_NAME) or len(title) + len(SITE_NAME) + 3 > 60) else f"{title} | {SITE_NAME}"
     def cur(h):
         return ' aria-current="page"' if h == active else ""
     nav = ""
@@ -496,7 +538,7 @@ document.querySelector('.menu-btn').addEventListener('click',function(){{var o=d
 """
     target = OUT / path.lstrip("/") / "index.html" if path.endswith("/") else OUT / path.lstrip("/")
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(doc, encoding="utf-8")
+    target.write_text(responsive(doc), encoding="utf-8")
 
 
 def post_url(p, lang="tr"):
@@ -533,6 +575,7 @@ def build():
     shutil.copy(ROOT / "assets" / "style.css", OUT / "style.css")
     if (ROOT / "assets" / "img").exists():
         shutil.copytree(ROOT / "assets" / "img", OUT / "img", dirs_exist_ok=True)
+        make_variants(OUT / "img")
         stamp_copyright(OUT / "img")
 
     posts = sorted(POSTS, key=lambda p: p["date"], reverse=True)
