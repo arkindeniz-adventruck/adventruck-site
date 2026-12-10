@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kendi Kamp Aracını Tasarla | Adventruck</title>
+<meta name="description" content="Pikap, SUV ya da kompakt 4x4 seç; arazi lastiği, yükseltme, şnorkel, tavan platformu, araç üstü çadır ve tente ekle, aracının nasıl değiştiğini gör.">
+<link rel="canonical" href="https://adventruck.com/kamp-araci-tasarla/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Adventruck">
+<meta property="og:title" content="Kendi Kamp Aracını Tasarla">
+<meta property="og:description" content="Pikap, SUV ya da kompakt 4x4 seç; arazi lastiği, yükseltme, şnorkel, tavan platformu, araç üstü çadır ve tente ekle, aracının nasıl değiştiğini gör.">
+<meta property="og:url" content="https://adventruck.com/kamp-araci-tasarla/">
+<meta property="og:image" content="https://adventruck.com/img/hero.jpg">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/favicon.png">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=fraunces:600,700|work-sans:400,500,600&display=swap">
+<link rel="stylesheet" href="/style.css?v=453989fd">
+
+</head>
+<body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="logo" href="/" aria-label="Adventruck ana sayfa"><img src="/img/logo.png" alt="Adventruck" width="120" height="78"></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menü</button>
+    <nav id="menu" aria-label="Ana menü"><ul><li><a href="/">Ana Sayfa</a></li><li><a href="/hakkimizda/">Adventruck Kimdir?</a></li><li><a href="/kategori/kamp-ve-yol-hikayeleri/">Kamp ve Yol Hikâyeleri</a></li><li><a href="/kategori/ekipman-deneyimleri/">Ekipman Deneyimleri</a></li><li><a href="/kategori/arac-ve-karavan/">Araç ve Karavan</a></li><li><a href="/kategori/rehberler/">Rehberler</a></li><li><a href="/iletisim/">İletişim</a></li></ul></nav>
+  </div>
+  <div class="wrap social-row">
+    <span>Yolda bizi takip edin:</span>
+    <a class="chip" href="https://www.youtube.com/@adventruck" target="_blank" rel="noopener">YouTube <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12"><path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+    <a class="chip" href="https://www.instagram.com/adventruck/" target="_blank" rel="noopener">Instagram <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12"><path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+    <a class="chip lang" href="/en/" hreflang="en">English</a>
+  </div>
+</header>
+<main id="icerik">
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow light">Kamp Aracını Tasarla</p>
+    <h1>Kendi kamp aracını tasarla</h1>
+    <p class="lead">Bir araç seç, ekipmanları tek tek ekle, aracın nasıl değiştiğini gör. Arazi lastiğinden araç üstü çadıra kadar her parçanın ne işe yaradığını ve araca kaç kilo eklediğini de burada görebilirsin.</p>
+  </div>
+</section>
+
+<section class="section cfg-section">
+  <div class="wrap cfg">
+    <div class="cfg-stage">
+      <div class="cfg-svg" id="cfgSvg" role="img" aria-label="Seçtiğin ekipmanlarla kamp aracının yandan çizimi"></div>
+      <div class="cfg-actions">
+        <button type="button" class="btn" id="campBtn" aria-pressed="false">⛺ Kamp modunu aç</button>
+        <button type="button" class="btn btn-ghost" id="pngBtn">Görseli indir</button>
+        <button type="button" class="btn btn-ghost" id="shareBtn">Tasarımın linkini kopyala</button>
+        <button type="button" class="btn btn-ghost" id="resetBtn">Sıfırla</button>
+      </div>
+      <p class="cfg-msg" id="cfgMsg" aria-live="polite"></p>
+      <div class="cfg-summary" id="cfgSummary"></div>
+    </div>
+
+    <form class="cfg-panel" id="cfgForm" onsubmit="return false">
+      <fieldset>
+        <legend>1. Aracını seç</legend>
+        <div class="cfg-vehicles" id="vehList"></div>
+      </fieldset>
+      <fieldset>
+        <legend>2. Rengini seç</legend>
+        <div class="cfg-colors" id="colorList"></div>
+      </fieldset>
+      <div id="equipGroups"></div>
+    </form>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap narrow prose">
+    <h2>Tasarlarken bilmen gerekenler</h2>
+    <ul>
+      <li><strong>Tavan yükü sınırı:</strong> Araçların çoğunda tavana yolda taşınabilecek yük (dinamik yük) 75–100 kg civarında. Tavan platformu, araç üstü çadır ve tente birlikte bu sınıra çok çabuk ulaşıyor. Kendi aracının değerini kullanım kılavuzundan kontrol et.</li>
+      <li><strong>Tadilat ve ruhsat:</strong> Türkiye'de yükseltme kiti, farklı ebatta lastik, ön tampon ve kabin gibi değişiklikler genellikle tadilat projesi ve ruhsata işletme gerektiriyor. Uygulatmadan önce yetkili bir firmaya danış.</li>
+      <li><strong>Ağırlık birikir:</strong> Her parça tek başına hafif görünür, ama toplamı yakıtı, frenlemeyi ve süspansiyonu etkiler. Gerçekten kullanacağın ekipmanla başla.</li>
+    </ul>
+    <p>Ağırlıklar ortalama değerler; marka ve modele göre değişir. Çizimler temsilidir.</p>
+  </div>
+</section>
+
+<style>
+.cfg{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(300px,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.cfg-stage{position:sticky;top:16px}
+.cfg-svg{background:#fff;border:1px solid #0000001a;border-radius:var(--radius);overflow:hidden}
+.cfg-svg svg{display:block;width:100%;height:auto}
+.cfg-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.btn-ghost{background:transparent;color:var(--forest);border-color:var(--forest)}
+.btn-ghost:hover{background:var(--forest);border-color:var(--forest);color:#fff}
+.cfg-msg{min-height:1.4em;margin:.6em 0 0;color:var(--rust-dark);font-size:.95rem}
+.cfg-summary{margin-top:6px;background:#fff;border:1px solid #0000001a;border-radius:var(--radius);padding:16px 18px}
+.cfg-summary h3{font-size:1.15rem;margin:0 0 .4em}
+.cfg-summary ul{margin:.3em 0 .6em;padding-left:1.1em}
+.cfg-summary .kg{display:flex;gap:18px;flex-wrap:wrap;font-weight:600;color:var(--forest)}
+.cfg-summary .warn{background:#fbe9dd;border-left:3px solid var(--rust);padding:8px 12px;margin:.6em 0 0;font-size:.95rem}
+.cfg-panel fieldset{border:0;margin:0 0 18px;padding:0}
+.cfg-panel legend{font-family:var(--serif);font-weight:700;font-size:1.15rem;color:var(--forest);margin-bottom:8px;padding:0}
+.cfg-vehicles{display:grid;gap:8px}
+.cfg-vehicles label{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid #0000001f;border-radius:var(--radius);padding:10px 12px;cursor:pointer}
+.cfg-vehicles label:has(input:checked){border-color:var(--rust);box-shadow:0 0 0 1px var(--rust)}
+.cfg-vehicles small,.cfg-item small{display:block;color:var(--muted);font-size:.85rem;line-height:1.4}
+.cfg-colors{display:flex;flex-wrap:wrap;gap:8px}
+.cfg-colors label{position:relative;cursor:pointer}
+.cfg-colors input{position:absolute;opacity:0}
+.cfg-colors span{display:block;width:34px;height:34px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #0000003a}
+.cfg-colors input:checked+span{box-shadow:0 0 0 3px var(--rust)}
+.cfg-colors input:focus-visible+span{outline:2px solid var(--forest);outline-offset:3px}
+.cfg-item{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #00000012}
+.cfg-item input{margin-top:5px;accent-color:var(--rust)}
+.cfg-item.disabled{opacity:.45}
+.cfg-item .kgtag{margin-left:auto;white-space:nowrap;color:var(--muted);font-size:.85rem;padding-left:8px}
+.cfg-item a{font-size:.85rem}
+.cfg-rims{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.cfg-rims label{font-size:.85rem;border:1px solid #00000026;border-radius:20px;padding:3px 10px;cursor:pointer;background:#fff}
+.cfg-rims label:has(input:checked){border-color:var(--rust);background:#fbe9dd}
+.cfg-rims input{position:absolute;opacity:0}
+@media (max-width:900px){.cfg{grid-template-columns:1fr;gap:14px}.cfg-stage{display:contents}.cfg-svg{position:sticky;top:0;z-index:5;order:0;box-shadow:0 6px 14px #0000001f}.cfg-panel{order:1}.cfg-actions{order:2;margin-top:0}.cfg-msg{order:3;margin:0}.cfg-summary{order:4}}
+</style>
+
+<script>
+(function(){
+const VEH = {
+  pickup:{name:"Çift kabin pikap",hint:"Hilux, Ranger, Navara, L200, D-Max tarzı",
+    w:[270,720], front:888, rear:112,
+    body:"M112,252 L112,322 Q112,340 130,340 L208,340 A62,62 0 0 1 332,340 L658,340 A62,62 0 0 1 782,340 L858,340 Q880,340 884,320 L888,292 Q888,272 868,266 L712,250 L640,168 Q634,160 622,160 L482,160 Q470,160 468,172 L462,252 Z",
+    win:["M704,248 L641,176 Q637,170 628,170 L562,170 L562,248 Z","M552,248 L552,170 L486,170 Q479,170 478,180 L474,248 Z"],
+    doors:[557,469], roof:[482,632], roofY:160, snork:"M752,306 L742,256 L674,172 L674,140",
+    light:[860,268], tail:[112,262], bed:true},
+  suv:{name:"Arazi SUV'u",hint:"Land Cruiser, Prado, Pajero, Defender tarzı",
+    w:[285,715], front:882, rear:128,
+    body:"M128,250 L128,322 Q128,340 146,340 L223,340 A62,62 0 0 1 347,340 L653,340 A62,62 0 0 1 777,340 L852,340 Q874,340 878,320 L882,290 Q882,270 862,264 L712,248 L650,166 Q644,158 632,158 L160,158 Q140,158 136,176 Z",
+    win:["M702,246 L648,176 Q644,170 636,170 L562,170 L562,246 Z","M552,246 L552,170 L420,170 L420,246 Z","M410,246 L410,170 L176,170 Q160,170 158,186 L156,246 Z"],
+    doors:[557,415], roof:[172,640], roofY:158, snork:"M748,302 L738,254 L672,168 L672,138",
+    light:[856,266], tail:[128,258], bed:false},
+  compact:{name:"Kompakt 4x4",hint:"Jimny, Niva tarzı",
+    w:[345,655], front:794, rear:228,
+    body:"M228,244 L228,322 Q228,340 246,340 L283,340 A62,62 0 0 1 407,340 L593,340 A62,62 0 0 1 717,340 L770,340 Q790,340 792,322 L794,282 Q794,264 776,260 L680,248 L640,160 Q636,150 624,150 L250,150 Q232,150 230,168 Z",
+    win:["M672,246 L636,166 L562,166 L562,246 Z","M552,246 L552,166 L430,166 L430,246 Z","M420,246 L420,166 L252,166 Q244,166 244,176 L242,246 Z"],
+    doors:[557,425], roof:[252,628], roofY:150, snork:"M714,302 L706,256 L670,168 L670,132",
+    light:[772,264], tail:[228,256], bed:false}
+};
+const COLORS = [["#f2f2ef","Beyaz"],["#b9bcbf","Gri"],["#2b2d2f","Siyah"],["#c9b48a","Kum"],["#5b6b4a","Haki"],["#2f4f74","Mavi"],["#8f2d23","Kırmızı"]];
+const EQ = [
+  {g:"Lastik ve süspansiyon", items:[
+    {id:"tyre",name:"Arazi lastiği (AT/MT)",kg:20,roof:0,desc:"Daha büyük ve dişli lastik; çamurda, taşta ve karda tutunmayı artırır.",link:["/yazi/arazide-lastik-basinci/","Arazide lastik basıncı"],rims:true},
+    {id:"lift",name:"Yükseltme kiti",kg:15,roof:0,desc:"Aracı 5 cm civarı yükseltir; yerden yükseklik ve geçiş açıları artar."},
+    {id:"slider",name:"Marşpiyel koruma (rock slider)",kg:30,roof:0,desc:"Kapı altlarını kayaya ve tümseğe karşı korur, basamak olarak da kullanılır."}]},
+  {g:"Ön donanım", items:[
+    {id:"bull",name:"Çelik ön tampon ve vinç",kg:75,roof:0,desc:"Ön tarafı korur; vinçle kendini ya da başka aracı kurtarabilirsin."},
+    {id:"snork",name:"Şnorkel",kg:4,roof:0,desc:"Motorun havayı yukarıdan almasını sağlar; tozda ve su geçişinde işe yarar."},
+    {id:"led",name:"LED bar",kg:5,roof:0,desc:"Tavanın önüne takılan uzun ışık; gece sürüşünde yolu geniş bir alanda aydınlatır."},
+    {id:"spot",name:"Spot lambalar",kg:4,roof:0,desc:"Ön tampona takılan yuvarlak uzun far; dar orman yollarında ileriyi gösterir."},
+    {id:"camplight",name:"Kamp aydınlatması (LED şerit)",kg:1,roof:0,desc:"Tentenin ya da aracın yanına sıcak renkli ışık; kamp modunda yanar."}]},
+  {g:"Tavan", items:[
+    {id:"rack",name:"Tavan platformu",kg:30,roof:30,desc:"Çadır, tente ve ekipman için düz bir taşıma alanı.",link:["/yazi/arb-base-rack-hilux/","ARB Base Rack deneyimimiz"]},
+    {id:"box",name:"Tavan bagajı (port bagaj)",kg:18,roof:18,desc:"Kapalı, kilitli tavan kutusu; uyku tulumu, mont gibi hafif ama hacimli eşyalar için. Platform yoksa tavan barlarına takılır."},
+    {id:"tent",name:"Araç üstü çadır",kg:60,roof:60,needs:"rack",desc:"Dakikalar içinde kurulan, yerden yüksek yatak.",link:["/yazi/arac-ustu-cadir-mi-yer-cadiri-mi/","Araç üstü çadır mı, yer çadırı mı?"]},
+    {id:"awn",name:"Yan tente",kg:20,roof:20,needs:"rack",desc:"Aracın yanında gölge ve yağmurdan korunan bir alan.",link:["/yazi/ironman-270-xl-tente/","Ironman 270 tente deneyimimiz"]},
+    {id:"boards",name:"Kurtarma paleti",kg:8,roof:8,needs:"rack",desc:"Kuma, çamura ya da kara saplanınca tekerin altına konur."}]},
+  {g:"Kasa ve arka", items:[
+    {id:"canopy",name:"Kasa kabini",kg:90,roof:0,only:"pickup",desc:"Kasayı kapalı ve kilitli bir depoya çevirir; tavanı ek taşıma alanı olur.",link:["/yazi/arb-donanimli-hilux-kamp/","ARB donanımlı Hilux"]},
+    {id:"jerry",name:"Bidon tutucu",kg:22,roof:0,desc:"20 litrelik su ya da yakıt bidonu için dış bağlantı."}]}
+];
+const RIMS=[["std","Standart jant"],["black","Siyah jant"],["bronze","Bronz jant"]];
+const DEF={v:"pickup",c:"#f2f2ef",r:"black",on:[]};
+let S=JSON.parse(JSON.stringify(DEF)), camp=false;
+
+function readHash(){try{const h=decodeURIComponent(location.hash.slice(1));if(!h)return;const p=new URLSearchParams(h);
+  if(VEH[p.get("v")])S.v=p.get("v"); if(p.get("c"))S.c="#"+p.get("c"); if(p.get("r"))S.r=p.get("r");
+  S.on=(p.get("e")||"").split(",").filter(x=>EQ.some(g=>g.items.some(i=>i.id===x)));}catch(e){}}
+function hashStr(){return "v="+S.v+"&c="+S.c.slice(1)+"&r="+S.r+"&e="+S.on.join(",");}
+const has=id=>S.on.includes(id);
+function shade(hex,f){const n=parseInt(hex.slice(1),16);let r=n>>16,g=n>>8&255,b=n&255;
+  const t=f<0?0:255,p=Math.abs(f);r=Math.round((t-r)*p+r);g=Math.round((t-g)*p+g);b=Math.round((t-b)*p+b);return "rgb("+r+","+g+","+b+")";}
+
+function wheel(cx,big){const r=big?56:48,cy=410-r;let s=`<g>`;
+  s+=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="#1d1f1f"/>`;
+  if(big){s+=`<circle cx="${cx}" cy="${cy}" r="${r-4}" fill="none" stroke="#3a3d3d" stroke-width="7" stroke-dasharray="9 7"/>`;}
+  else{s+=`<circle cx="${cx}" cy="${cy}" r="${r-5}" fill="none" stroke="#2c2f2f" stroke-width="3"/>`;}
+  const rr=big?30:29; const rim=big?(S.r==="bronze"?"#a7814f":S.r==="black"?"#2e3133":"#c9ccd0"):"#c9ccd0";
+  const spoke=big&&S.r!=="std"?"#1b1d1e":"#8d9196";
+  s+=`<circle cx="${cx}" cy="${cy}" r="${rr}" fill="${rim}"/>`;
+  for(let i=0;i<6;i++){const a=i*Math.PI/3;s+=`<line x1="${cx}" y1="${cy}" x2="${(cx+Math.cos(a)*(rr-3)).toFixed(1)}" y2="${(cy+Math.sin(a)*(rr-3)).toFixed(1)}" stroke="${spoke}" stroke-width="5"/>`;}
+  s+=`<circle cx="${cx}" cy="${cy}" r="8" fill="${spoke}"/>`;
+  if(big){for(let i=0;i<12;i++){const a=i*Math.PI/6;s+=`<circle cx="${(cx+Math.cos(a)*(rr-2)).toFixed(1)}" cy="${(cy+Math.sin(a)*(rr-2)).toFixed(1)}" r="1.8" fill="#777"/>`;}}
+  return s+`</g>`;}
+
+function draw(){
+  const V=VEH[S.v], big=has("tyre"), lift=has("lift")?26:0, col=S.c, dark=shade(col,-0.35), canopy=has("canopy")&&V.bed;
+  const roofX1=canopy?120:V.roof[0], roofX2=V.roof[1], roofY=canopy?Math.min(V.roofY,164):V.roofY;
+  const rackOn=has("rack"), rackY=roofY-12;
+  let s=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" font-family="Work Sans, sans-serif">`;
+  s+=`<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe9ee"/><stop offset="1" stop-color="#f6f2e8"/></linearGradient>
+  <clipPath id="bodyClip"><path d="${V.body}"/></clipPath></defs>`;
+  s+=`<rect width="1000" height="460" fill="url(#sky)"/>`;
+  s+=`<path d="M0,330 C140,270 260,300 380,282 C520,262 640,300 760,276 C860,258 940,286 1000,272 L1000,410 L0,410Z" fill="#c9d3bd" opacity=".55"/>`;
+  s+=`<rect y="410" width="1000" height="50" fill="#d8ccb0"/><line x1="0" y1="410" x2="1000" y2="410" stroke="#b9ab8b" stroke-width="2"/>`;
+  s+=`<ellipse cx="${(V.front+V.rear)/2}" cy="412" rx="${(V.front-V.rear)/2+20}" ry="9" fill="#00000022"/>`;
+  // suspension springs (visible when lifted)
+  if(lift){V.w.forEach(x=>{let p=`M${x},${410-(big?56:48)}`;const top=340-lift-48,bot=410-(big?56:48)-20;for(let i=0;i<=6;i++){p+=` L${x+(i%2?10:-10)},${(bot-(bot-top)*i/6).toFixed(1)}`;}
+    s+=`<path d="${p}" fill="none" stroke="#d27d4f" stroke-width="5" stroke-linejoin="round"/>`;});}
+  s+=`<g transform="translate(0,${-lift})">`;
+  V.w.forEach(x=>{s+=`<circle cx="${x}" cy="340" r="60" fill="#262829"/>`;});
+  // canopy (behind body edge)
+  if(canopy){s+=`<path d="M116,252 L116,178 Q116,164 130,164 L452,164 Q462,164 462,176 L462,252 Z" fill="${col}" stroke="${dark}" stroke-width="2"/>
+    <rect x="140" y="178" width="140" height="56" rx="6" fill="#2b3640"/><rect x="292" y="178" width="152" height="56" rx="6" fill="#2b3640"/>`;}
+  s+=`<path d="${V.body}" fill="${col}" stroke="${dark}" stroke-width="2"/>`;
+  s+=`<g clip-path="url(#bodyClip)"><rect x="0" y="312" width="1000" height="40" fill="#000" opacity=".22"/><rect x="0" y="252" width="1000" height="6" fill="#fff" opacity=".25"/></g>`;
+  V.win.forEach(w=>{s+=`<path d="${w}" fill="#2b3640"/>`;});
+  V.win.forEach(w=>{s+=`<path d="${w}" fill="#ffffff" opacity=".08"/>`;});
+  V.doors.forEach(x=>{s+=`<line x1="${x}" y1="176" x2="${x}" y2="326" stroke="${dark}" stroke-width="2"/>`;s+=`<rect x="${x-34}" y="262" width="20" height="5" rx="2" fill="${dark}"/>`;});
+  if(V.bed&&!canopy){s+=`<line x1="114" y1="256" x2="460" y2="256" stroke="${dark}" stroke-width="3"/>`;}
+  s+=`<rect x="${V.light[0]}" y="${V.light[1]}" width="24" height="14" rx="4" fill="#fff6d6" stroke="${dark}"/>`;
+  s+=`<rect x="${V.tail[0]}" y="${V.tail[1]}" width="10" height="28" rx="2" fill="#b8312a"/>`;
+  s+=`<path d="M${V.front-30},300 L${V.front},300 L${V.front},336 L${V.front-36},336Z" fill="${dark}"/>`;
+  s+=`<rect x="${V.rear-4}" y="304" width="34" height="30" rx="3" fill="${dark}"/>`;
+  // sliders
+  if(has("slider")){s+=`<rect x="${V.w[0]+70}" y="330" width="${V.w[1]-V.w[0]-140}" height="14" rx="4" fill="#232526"/><rect x="${V.w[0]+70}" y="330" width="${V.w[1]-V.w[0]-140}" height="4" fill="#4a4e50"/>`;}
+  // bull bar + winch
+  if(has("bull")){const f=V.front;s+=`<path d="M${f-40},296 L${f+8},294 L${f+18},304 L${f+18},344 L${f-44},346 Z" fill="#202223"/>
+    <path d="M${f-6},296 L${f-2},262 L${f+12},264 L${f+16},296" fill="none" stroke="#202223" stroke-width="7" stroke-linejoin="round"/>
+    <rect x="${f-24}" y="318" width="34" height="16" rx="3" fill="#3a3d3f"/><path d="M${f+10},326 L${f+26},326 L${f+26},334" fill="none" stroke="#d27d4f" stroke-width="3"/>`;}
+  // spot lights
+  if(has("spot")){const f=V.front; const sx=has("bull")?f+2:f-12, sy=has("bull")?250:292;
+    s+=`<rect x="${sx-3}" y="${sy+8}" width="6" height="${has("bull")?12:8}" fill="#202223"/><circle cx="${sx}" cy="${sy}" r="11" fill="#202223"/><circle cx="${sx+3}" cy="${sy}" r="7" fill="#fff6d6"/>`;
+    if(camp)s+=`<path d="M${sx+8},${sy-6} L${sx+70},${sy-22} L${sx+70},${sy+22} L${sx+8},${sy+6}Z" fill="#fff3b0" opacity=".45"/>`;}
+  // snorkel
+  if(has("snork")){s+=`<path d="${V.snork}" fill="none" stroke="#1e2021" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>`;
+    const m=V.snork.match(/L(\d+),(\d+)$/);s+=`<rect x="${+m[1]-10}" y="${+m[2]-14}" width="28" height="16" rx="6" fill="#1e2021"/>`;}
+  // jerry can
+  if(has("jerry")){const x=V.bed?(canopy?124:120):V.rear-14, y=V.bed?(canopy?262:212):206;
+    s+=`<g><rect x="${x}" y="${y}" width="22" height="40" rx="3" fill="#4d5f3a" stroke="#2f3b23"/><line x1="${x+4}" y1="${y+8}" x2="${x+18}" y2="${y+32}" stroke="#3b4a2c" stroke-width="2"/><line x1="${x+18}" y1="${y+8}" x2="${x+4}" y2="${y+32}" stroke="#3b4a2c" stroke-width="2"/></g>`;}
+  // rack
+  if(rackOn){s+=`<rect x="${roofX1-4}" y="${rackY}" width="${roofX2-roofX1+8}" height="7" rx="2" fill="#202223"/>`;
+    for(let x=roofX1+6;x<roofX2;x+=56){s+=`<rect x="${x}" y="${rackY+6}" width="8" height="${roofY-rackY-5}" fill="#202223"/>`;}}
+  // LED
+  if(has("led")){const lx=has("box")?roofX2-20:roofX2-48, ly=(rackOn?rackY:roofY)-8; s+=`<rect x="${lx}" y="${ly}" width="56" height="8" rx="3" fill="#202223"/><rect x="${lx+3}" y="${ly+2}" width="50" height="4" rx="2" fill="#ffe28a"/>`;}
+  // awning (closed)
+  if(has("awn")&&rackOn&&!camp){s+=`<rect x="${roofX1+14}" y="${rackY+6}" width="${Math.min(240,roofX2-roofX1-30)}" height="11" rx="5" fill="#3c4a3c"/>`;}
+  // tent
+  if(has("tent")&&rackOn){const len=200, tx2=Math.min(roofX2-6, roofX1+len+ (canopy?60:0)), tx1=Math.max(tx2-len, roofX1-50), base=rackY;
+    if(!camp){s+=`<rect x="${tx1}" y="${base-30}" width="${tx2-tx1}" height="30" rx="7" fill="#353b3d"/><rect x="${tx1}" y="${base-12}" width="${tx2-tx1}" height="6" fill="#c9b48a"/>`;}
+    else{s+=`<path d="M${tx1},${base} L${tx2},${base} L${tx2},${base-90} L${tx1},${base-24} Z" fill="#c9b48a" stroke="#9c875e" stroke-width="2"/>
+      <path d="M${tx1+40},${base-8} L${tx2-30},${base-8} L${tx2-30},${base-70} L${tx1+40},${base-32} Z" fill="#2b3640" opacity=".55"/>
+      <path d="M${tx1-6},${base-22} L${tx2+6},${base-96}" stroke="#353b3d" stroke-width="10" stroke-linecap="round"/>
+      <rect x="${tx1}" y="${base-6}" width="${tx2-tx1}" height="8" fill="#353b3d"/>`;}
+  }
+  // roof box
+  const boxOn=has("box");
+  if(boxOn){const bx2=roofX2-34, bx1=bx2-150, by=rackOn?rackY:roofY-6;
+    if(!rackOn){s+=`<rect x="${bx1+18}" y="${roofY-8}" width="10" height="8" fill="#202223"/><rect x="${bx2-30}" y="${roofY-8}" width="10" height="8" fill="#202223"/><rect x="${bx1+6}" y="${roofY-11}" width="${bx2-bx1-12}" height="4" rx="2" fill="#202223"/>`;}
+    s+=`<path d="M${bx1},${by} L${bx2},${by} Q${bx2+6},${by} ${bx2+2},${by-10} Q${bx2-14},${by-34} ${bx2-60},${by-36} L${bx1+24},${by-36} Q${bx1},${by-34} ${bx1-4},${by-14} Q${bx1-6},${by} ${bx1},${by} Z" fill="#26292b"/>
+    <path d="M${bx1+20},${by-30} L${bx2-62},${by-30}" stroke="#4a4f52" stroke-width="3" stroke-linecap="round"/>`;}
+  // boards
+  if(has("boards")&&rackOn){
+    if(boxOn){const bx=roofX2-118;s+=`<rect x="${bx}" y="${rackY+7}" width="94" height="8" rx="2" fill="#e07b2e"/>`;}
+    else{const bx=roofX2-150;s+=`<rect x="${bx}" y="${rackY-9}" width="94" height="9" rx="2" fill="#e07b2e"/><rect x="${bx+4}" y="${rackY-16}" width="94" height="8" rx="2" fill="#f08c3a"/>`;}}
+  s+=`</g>`;
+  // ladder (ground based, camp mode)
+  if(camp&&has("tent")&&rackOn){const lx=Math.max(roofX1-20,40), top=rackY-lift; s+=`<g stroke="#9aa0a4" stroke-width="5" stroke-linecap="round"><line x1="${lx+30}" y1="${top}" x2="${lx-30}" y2="410"/><line x1="${lx+48}" y1="${top}" x2="${lx-12}" y2="410"/>`;
+    for(let i=1;i<6;i++){const t=i/6;const y=top+(410-top)*t;s+=`<line x1="${lx+30-60*t}" y1="${y}" x2="${lx+48-60*t}" y2="${y}"/>`;}s+=`</g>`;}
+  // wheels
+  V.w.forEach(x=>{s+=wheel(x,big);});
+  // awning open (front layer)
+  if(camp&&has("awn")&&rackOn){const a1=roofX1+10, a2=Math.min(roofX1+330, roofX2+60), y0=rackY+8-lift;
+    s+=`<path d="M${a1},${y0} L${a2},${y0} L${a2+30},${y0+70} L${a1-30},${y0+70} Z" fill="#d9c79d" opacity=".82" stroke="#a8956a" stroke-width="2"/>
+    <path d="M${a1-30},${y0+70} L${a2+30},${y0+70}" stroke="#a8956a" stroke-width="4"/>
+    <line x1="${a1-28}" y1="${y0+70}" x2="${a1-28}" y2="410" stroke="#7d868b" stroke-width="4"/><line x1="${a2+28}" y1="${y0+70}" x2="${a2+28}" y2="410" stroke="#7d868b" stroke-width="4"/>`;}
+  // camp lighting
+  if(has("camplight")){const ly=(rackOn?rackY+18:roofY+14)-lift, lx1=roofX1+20, lx2=Math.min(roofX1+300, roofX2-10);
+    if(camp){s+=`<ellipse cx="${(lx1+lx2)/2}" cy="${ly+90}" rx="${(lx2-lx1)/2+40}" ry="110" fill="#ffcf73" opacity=".18"/>`;}
+    s+=`<rect x="${lx1}" y="${ly}" width="${lx2-lx1}" height="4" rx="2" fill="${camp?"#ffcf73":"#4a4f52"}"/>`;}
+  // camp extras
+  if(camp){const fx=V.front+50>960?940:V.front+50; s+=`<g><path d="M${fx-18},408 L${fx+18},408" stroke="#6b4a2b" stroke-width="6" stroke-linecap="round"/><path d="M${fx},404 C${fx-12},390 ${fx-4},378 ${fx},366 C${fx+6},380 ${fx+14},388 ${fx},404Z" fill="#f08c3a"/><path d="M${fx},404 C${fx-5},396 ${fx-2},390 ${fx},384 C${fx+3},391 ${fx+6},396 ${fx},404Z" fill="#ffd36b"/></g>`;}
+  s+=`<text x="986" y="446" text-anchor="end" font-size="13" fill="#8a826f">adventruck.com</text>`;
+  s+=`</svg>`;
+  document.getElementById("cfgSvg").innerHTML=s;
+  summary();
+}
+
+function summary(){
+  const items=[]; let kg=0, roof=0;
+  EQ.forEach(g=>g.items.forEach(i=>{if(has(i.id)&&allowed(i)){items.push(i);kg+=i.kg;roof+=i.roof;}}));
+  let h=`<h3>${VEH[S.v].name} — tasarımın</h3>`;
+  h+= items.length?`<ul>${items.map(i=>`<li>${i.name}${i.id==="tyre"?" ("+RIMS.find(r=>r[0]===S.r)[1].toLowerCase()+")":""}</li>`).join("")}</ul>`:`<p>Henüz ekipman eklemedin. Sağdaki listeden başla.</p>`;
+  h+=`<div class="kg"><span>Eklenen ağırlık: ~${kg} kg</span><span>Tavan yükü: ~${roof} kg</span></div>`;
+  if(roof>75)h+=`<p class="warn">Tavan yükün ${roof} kg. Birçok aracın yolda izin verilen tavan yükü 75–100 kg civarında; kendi aracının sınırını kontrol et.</p>`;
+  if(has("lift")||has("tyre")||has("bull")||has("canopy"))h+=`<p class="warn">Yükseltme, lastik ebadı, ön tampon ve kabin gibi değişiklikler genellikle ruhsata işletilmesi gereken tadilatlar.</p>`;
+  document.getElementById("cfgSummary").innerHTML=h;
+}
+const allowed=i=>!i.only||i.only===S.v;
+
+function buildForm(){
+  document.getElementById("vehList").innerHTML=Object.entries(VEH).map(([k,v])=>`<label><input type="radio" name="veh" value="${k}"${S.v===k?" checked":""}><span><strong>${v.name}</strong><small>${v.hint}</small></span></label>`).join("");
+  document.getElementById("colorList").innerHTML=COLORS.map(([c,n])=>`<label title="${n}"><input type="radio" name="col" value="${c}"${S.c===c?" checked":""} aria-label="${n}"><span style="background:${c}"></span></label>`).join("");
+  document.getElementById("equipGroups").innerHTML=EQ.map((g,gi)=>`<fieldset><legend>${gi+3}. ${g.g}</legend>${g.items.map(i=>{
+    const dis=!allowed(i);
+    return `<div class="cfg-item${dis?" disabled":""}"><input type="checkbox" id="eq-${i.id}" value="${i.id}"${has(i.id)&&!dis?" checked":""}${dis?" disabled":""}>
+      <label for="eq-${i.id}"><strong>${i.name}</strong><small>${dis?"Sadece pikaplarda.":i.desc}${i.link&&!dis?` <a href="${i.link[0]}">${i.link[1]} →</a>`:""}</small>
+      ${i.rims?`<span class="cfg-rims">${RIMS.map(r=>`<label><input type="radio" name="rim" value="${r[0]}"${S.r===r[0]?" checked":""}>${r[1]}</label>`).join("")}</span>`:""}</label>
+      <span class="kgtag">~${i.kg} kg</span></div>`;}).join("")}</fieldset>`).join("");
+}
+function msg(t){const m=document.getElementById("cfgMsg");m.textContent=t;clearTimeout(msg.t);msg.t=setTimeout(()=>m.textContent="",3500);}
+function save(){try{history.replaceState(null,"","#"+hashStr());}catch(e){}}
+
+document.getElementById("cfgForm").addEventListener("change",e=>{
+  const t=e.target;
+  if(t.name==="veh"){S.v=t.value;buildForm();}
+  else if(t.name==="col"){S.c=t.value;}
+  else if(t.name==="rim"){S.r=t.value;}
+  else if(t.type==="checkbox"){const id=t.value;
+    if(t.checked){S.on.push(id);const it=EQ.flatMap(g=>g.items).find(i=>i.id===id);
+      if(it.needs&&!has(it.needs)){S.on.push(it.needs);document.getElementById("eq-"+it.needs).checked=true;msg("Tavan platformu da eklendi: bu ekipman platformun üzerine takılıyor.");}}
+    else{S.on=S.on.filter(x=>x!==id);
+      if(id==="rack"){const dep=EQ.flatMap(g=>g.items).filter(i=>i.needs==="rack"&&has(i.id));if(dep.length){S.on=S.on.filter(x=>!dep.some(d=>d.id===x));dep.forEach(d=>document.getElementById("eq-"+d.id).checked=false);msg("Platform kaldırıldı; çadır, tente ve palet de platforma bağlı olduğu için onlar da kaldırıldı.");}}}}
+  save();draw();
+});
+const campBtn=document.getElementById("campBtn");
+campBtn.addEventListener("click",()=>{camp=!camp;campBtn.setAttribute("aria-pressed",camp);campBtn.textContent=camp?"🚙 Yol moduna dön":"⛺ Kamp modunu aç";
+  if(camp&&!has("tent")&&!has("awn"))msg("Kamp modunda çadır ve tente açılır. Önce birini eklemeyi dene.");draw();});
+document.getElementById("resetBtn").addEventListener("click",()=>{S=JSON.parse(JSON.stringify(DEF));camp=false;campBtn.textContent="⛺ Kamp modunu aç";buildForm();save();draw();});
+document.getElementById("shareBtn").addEventListener("click",()=>{save();const u=location.href;
+  (navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>msg("Link kopyalandı. Tasarımını paylaşabilirsin."),()=>msg("Bu linki kopyala: "+u));});
+document.getElementById("pngBtn").addEventListener("click",()=>{
+  const svg=document.querySelector("#cfgSvg svg"), data=new XMLSerializer().serializeToString(svg);
+  const img=new Image(), cv=document.createElement("canvas"); cv.width=2000; cv.height=920;
+  img.onload=()=>{const ctx=cv.getContext("2d");ctx.drawImage(img,0,0,2000,920);
+    cv.toBlob(b=>{const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="adventruck-kamp-aracim.png";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000);});};
+  img.onerror=()=>msg("Görsel oluşturulamadı, tarayıcın desteklemiyor olabilir.");
+  img.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(data);
+});
+readHash(); buildForm(); draw();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="brand">ADVENTRUCK</p>
+      <p>Yola çıkmadan araştır, doğada iz bırakma.</p>
+    </div>
+    <div>
+      <p class="f-head">Keşfet</p>
+      <ul><li><a href="/hakkimizda/">Adventruck Kimdir?</a></li><li><a href="/kategori/kamp-ve-yol-hikayeleri/">Kamp ve Yol Hikâyeleri</a></li><li><a href="/kategori/ekipman-deneyimleri/">Ekipman Deneyimleri</a></li><li><a href="/kategori/arac-ve-karavan/">Araç ve Karavan</a></li><li><a href="/kategori/rehberler/">Rehberler</a></li><li><a href="/iletisim/">İletişim</a></li><li><a href="/kamp-araci-tasarla/">Kamp Aracını Tasarla</a></li></ul>
+    </div>
+    <div>
+      <p class="f-head">Takip et</p>
+      <ul>
+        <li><a href="https://www.youtube.com/@adventruck" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://www.instagram.com/adventruck/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="mailto:adventruck@gmail.com">adventruck@gmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 Adventruck. Tüm hakları saklıdır.</span>
+    <a href="/gizlilik/">Gizlilik ve KVKK Aydınlatma Metni</a>
+  </div>
+</footer>
+<script>
+document.querySelector('.menu-btn').addEventListener('click',function(){var o=document.body.classList.toggle('menu-open');this.setAttribute('aria-expanded',o);});
+</script>
+</body>
+</html>

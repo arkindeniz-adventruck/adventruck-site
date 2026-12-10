@@ -347,7 +347,8 @@ def page(path, title, description, body, og_image="hero.jpg", jsonld=None, activ
     nav = "".join(
         f'<li><a href="{h}"{" aria-current=\"page\"" if h == active else ""}>{esc(t)}</a></li>' for h, t in navlist
     )
-    foot_links = "".join(f'<li><a href="{h}">{esc(t)}</a></li>' for h, t in navlist[1:])
+    foot_extra = [] if lang == "en" else [("/kamp-araci-tasarla/", "Kamp Aracını Tasarla")]
+    foot_links = "".join(f'<li><a href="{h}">{esc(t)}</a></li>' for h, t in navlist[1:] + foot_extra)
     switch_href = alt or L["switch_home"]
     hreflang = ""
     if alt:
@@ -510,6 +511,18 @@ def build():
 <section class="section">
   <div class="wrap split">
     <div>
+      <p class="eyebrow">Yeni</p>
+      <h2>Kendi kamp aracını tasarla</h2>
+      <p>Pikap, SUV ya da kompakt 4x4 seç. Arazi lastiği, yükseltme, şnorkel, tavan platformu, araç üstü çadır ve tente ekle; aracının nasıl değiştiğini ve kaç kilo eklediğini gör.</p>
+      <a class="btn" href="/kamp-araci-tasarla/">Tasarlamaya başla →</a>
+    </div>
+    <a href="/kamp-araci-tasarla/">{img('kamp-araci-tasarla.jpg', 'Arazi lastikli, tavan çadırı ve tenteli bir kamp pikabının çizimi')}</a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div>
       <p class="eyebrow">Birlikte yolda</p>
       <h2>Adventruck Ekibi</h2>
       <p>Birlikte kamp yapma, keşfetme ve öğrendiklerimizi paylaşma fikrinin arkasındaki insanlara ayrılan alan.</p>
@@ -583,6 +596,11 @@ def build():
     page("/hakkimizda/", "Adventruck Kimdir?",
          "Adventruck, şehir hayatına kısa bir mola verip doğada vakit geçirmeyi sevenlerin yol hikâyesi. Ekibimizi ve bu sitede neler bulacağınızı tanıyın.",
          (ROOT / "assets" / "hakkimizda.html").read_text(encoding="utf-8"), active="/hakkimizda/", alt="/en/about/")
+
+    # Kamp aracını tasarla
+    page("/kamp-araci-tasarla/", "Kendi Kamp Aracını Tasarla",
+         "Pikap, SUV ya da kompakt 4x4 seç; arazi lastiği, yükseltme, şnorkel, tavan platformu, araç üstü çadır ve tente ekle, aracının nasıl değiştiğini gör.",
+         (ROOT / "assets" / "arac-tasarla.html").read_text(encoding="utf-8"), active="/kamp-araci-tasarla/")
 
     # İletişim
     contact = (ROOT / "assets" / "iletisim.html").read_text(encoding="utf-8").replace("{FORM_EMAIL}", FORM_EMAIL).replace("{SITE_URL}", SITE_URL)
