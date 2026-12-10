@@ -165,3 +165,6 @@ a.card{color:inherit;text-decoration:none}
 .prose .pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5em 0}.prose .pair figure{margin:0}.prose .pair img{width:100%;max-height:none;margin:0 0 .4em}
 
 a.card:hover .more,.card-link:hover .more{text-decoration:underline}
+
+.ad-label{display:inline-block;margin:.2em 0 .8em;padding:6px 12px;background:#fbe9dd;border-left:3px solid var(--rust);font-size:.92rem;color:var(--ink,#17231c);line-height:1.45}
+.ad-label strong{color:var(--rust-dark);letter-spacing:.02em}

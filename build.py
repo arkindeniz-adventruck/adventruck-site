@@ -347,7 +347,7 @@ def page(path, title, description, body, og_image="hero.jpg", jsonld=None, activ
     nav = "".join(
         f'<li><a href="{h}"{" aria-current=\"page\"" if h == active else ""}>{esc(t)}</a></li>' for h, t in navlist
     )
-    foot_extra = [] if lang == "en" else [("/kamp-araci-agirlik-hesaplayici/", "Ağırlık Hesaplayıcı")]
+    foot_extra = [("/en/work-with-us/", "Work With Us")] if lang == "en" else [("/kamp-araci-agirlik-hesaplayici/", "Ağırlık Hesaplayıcı"), ("/is-birligi/", "Reklam ve İş Birliği")]
     foot_links = "".join(f'<li><a href="{h}">{esc(t)}</a></li>' for h, t in navlist[1:] + foot_extra)
     switch_href = alt or L["switch_home"]
     hreflang = ""
@@ -576,6 +576,7 @@ def build():
     <a class="back" href="/kategori/{p['cats'][0]}/">← {esc(CATEGORIES[p['cats'][0]]['title'])}</a>
     <p class="eyebrow">{cats}</p>
     <h1>{esc(p['title'])}</h1>
+    {disclose(p['slug'])}
     <p class="lead">{esc(p['summary'])}</p>
   </header>
   <figure class="wrap post-cover">{img(p['image'], p['title'], eager=True)}</figure>
@@ -597,6 +598,11 @@ def build():
     page("/hakkimizda/", "Adventruck Kimdir?",
          "Adventruck, şehir hayatına kısa bir mola verip doğada vakit geçirmeyi sevenlerin yol hikâyesi. Ekibimizi ve bu sitede neler bulacağınızı tanıyın.",
          (ROOT / "assets" / "hakkimizda.html").read_text(encoding="utf-8"), active="/hakkimizda/", alt="/en/about/")
+
+    # Reklam ve iş birliği
+    page("/is-birligi/", "Reklam ve İş Birliği",
+         "Adventruck ile marka iş birliği: ürün deneyimi, araç ve karavan incelemesi, kamp sponsorluğu ve ortak etkinlikler. 16.000+ Instagram, 8.100+ YouTube takipçisi.",
+         (ROOT / "assets" / "is-birligi.html").read_text(encoding="utf-8"), active="/is-birligi/", alt="/en/work-with-us/")
 
     # Kamp aracını tasarla
     page("/kamp-araci-agirlik-hesaplayici/", "Kamp Aracı Ağırlık Hesaplayıcı",
@@ -620,7 +626,7 @@ def build():
     en_urls = build_en(posts)
 
     # sitemap, robots, CNAME
-    urls = ["/", "/hakkimizda/", "/kamp-araci-agirlik-hesaplayici/", "/iletisim/", "/gizlilik/"] + [f"/kategori/{c}/" for c in CATEGORIES] + [f"/yazi/{p['slug']}/" for p in posts] + en_urls
+    urls = ["/", "/hakkimizda/", "/is-birligi/", "/kamp-araci-agirlik-hesaplayici/", "/iletisim/", "/gizlilik/"] + [f"/kategori/{c}/" for c in CATEGORIES] + [f"/yazi/{p['slug']}/" for p in posts] + en_urls
     sm = "".join(f"<url><loc>{SITE_URL}{u}</loc></url>" for u in urls)
     (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>', encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
@@ -636,6 +642,27 @@ def build():
     print(f"Site oluşturuldu: {len(urls)} sayfa -> {OUT}")
 
 
+# Reklam / iş birliği bildirimleri (Ticari Reklam Yönetmeliği md. 23/A): TR yazı slug'ına göre
+DISCLOSE = {
+    "arb-base-rack-hilux": ("Bu yazıdaki ürün Tarotomotiv (Taroto Store) tarafından sağlandı.", "The product in this post was provided by Tarotomotiv (Taroto Store)."),
+    "arb-donanimli-hilux-kamp": ("Bu kamptaki araç ve ARB ekipmanları Tarotomotiv (Taroto Store) tarafından sağlandı.", "The vehicle and ARB equipment at this camp were provided by Tarotomotiv (Taroto Store)."),
+    "arb-swag-cadir": ("Bu yazıdaki ürün Tarotomotiv (Taroto Store) tarafından sağlandı.", "The product in this post was provided by Tarotomotiv (Taroto Store)."),
+    "ironman-270-xl-tente": ("Bu yazıdaki ürün Huma Oto tarafından sağlandı.", "The product in this post was provided by Huma Oto."),
+    "evo-corse-dakar-super-zero": ("Bu yazıdaki ürün Huma Oto tarafından sağlandı.", "The product in this post was provided by Huma Oto."),
+    "adventruck-hilux": ("Bu yazıdaki bazı ARB ürünleri Tarotomotiv (Taroto Store), Ironman ürünleri Huma Oto tarafından sağlandı.", "Some of the ARB products in this post were provided by Tarotomotiv (Taroto Store) and the Ironman products by Huma Oto."),
+    "ayvalik-maden-adasi-deniz-kampi": ("Bu yazı Çarpışan Türk ile ücretli iş birliği içerir; Cross karavan Çarpışan Türk tarafından sağlandı.", "This post includes a paid partnership with Çarpışan Türk; the Cross caravan was provided by Çarpışan Türk."),
+    "kampciya-hediye-rehberi": ("Bu rehberde Tarotomotiv (Taroto Store) ve Huma Oto'nun ürünlerine yer verilmiştir. Hepsiburada linkleri satış ortaklığı (Link Gelir) linkidir; bu linklerden yapılan alışverişlerden komisyon alırız.", "This guide features products from Tarotomotiv (Taroto Store) and Huma Oto. The Hepsiburada links are affiliate links; we earn a commission on purchases made through them."),
+}
+
+
+def disclose(slug, lang="tr"):
+    d = DISCLOSE.get(slug)
+    if not d:
+        return ""
+    word, text = ("Reklam", d[0]) if lang == "tr" else ("Ad", d[1])
+    return f'<p class="ad-label"><strong>{word}</strong> · {esc(text)}</p>'
+
+
 def build_en(tr_posts):
     """İngilizce sayfalar: /en/ altında."""
     tr_by_slug = {p["slug"]: p for p in tr_posts}
@@ -646,7 +673,7 @@ def build_en(tr_posts):
         merged.append({**base, **p})
     order = [q["slug"] for q in tr_posts]
     posts = sorted(merged, key=lambda p: order.index(p["tr_slug"]))
-    urls = ["/en/", "/en/about/", "/en/contact/"]
+    urls = ["/en/", "/en/about/", "/en/work-with-us/", "/en/contact/"]
 
     latest = "".join(card(p, "en") for p in [q for q in posts if "rehberler" not in q["cats"]][:3])
     home = f"""
@@ -739,6 +766,7 @@ def build_en(tr_posts):
     <a class="back" href="{cat_url(p['cats'][0], 'en')}">← {esc(EN_CATEGORIES[p['cats'][0]]['title'])}</a>
     <p class="eyebrow">{cats}</p>
     <h1>{esc(p['title'])}</h1>
+    {disclose(p['tr_slug'], 'en')}
     <p class="lead">{esc(p['summary'])}</p>
   </header>
   <figure class="wrap post-cover">{img(p['image'], p['title'], eager=True)}</figure>
@@ -758,6 +786,9 @@ def build_en(tr_posts):
              lang="en", alt=post_url(tr) if tr else None)
         urls.append(u)
 
+    page("/en/work-with-us/", "Work With Us",
+         "Partner with Adventruck: product experiences, vehicle and caravan reviews, camp sponsorship and joint events. 16,000+ Instagram and 8,100+ YouTube followers.",
+         (ROOT / "assets" / "en" / "work-with-us.html").read_text(encoding="utf-8"), active="/en/work-with-us/", lang="en", alt="/is-birligi/")
     page("/en/about/", "About Us",
          "Adventruck is the road story of people who love trading city life for time outdoors. Meet the crew and see what you'll find here.",
          (ROOT / "assets" / "en" / "about.html").read_text(encoding="utf-8"), active="/en/about/", lang="en", alt="/hakkimizda/")
