@@ -36,6 +36,11 @@ On the last bends up to the plateau, the heavier vehicles started slipping into 
 
 ## Setting up camp, and the stove
 
+<figure>
+<img src="/img/hikaye-sinekli-kapak.jpg" alt="A Hilux next to a trailer caravan in a snowy forest clearing" loading="lazy">
+<figcaption>Arriving at camp: first we packed down the snow to make room.</figcaption>
+</figure>
+
 At the campsite we packed down the snow with the vehicles and made ourselves a circle. One vehicle went back for friends who were still stuck on the road. We levelled the caravan, put up the big three-sided awning room and set the stove inside it. As the sun went down it was -3 °C, and the wind made it feel colder.
 
 <figure>

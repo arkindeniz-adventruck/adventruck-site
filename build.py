@@ -70,7 +70,7 @@ POSTS = [
         "meta": "Bolu Sinekli Yaylası'nda 6 arazi aracı ve 750 kg altı çekme karavanla kar kampı: rota kartı, yol durumu, zincir ve vinç deneyimi, öğrendiklerimiz ve video.",
         "summary": "1.400 metrede 6 araç ve bir çekme karavanla iki gece: zincir, vinç, donan musluk ve kırılan karavan ayağı.",
         "cats": ["kamp-ve-yol-hikayeleri"],
-        "image": "hikaye-sinekli-kapak.jpg",
+        "image": "hikaye-sinekli-kapak2.jpg",
         "date": "2026-12-10",
     },
     {
@@ -94,7 +94,7 @@ POSTS = [
         "meta": "Sakarya Akyazı Turnalık Yaylası'na karlı yollarda 9 arazi aracıyla 10 saatte ulaştık: rota kartı, yanlış sapak, vinç ve zincir deneyimi, öğrendiklerimiz ve video.",
         "summary": "Yanlış bir sapak, çalışmayan bir vinç kumandası ve el değmemiş sert kar: 9 araçla yaylaya 10 saatte vardık.",
         "cats": ["kamp-ve-yol-hikayeleri"],
-        "image": "hikaye-turnalik-kapak.jpg",
+        "image": "hikaye-turnalik-kapak2.jpg",
         "date": "2026-12-10",
     },
     {

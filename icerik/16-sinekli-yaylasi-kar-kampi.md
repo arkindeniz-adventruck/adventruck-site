@@ -37,6 +37,11 @@ Yaylaya çıkan son virajlarda araçlar ağırlaştıkça tekerler kanala kaçma
 
 ## Kampta kurulum ve soba
 
+<figure>
+<img src="/img/hikaye-sinekli-kapak.jpg" alt="Karlı orman açıklığında çekme karavanın yanında duran Hilux" loading="lazy">
+<figcaption>Kamp alanına vardık: önce karı ezip yer açtık.</figcaption>
+</figure>
+
 Kamp alanına vardığımızda araçlarla karı ezip kendimize bir çember açtık. Yolda kalan arkadaşlar için bir araç geri döndü. Karavanı terazisine aldık, üç tarafı kapanan büyük tenteyi kurup içine sobayı yerleştirdik. Güneş batarken hava -3 dereceydi, rüzgârla birlikte daha da soğuk hissettiriyordu.
 
 <figure>

@@ -48,6 +48,11 @@ Sonunda zinciri takıp öne geçtim. Yolu açıp arkadakileri taşımak sözümd
 
 ## Yaylada iki gece
 
+<figure>
+<img src="/img/hikaye-turnalik-kapak.jpg" alt="Akşamüstü karlı köknar ormanının önünden geçen Hilux" loading="lazy">
+<figcaption>Yaylaya varırken akşam oluyordu.</figcaption>
+</figure>
+
 Turnalık'a vardığımızda karanlık çökmek üzereydi. Akşamın yemeği ve sobanın sıcaklığıyla günün yorgunluğu çabuk geçti. "Yolda altı kere dönmek istedim ama iyi ki gelmişiz" cümlesi o akşamın özetiydi. İstanbul'dan akşam çıkan arkadaşlar da gece kampa katıldı.
 
 Gece -4 dereceye kadar düştü, herkes araç ısıtıcılarıyla uyudu. Sabah menemen pişti, çay demlendi. Ortasında küçük bir göl olan yaylada yürüdük, karlı yamaçtan kayarak gölün kenarına indik. Onur'un araçtaki kahve ve bushcraft düzeni, Emir'in kamp tuvaleti, Berk'in kabinsiz kasa çözümü ikinci günün sohbet konusu oldu.

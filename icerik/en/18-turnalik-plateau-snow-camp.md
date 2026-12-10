@@ -47,6 +47,11 @@ In the end I fitted chains and took the lead. My promise was to open the track a
 
 ## Two nights on the plateau
 
+<figure>
+<img src="/img/hikaye-turnalik-kapak.jpg" alt="A Hilux driving past a snowy fir forest at dusk" loading="lazy">
+<figcaption>Evening was falling as we reached the plateau.</figcaption>
+</figure>
+
 By the time we reached Turnalık, it was getting dark. Dinner and the warmth of the stove quickly took away the day's exhaustion. "I wanted to turn back six times on the way, but I'm so glad we came" summed up the evening. Friends who had left Istanbul that evening joined the camp during the night.
 
 The temperature dropped to -4 °C, and everyone slept with their vehicle heaters on. In the morning we cooked menemen and brewed tea. We walked around the plateau, which has a small lake in the middle, and slid down the snowy slope to the water's edge. Onur's coffee and bushcraft setup, Emir's camp toilet and Berk's canopy-free load bed solution were the talk of the second day.
