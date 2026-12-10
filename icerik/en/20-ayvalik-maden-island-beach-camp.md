@@ -40,6 +40,11 @@ We talked about taking the old toll-free road instead, but decided it wasn't wor
 
 Part of the track down to the beach was soft sand. I went first with the caravan, and it was easier than we expected. Then it was the turn of the low-slung Grand California. Berk's biggest worry was his side step. We guided him over the green patches and got him through without trouble too. We were set up sooner than we had expected.
 
+<figure>
+<img src="/img/hikaye-ayvalik-havadan.jpg" alt="Camp vehicles and a caravan lined up along the shore at Ladik Beach, with the Ayvalık islands behind, seen from the air" loading="lazy">
+<figcaption>Our camp at Ladik Beach from the air: clear water in front, the Ayvalık islands beyond.</figcaption>
+</figure>
+
 The night was a different story. Sarp, arriving late in his Navara, took a wrong track and buried the truck in the sand. Bülent and Berk went to help in the Raptor. The winch wasn't enough, so they worked with recovery boards, and at one in the morning they finally got it out. I was asleep in the caravan the whole time and knew nothing about it.
 
 ## Paddling to Maden Island
@@ -47,16 +52,11 @@ The night was a different story. Sarp, arriving late in his Navara, took a wrong
 On the second morning we pumped up our inflatable SUPs and paddled over to Maden Island. It took about half an hour. You can also wade across to the island through the shallows from the Cunda side, and plenty of people come at weekends. Don't underestimate the current, though: in summer 2025 a man died here trying to rescue a child who had been swept away. Take particular care if you cross with children. There are no facilities on the island; it's completely natural. Unfortunately, the bottles, cans and jerry cans left by visitors were there too.
 
 <figure>
-<img src="/img/hikaye-ayvalik-maden.jpg" alt="Someone swimming in a calm sea, with the shore of Maden Island and a cloudy sky behind" loading="lazy">
-<figcaption>Off Maden Island: when the wind drops, the sea turns glassy.</figcaption>
+<img src="/img/hikaye-ayvalik-denizden.jpg" alt="Camp vehicles and a caravan lined up on the beach, seen from the sea, with an olive-covered hillside behind" loading="lazy">
+<figcaption>Our camp seen from the sea on the paddle back.</figcaption>
 </figure>
 
 When we got back, Berk had a project: setting up the shade shelter in the sea. I was against it at first, but in the end we were all sitting in the water, in the shade. It was the best idea of the day.
-
-<figure>
-<img src="/img/hikaye-ayvalik-golgelik.jpg" alt="A shade shelter set up in the water at the shoreline, with camp vehicles and a SUP behind" loading="lazy">
-<figcaption>The shade in the sea, the vehicles behind: the best answer to the midday heat.</figcaption>
-</figure>
 
 ## Wind and power
 
@@ -65,6 +65,11 @@ The wind blew from the north-east rather than the north. That meant the hill beh
 In the heat, ARB's 69-litre dual-zone fridge ran flat out. The front compartment was at 0 °C and the rear freezer at -17 °C. When the vehicle was parked, I took power from an EcoFlow folding solar panel sitting on top of the [ARB Base Rack](/en/blog/arb-base-rack-hilux/). While driving, the battery charges through the DC-DC charger.
 
 ## Setups in the crew
+
+<figure>
+<img src="/img/hikaye-ayvalik-yamac.jpg" alt="A Navara with a camper, a Hilux Invincible, a Hilux with the Cross caravan and a Grand California in front of an olive-covered hillside" loading="lazy">
+<figcaption>Some of the crew's vehicles: the Navara and camper, the Hilux Invincible, the Hilux and Cross caravan, and the Grand California.</figcaption>
+</figure>
 
 This trip had some very different setups:
 

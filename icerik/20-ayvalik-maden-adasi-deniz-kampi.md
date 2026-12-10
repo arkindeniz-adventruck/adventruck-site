@@ -41,6 +41,11 @@ Karavan arkada çok rahat geldi. Bağımsız süspansiyonu sayesinde zıplama ya
 
 Kumsala inen yolun bir kısmı yumuşak kumdu. Önce karavanla ben geçtim, geçiş beklediğimizden kolay oldu. Sonra sıra alçak gövdeli Grand California'ya geldi. Berk'in en büyük derdi basamağıydı. Yeşil otların üzerinden, yönlendirmeyle onu da sorunsuz aldık. Beklediğimizden çabuk yerleştik.
 
+<figure>
+<img src="/img/hikaye-ayvalik-havadan.jpg" alt="Ladik Plajı'nda deniz kıyısına yan yana dizilmiş kamp araçları ve karavan, arkada Ayvalık adaları, havadan görünüm" loading="lazy">
+<figcaption>Ladik Plajı'nda kampımız havadan: önümüzde berrak deniz, karşıda Ayvalık adaları.</figcaption>
+</figure>
+
 Gece ise işler o kadar kolay değildi. Sarp, Navara'sıyla geç saatte gelirken yanlış bir yola girmiş ve kuma gömülmüş. Bülent abiyle Berk Raptor'la yardıma gitti. Vinçle olmayınca paletlerle uğraştılar, gece saat birde aracı çıkarabildiler. Ben o sırada karavanda uyuyordum ve hiçbir şeyden haberim olmadı.
 
 ## Maden Adası'na kürekle
@@ -48,16 +53,11 @@ Gece ise işler o kadar kolay değildi. Sarp, Navara'sıyla geç saatte gelirken
 İkinci sabah şişme SUP'larımızı hazırladık ve Maden Adası'na kürek çektik. Yaklaşık yarım saat sürdü. Cunda tarafından sığ suyun içinden yürüyerek de geçilebiliyor, hafta sonları gelen çok oluyor. Yalnız akıntıyı hafife almamak gerek: 2025 yazında burada akıntıya kapılan bir çocuğu kurtarmaya çalışan bir kişi hayatını kaybetti. Özellikle çocuklarla geçecekseniz dikkatli olun. Adada hiçbir tesis yok, her yer doğal. Ama gelenlerin bıraktığı şişeler, kutular ve bidonlar da maalesef oradaydı.
 
 <figure>
-<img src="/img/hikaye-ayvalik-maden.jpg" alt="Sakin denizde yüzen biri, arkada Maden Adası kıyısı ve bulutlu gökyüzü" loading="lazy">
-<figcaption>Maden Adası açıkları: rüzgâr dindiğinde deniz göl gibi oluyor.</figcaption>
+<img src="/img/hikaye-ayvalik-denizden.jpg" alt="Denizden bakınca kumsalda yan yana duran kamp araçları, karavan ve arkalarındaki zeytinlik yamaç" loading="lazy">
+<figcaption>SUP'la dönerken denizden kampımız.</figcaption>
 </figure>
 
 Döndüğümüzde Berk'in bir projesi vardı: gölgeliği denizin içine kurmak. Ben ilk başta karşı çıktım ama sonunda hepimiz denizin içinde, gölgede oturuyorduk. Günün en iyi fikriydi.
-
-<figure>
-<img src="/img/hikaye-ayvalik-golgelik.jpg" alt="Kıyıda denizin içine kurulmuş gölgelik, arkada kamp araçları ve SUP" loading="lazy">
-<figcaption>Gölgelik denizde, araçlar arkada: öğle sıcağına en iyi çözüm.</figcaption>
-</figure>
 
 ## Rüzgâr ve enerji
 
@@ -66,6 +66,11 @@ Rüzgâr kuzeyden değil kuzeydoğudan esti. Bu yüzden arkamızdaki tepe bizi t
 Sıcakta ARB'nin 69 litrelik çift bölmeli buzdolabı tam kapasite çalıştı. Ön bölme 0, arka buzluk -17 dereceydi. Araç dururken enerjiyi EcoFlow'un katlanır güneş panelinden aldım. Panel [ARB Base Rack](/yazi/arb-base-rack-hilux/) tavan platformunun üstünde duruyordu. Araç giderken de akü DC-DC şarj cihazıyla doluyor.
 
 ## Ekipteki setuplar
+
+<figure>
+<img src="/img/hikaye-ayvalik-yamac.jpg" alt="Zeytinlik yamacın önünde Navara ve üstündeki camper, Hilux Invincible, Cross karavanlı Hilux ve Grand California" loading="lazy">
+<figcaption>Ekipten araçlar: Navara ve camper, Hilux Invincible, Hilux ve Cross karavan, Grand California.</figcaption>
+</figure>
 
 Bu kampta ekipte birbirinden farklı düzenler vardı:
 
