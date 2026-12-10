@@ -29,6 +29,11 @@ Because a swag rolls up together with its own foam mattress. That's exactly why 
 
 The price you pay is space. Rolled up it's bulky, so I wouldn't say it suits people with very little room in their vehicle. But swags are usually carried on the roof rack anyway. It takes up no room in the load bed or boot, and at camp it only takes a few minutes to lift it down and roll it out.
 
+<figure>
+<img src="/img/arb-swag-rulo.jpg" alt="Carrying a rolled-up ARB swag onto a camp stretcher, with a Hilux and awning behind" loading="lazy">
+<figcaption>The swag rolled up: packed with its mattress and held by straps. Carrying it to the stretcher and rolling it out takes minutes.</figcaption>
+</figure>
+
 ## Why I chose a swag
 
 I don't really like sleeping in ground tents. In a swag, thanks to its built-in mattress, you don't need to carry an inflatable mat, and it doesn't feel like a ground tent. You can sleep almost as comfortably as in your bed at home.

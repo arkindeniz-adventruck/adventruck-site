@@ -30,6 +30,11 @@ Bugünkü swag o sırttaki bohçanın torunu sayılır. Sadece içine sünger ya
 
 Bedeli de taşıma hacmi. Rulo hâlindeyken yer kaplıyor, bu yüzden aracında yeri kısıtlı olanlar için çok uygun olduğunu söyleyemem. Ama zaten swag'ler genelde araç üstünde, port bagajda taşınıyor. Kasada ya da bagajda yer kaplamıyor, kampta da port bagajdan indirip açmak birkaç dakika sürüyor.
 
+<figure>
+<img src="/img/arb-swag-rulo.jpg" alt="Rulo hâlindeki ARB swag çadır kampetin üzerine taşınıyor, arkada tenteli Hilux" loading="lazy">
+<figcaption>Rulo hâlindeki swag: yatağıyla birlikte toplanmış, kayışlarla bağlı. Kampete taşıyıp açmak birkaç dakika.</figcaption>
+</figure>
+
 ## Neden swag tercih ediyorum?
 
 Ben yer çadırında yatmayı çok sevmiyorum. Swag'de içindeki yatak sayesinde ayrıca şişme mat taşımıyorsunuz ve yer çadırı hissi vermiyor. Neredeyse evdeki yatak konforunda uyuyabiliyorsunuz.
