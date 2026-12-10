@@ -249,11 +249,23 @@ function wheel(cx,big){const r=big?56:48,cy=410-r;let s=`<circle cx="${cx}" cy="
   if(rimOn)for(let i=0;i<12;i++){const a=i*Math.PI/6;s+=`<circle cx="${(cx+Math.cos(a)*(rr-2)).toFixed(1)}" cy="${(cy+Math.sin(a)*(rr-2)).toFixed(1)}" r="1.8" fill="#888"/>`;}
   return s;}
 
+function pine(x,base,h,c){const wdt=h*.42;let p=`<rect x="${x-3}" y="${base-h*.16}" width="6" height="${h*.16}" fill="#4a3a2a"/>`;
+  for(let i=0;i<3;i++){const top=base-h+i*h*.22,bot=base-h*.16-(2-i)*h*.12-h*.08,ww=wdt*(.55+i*.25);p+=`<path d="M${x},${top} L${x+ww},${bot} L${x-ww},${bot}Z" fill="${c}"/>`;}return p;}
+function scenery(){let s=`<defs><linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d93b0"/><stop offset=".55" stop-color="#e8b58a"/><stop offset="1" stop-color="#f4d6ac"/></linearGradient></defs>`;
+  s+=`<rect width="1000" height="460" fill="url(#dusk)"/><circle cx="560" cy="250" r="34" fill="#ffe2a8" opacity=".9"/>`;
+  s+=`<path d="M0,260 L90,190 L150,225 L250,120 L330,200 L400,165 L470,215 L560,110 L640,190 L700,160 L790,230 L880,140 L960,205 L1000,180 L1000,410 L0,410Z" fill="#6f7f95"/>`;
+  s+=`<path d="M250,120 L278,147 L262,150 L250,140 L236,152 L224,146Z M560,110 L590,140 L572,142 L560,132 L546,145 L532,138Z M880,140 L904,164 L890,166 L880,158 L868,168 L858,162Z" fill="#f4f1ea"/>`;
+  s+=`<path d="M0,300 L120,240 L210,285 L330,230 L450,280 L560,245 L680,290 L800,240 L920,285 L1000,255 L1000,410 L0,410Z" fill="#53664f"/>`;
+  s+=`<path d="M0,345 C150,320 300,338 450,326 C620,312 780,340 1000,322 L1000,410 L0,410Z" fill="#7a8a5e"/>`;
+  [[18,400,150,"#2f4a33"],[62,404,118,"#3a5a3c"],[104,406,92,"#2f4a33"],[950,402,150,"#2f4a33"],[905,405,112,"#3a5a3c"],[985,406,96,"#3a5a3c"],[300,330,46,"#3d553b"],[340,334,38,"#3d553b"],[640,330,44,"#3d553b"],[690,334,36,"#3d553b"]].forEach(t=>{s+=pine(t[0],t[1],t[2],t[3]);});
+  s+=`<rect y="410" width="1000" height="50" fill="#b9a77f"/><line x1="0" y1="410" x2="1000" y2="410" stroke="#9c8a63" stroke-width="2"/>`;
+  return s;}
 function draw(){
   const V=VEH[S.v],big=has("tyre"),lift=has("lift")?26:0,col=S.c,dark=shade(col,-0.35),canopy=has("canopy")&&V.bed;
   const roofX1=canopy?120:V.roof[0],roofX2=V.roof[1],roofY=canopy?Math.min(V.roofY,164):V.roofY,rackOn=has("rack"),rackY=roofY-12,f=V.front,rr=V.rear;
   let s=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" font-family="Work Sans, sans-serif"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe9ee"/><stop offset="1" stop-color="#f6f2e8"/></linearGradient><clipPath id="bodyClip"><path d="${V.body}"/></clipPath></defs>`;
-  s+=`<rect width="1000" height="460" fill="url(#sky)"/><path d="M0,330 C140,270 260,300 380,282 C520,262 640,300 760,276 C860,258 940,286 1000,272 L1000,410 L0,410Z" fill="#c9d3bd" opacity=".55"/><rect y="410" width="1000" height="50" fill="#d8ccb0"/><line x1="0" y1="410" x2="1000" y2="410" stroke="#b9ab8b" stroke-width="2"/>`;
+  if(!camp){s+=`<rect width="1000" height="460" fill="url(#sky)"/><path d="M0,330 C140,270 260,300 380,282 C520,262 640,300 760,276 C860,258 940,286 1000,272 L1000,410 L0,410Z" fill="#c9d3bd" opacity=".55"/><rect y="410" width="1000" height="50" fill="#d8ccb0"/><line x1="0" y1="410" x2="1000" y2="410" stroke="#b9ab8b" stroke-width="2"/>`;}
+  else{s+=scenery();}
   s+=`<ellipse cx="${(f+rr)/2}" cy="412" rx="${(f-rr)/2+20}" ry="9" fill="#00000022"/>`;
   if(camp&&has("shower")&&rackOn){const x2=rr-6,x1=x2-74,t=rackY-lift+20;s+=`<path d="M${x1},410 L${x1+6},${t} L${x2},${t} L${x2},410Z" fill="#5d6b5b"/><rect x="${x1+16}" y="${t+24}" width="34" height="${410-t-30}" rx="3" fill="#4b5849"/>`;}
   if(lift){V.w.forEach(x=>{let p=`M${x},${410-(big?56:48)}`;const top=340-lift-48,bot=410-(big?56:48)-20;for(let i=0;i<=6;i++)p+=` L${x+(i%2?10:-10)},${(bot-(bot-top)*i/6).toFixed(1)}`;s+=`<path d="${p}" fill="none" stroke="#d27d4f" stroke-width="5" stroke-linejoin="round"/>`;});}
