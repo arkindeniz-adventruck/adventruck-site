@@ -625,7 +625,8 @@ def build():
     (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>', encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
     if CUSTOM_DOMAIN:
-        (OUT / "CNAME").write_text("adventruck.com\n", encoding="utf-8")
+        (OUT / "google9e20a38b67bf4e1b.html").write_text("google-site-verification: google9e20a38b67bf4e1b.html", encoding="utf-8")
+    (OUT / "CNAME").write_text("adventruck.com\n", encoding="utf-8")
     if BASE:
         for f in OUT.rglob("*.html"):
             h = f.read_text(encoding="utf-8")
