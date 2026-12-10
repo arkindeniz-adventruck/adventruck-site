@@ -648,7 +648,7 @@ def build_en(tr_posts):
     <p class="eyebrow">Where to start?</p>
     <h2>Start wherever you're curious.</h2>
     <div class="grid four">
-      <a class="tile" href="/en/category/stories/">{img('hikaye-papaz-kapak2.jpg', 'Aerial view of Papaz Bay's turquoise water and the camp on the beach')}<span><strong>Camp & Road Stories</strong><em>Where we've been and what happened on the way →</em></span></a>
+      <a class="tile" href="/en/category/stories/">{img('hikaye-papaz-kapak2.jpg', 'Aerial view of the turquoise water at Papaz Bay and the camp on the beach')}<span><strong>Camp & Road Stories</strong><em>Where we've been and what happened on the way →</em></span></a>
       <a class="tile" href="/en/category/gear/">{img('kategori-ekipman.jpg', 'Awning and vehicles at a campsite')}<span><strong>Gear Reviews</strong><em>The kit we use and what we learned in the field →</em></span></a>
       <a class="tile" href="/en/category/vehicles/">{img('kategori-arac.jpg', 'Camper and Adventruck cooler at a campsite')}<span><strong>Vehicles & Campers</strong><em>Our Hilux and the rigs we've reviewed →</em></span></a>
       <a class="tile" href="/en/category/guides/">{img('karli-kamp.jpg', 'Camping in a snowy forest')}<span><strong>Guides</strong><em>Off-road driving, tyre pressure, winter camping and more →</em></span></a>
