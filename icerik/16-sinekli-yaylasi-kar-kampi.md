@@ -66,7 +66,7 @@ Pazar günü çıkışta zemin yumuşamış, yer yer buza kesmişti. Karavanla �
 
 ## Bu kamptan öğrendiklerimiz
 
-- Kar başladığı an zinciri tak, üşenme. Zincirle sorun yaşamadık, sorunlar hep zinciri taktıktan sonra çıktı.
+- Kar başladığı an zinciri tak, üşenme. Biz zinciri erken taktık; zorlu yerler zincir takıldıktan sonra karşımıza çıktı ve hepsini zincir sayesinde aştık.
 - Zinciri evde bir kez takıp dene. Lastik ölçüsünün tuttuğundan ve nasıl takıldığından emin ol.
 - Karavan çekiyorsan ön tekerlere de zincir düşün. Arkadan asılan yük ön tekerlerin yön tutmasını zorlaştırabiliyor.
 - Kar kampına çekme karavanla gidilecekse karavanın yerden yüksekliği çok önemli.
