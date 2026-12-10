@@ -347,7 +347,7 @@ def page(path, title, description, body, og_image="hero.jpg", jsonld=None, activ
     nav = "".join(
         f'<li><a href="{h}"{" aria-current=\"page\"" if h == active else ""}>{esc(t)}</a></li>' for h, t in navlist
     )
-    foot_extra = [] if lang == "en" else [("/kamp-araci-tasarla/", "Kamp Aracını Tasarla")]
+    foot_extra = [] if lang == "en" else [("/kamp-araci-agirlik-hesaplayici/", "Ağırlık Hesaplayıcı")]
     foot_links = "".join(f'<li><a href="{h}">{esc(t)}</a></li>' for h, t in navlist[1:] + foot_extra)
     switch_href = alt or L["switch_home"]
     hreflang = ""
@@ -512,11 +512,11 @@ def build():
   <div class="wrap split">
     <div>
       <p class="eyebrow">Yeni</p>
-      <h2>Kendi kamp aracını tasarla</h2>
-      <p>Pikap, SUV ya da kompakt 4x4 seç. Arazi lastiği, yükseltme, şnorkel, tavan platformu, araç üstü çadır ve tente ekle; aracının nasıl değiştiğini ve kaç kilo eklediğini gör.</p>
-      <a class="btn" href="/kamp-araci-tasarla/">Tasarlamaya başla →</a>
+      <h2>Kamp aracı ağırlık hesaplayıcı</h2>
+      <p>Araca eklediğimiz her ekipman sürüşü ve konforu etkiliyor. Ruhsatındaki ağırlıkları gir, lastikten çadıra ekipmanlarını seç; toplam ağırlığı, kalan taşıma kapasiteni ve tavan yükünü anında gör.</p>
+      <a class="btn" href="/kamp-araci-agirlik-hesaplayici/">Hesaplamaya başla →</a>
     </div>
-    <a href="/kamp-araci-tasarla/">{img('kamp-araci-tasarla.jpg', 'Arazi lastikli, tavan çadırı ve tenteli bir kamp pikabının çizimi')}</a>
+    <a href="/kamp-araci-agirlik-hesaplayici/">{img('kamp-araci-tasarla.jpg', 'Arazi lastikli, tavan çadırı ve tenteli bir kamp pikabının çizimi')}</a>
   </div>
 </section>
 
@@ -598,9 +598,9 @@ def build():
          (ROOT / "assets" / "hakkimizda.html").read_text(encoding="utf-8"), active="/hakkimizda/", alt="/en/about/")
 
     # Kamp aracını tasarla
-    page("/kamp-araci-tasarla/", "Kendi Kamp Aracını Tasarla",
-         "Pikap, SUV ya da kompakt 4x4 seç; arazi lastiği, yükseltme, şnorkel, tavan platformu, araç üstü çadır ve tente ekle, aracının nasıl değiştiğini gör.",
-         (ROOT / "assets" / "arac-tasarla.html").read_text(encoding="utf-8"), active="/kamp-araci-tasarla/")
+    page("/kamp-araci-agirlik-hesaplayici/", "Kamp Aracı Ağırlık Hesaplayıcı",
+         "Kamp ve offroad ekipmanları aracına kaç kilo ekliyor? Ruhsatındaki ağırlıkları gir, lastikten çadıra ekipmanları seç; toplam ağırlığı, kalan taşıma kapasitesini ve tavan yükünü hesapla.",
+         (ROOT / "assets" / "arac-tasarla.html").read_text(encoding="utf-8"), active="/kamp-araci-agirlik-hesaplayici/")
 
     # İletişim
     contact = (ROOT / "assets" / "iletisim.html").read_text(encoding="utf-8").replace("{FORM_EMAIL}", FORM_EMAIL).replace("{SITE_URL}", SITE_URL)
