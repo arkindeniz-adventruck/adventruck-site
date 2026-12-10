@@ -28,6 +28,16 @@ EN_CATEGORIES = {
 
 EN_POSTS = [
     {
+        "slug": "ayvalik-maden-island-beach-camp",
+        "tr_slug": "ayvalik-maden-adasi-deniz-kampi",
+        "file": "en/20-ayvalik-maden-island-beach-camp.md",
+        "title": "Maden Island, Ayvalık: A Beach Camp While Dodging the Wind",
+        "card_title": "Maden Island, Ayvalık: A Beach Camp While Dodging the Wind",
+        "seo_title": "Maden Island Beach Camp, Ayvalık: Two Nights on the Sand with a Trailer Caravan",
+        "meta": "A 4x4 beach camp with a trailer caravan opposite Maden Island in Ayvalık, Türkiye: route card, choosing a bay by the wind, driving onto the sand, paddling to the island and lessons learned.",
+        "summary": "Dodging the north wind, we set up in a south-facing bay in Ayvalık: a caravan on the beach, SUPs to Maden Island and a shade shelter in the sea.",
+    },
+    {
         "slug": "arb-swag",
         "tr_slug": "arb-swag-cadir",
         "file": "en/19-arb-swag.md",

@@ -50,6 +50,18 @@ CATEGORIES = {
 # Yazılar: en yeni en üstte. "tarih" sıralama ve sitemap için kullanılır.
 POSTS = [
     {
+        "slug": "ayvalik-maden-adasi-deniz-kampi",
+        "file": "20-ayvalik-maden-adasi-deniz-kampi.md",
+        "title": "Ayvalık Maden Adası: Rüzgârdan Kaçarken Bir Deniz Kampı",
+        "card_title": "Ayvalık Maden Adası: Rüzgârdan Kaçarken Bir Deniz Kampı",
+        "seo_title": "Ayvalık Maden Adası Deniz Kampı: Çekme Karavanla Kumsalda 2 Gece",
+        "meta": "Ayvalık'ta Maden Adası'nın karşısındaki kumsalda 4x4 ve çekme karavanla deniz kampı: rota kartı, rüzgâra göre koy seçimi, kumsala giriş, SUP ile adaya geçiş ve öğrendiklerimiz.",
+        "summary": "Kuzey rüzgârından kaçıp Ayvalık'ta güneye bakan bir koya kurulduk: kumsalda karavan, SUP ile Maden Adası ve denizin içinde gölgelik.",
+        "cats": ["kamp-ve-yol-hikayeleri"],
+        "image": "hikaye-ayvalik-kapak.jpg",
+        "date": "2026-12-10",
+    },
+    {
         "slug": "arb-swag-cadir",
         "file": "19-arb-swag-cadir.md",
         "title": "ARB Swag Çadır: Overlander'ların En Sevdiği Çadır",
