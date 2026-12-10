@@ -656,11 +656,10 @@ DISCLOSE = {
 
 
 def disclose(slug, lang="tr"):
-    d = DISCLOSE.get(slug)
-    if not d:
+    if slug not in DISCLOSE:
         return ""
-    word, text = ("Reklam", d[0]) if lang == "tr" else ("Ad", d[1])
-    return f'<p class="ad-label"><strong>{word}</strong> · {esc(text)}</p>'
+    text = "#Reklam #İşBirliği" if lang == "tr" else "#Ad #Partnership"
+    return f'<p class="ad-label"><strong>{text}</strong></p>'
 
 
 def build_en(tr_posts):
