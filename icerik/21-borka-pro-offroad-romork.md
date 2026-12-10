@@ -3,11 +3,11 @@ baslik: "Borka Pro: Karavan Yerine Offroad Kamp Römorku"
 kategori: [Araç ve Karavan]
 ---
 
-2025 yazında, her yaz yaptığımız gibi ekipçe Ayvalık'a, Badavut'taki bakir koyumuza gittik. Bu kampın bir farkı vardı: Hilux'ın arkasında uzun zamandır merak ettiğim bir römork vardı. Çarpışan Türk'ün ürettiği bağımsız süspansiyonlu offroad kamp römorku **Borka Pro**.
+2025 yazında, her yaz yaptığımız gibi ekipçe Ayvalık'a, Badavut'taki bakir koyumuza gittik. Bu kampın bir farkı vardı: Hilux'ın arkasında uzun zamandır merak ettiğim bir römork vardı. ÇARPIŞANTÜRK'ün ürettiği bağımsız süspansiyonlu offroad kamp römorku **Borka Pro**.
 
 | Römork kartı | |
 | --- | --- |
-| Model | Çarpışan Türk Borka Pro |
+| Model | ÇARPIŞANTÜRK Borka Pro |
 | Ağırlık | Yaklaşık 580 kg (boş) |
 | Yürüyen | Bağımsız süspansiyon, MT (mud terrain) offroad lastikler, arkada stepne |
 | Uyku | Üstünde 150x200 cm alüminyum kabuklu araç üstü çadır |
@@ -15,13 +15,13 @@ kategori: [Araç ve Karavan]
 | Su | 65 litre temiz su deposu, hidrofor, dış duş |
 | Enerji | Güneş paneli, MPPT şarj kontrolcüsü, 100 Ah jel akü, 12 V ve USB çıkışlar, 220 V dış enerji girişi |
 | Diğer | İki bölmeli buzdolabı, 270 derece tente, duş ve tuvalet kabini, kum paletleri, geniş yük bölmesi |
-| Nerede? | Çarpışan Türk, Yalova |
+| Nerede? | ÇARPIŞANTÜRK, Yalova |
 
 ## Bu tarz römorklar neden bu kadar sevilir?
 
 Offroad kamp römorkları özellikle Avustralya'da çok yaygın. Uzun, bozuk ve tozlu yollarda aracın arkasına bütün kamp düzenini takıp yola çıkmak orada bir kültür hâline gelmiş. Türkiye'de de bu römorklar çok işe yarıyor. Yaylalara, ıssız koylara giden yollarımız da hiç kolay değil.
 
-Çarpışan Türk'ün Borka Pro'su uzun süredir merak ettiğim bir araçtı. Ben de eski karavanımı satmıştım ve daha kompakt bir düzene geçmeyi düşünüyordum. Güzel bir deniz kampı denk geldi, Borka Pro'yu deneme amaçlı Çarpışan Türk'ten aldım ve Badavut'a onunla gittik.
+ÇARPIŞANTÜRK'ün Borka Pro'su uzun süredir merak ettiğim bir araçtı. Ben de eski karavanımı satmıştım ve daha kompakt bir düzene geçmeyi düşünüyordum. Güzel bir deniz kampı denk geldi, Borka Pro'yu deneme amaçlı ÇARPIŞANTÜRK'ten aldım ve Badavut'a onunla gittik.
 
 <figure><img src="/img/borka-badavut.jpg" alt="Ayvalık Badavut'ta denize uzanan kumsal ve kampa giden toprak yol, havadan görünüm" loading="lazy"><figcaption>Badavut'taki koyumuz. Buraya yalnızca 4x4 araçlarla gelinebiliyor.</figcaption></figure>
 
@@ -79,7 +79,7 @@ Bir de 270 derece açılan bir yan tente var. Hem mutfak tarafını hem arkayı 
 
 ### Küçük ama önemli detaylar
 
-- **Destek ayakları:** Arkada iki destek ayağı var. Çadırda yatarken römorkun sallanmasını önlüyorlar. Ayakları tam açarsanız römork "zımba gibi" yere basıyor. Çoğu üretici önde pilot teker olduğu için ikinci bir ayak koymaz. Çarpışan Türk öne de bir destek ayağı koymuş.
+- **Destek ayakları:** Arkada iki destek ayağı var. Çadırda yatarken römorkun sallanmasını önlüyorlar. Ayakları tam açarsanız römork "zımba gibi" yere basıyor. Çoğu üretici önde pilot teker olduğu için ikinci bir ayak koymaz. ÇARPIŞANTÜRK öne de bir destek ayağı koymuş.
 - **Korumalı LED stoplar:** Sağa sola çarptığınızda kırılmasın diye stopların önünde koruma var.
 - **Kum paletleri:** Standart olarak geliyor, römorkun üstünde taşınıyor.
 - **Renk:** Borka Pro serisine özel bir renk. Doğaya da araca da çok yakışıyor.
@@ -98,9 +98,9 @@ Bir de şunu söyleyeyim: Römork işlerine uzakken çevremdekiler "Römork dedi
 - **Destek ayaklarını tam aç.** Ayakları yere iyi bastırmadığımızda çadırda hafif bir sallantı oldu. Tam açınca hiç kalmadı.
 - **Karda zincir planla.** Römork 580 kilo, çok ağır değil. Ama kışın arazide arkada ne çekerseniz çekin aracı zorlar. Karlı yollar için zincir şart.
 
-## Çarpışan Türk'ü ziyaret edin
+## ÇARPIŞANTÜRK'ü ziyaret edin
 
-Çarpışan Türk'ün Yalova'da güzel bir showroom'u var. Yolu düşen olursa Borka Pro'yu ve diğer modellerini yakından incelemesini tavsiye ederim. Ertesi yaz Çarpışan Türk'ün offroad çekme karavanı Cross'la yaptığımız kampı da [Ayvalık Maden Adası yazısında](/yazi/ayvalik-maden-adasi-deniz-kampi/) anlattık.
+ÇARPIŞANTÜRK'ün Yalova'da güzel bir showroom'u var. Yolu düşen olursa Borka Pro'yu ve diğer modellerini yakından incelemesini tavsiye ederim. Ertesi yaz ÇARPIŞANTÜRK'ün offroad çekme karavanı Cross'la yaptığımız kampı da [Ayvalık Maden Adası yazısında](/yazi/ayvalik-maden-adasi-deniz-kampi/) anlattık.
 
 Borka Pro'nun bütün detaylarını, Badavut'taki kampımızı ve tekne turumuzu videoda anlattık:
 

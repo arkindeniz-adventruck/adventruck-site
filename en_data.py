@@ -33,9 +33,9 @@ EN_POSTS = [
         "file": "en/21-borka-pro-offroad-trailer.md",
         "title": "Borka Pro: An Off-Road Camper Trailer Instead of a Caravan",
         "card_title": "Borka Pro: An Off-Road Camper Trailer Instead of a Caravan",
-        "seo_title": "Çarpışan Türk Borka Pro Review: Off-Road Camper Trailer with Independent Suspension",
-        "meta": "We tested the Çarpışan Türk Borka Pro off-road camper trailer on a beach camp at Badavut, Ayvalık: independent suspension, rear kitchen, rooftop tent, fridge, water and power, and who it suits.",
-        "summary": "At Badavut in Ayvalık we tried Çarpışan Türk's off-road camper trailer with independent suspension: its kitchen, tent, cargo space and who it's perfect for.",
+        "seo_title": "ÇARPIŞANTÜRK Borka Pro Review: Off-Road Camper Trailer with Independent Suspension",
+        "meta": "We tested the ÇARPIŞANTÜRK Borka Pro off-road camper trailer on a beach camp at Badavut, Ayvalık: independent suspension, rear kitchen, rooftop tent, fridge, water and power, and who it suits.",
+        "summary": "At Badavut in Ayvalık we tried ÇARPIŞANTÜRK's off-road camper trailer with independent suspension: its kitchen, tent, cargo space and who it's perfect for.",
     },
     {
         "slug": "ayvalik-maden-island-beach-camp",

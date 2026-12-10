@@ -3,7 +3,7 @@ baslik: "Ayvalık Maden Adası: Rüzgârlı Bir Deniz Kampı"
 kategori: [Kamp ve Yol Hikâyeleri]
 ---
 
-Rotamız Biga'ydı ama kuzey rüzgârı planı değiştirdi. Güneye bakan bir koy aradık ve Ayvalık'ta, Maden Adası'nın karşısındaki Ladik Plajı'nı bulduk. Bu kampa yeni bir de misafirimiz vardı: Çarpışan Türk'ün offroad çekme karavanı Cross.
+Rotamız Biga'ydı ama kuzey rüzgârı planı değiştirdi. Güneye bakan bir koy aradık ve Ayvalık'ta, Maden Adası'nın karşısındaki Ladik Plajı'nı bulduk. Bu kampa yeni bir de misafirimiz vardı: ÇARPIŞANTÜRK'ün offroad çekme karavanı Cross.
 
 | Rota kartı | |
 | --- | --- |
@@ -24,7 +24,7 @@ Adanın eski Rumca adı Pirgos, yani "kule". Cunda ile Maden Adası arasındaki 
 
 Asıl planımız Biga'da kamp yapmaktı. Ama orada kalacağımız yer kuzeye bakıyordu ve hafta sonu kuzeyden sert rüzgâr bekleniyordu. Geçen yaz yine bu zamanlarda Ayvalık'ta, başka bir koyda kamp yapmış ve rüzgârla epey uğraşmıştık. Bu sefer önceden davrandık ve arkasında tepe olan, güneye bakan bir koy seçtik. Bazı arkadaşlarımız daha önce orada kamp yapmıştı.
 
-Sabah İstanbul'dan Yalova feribotuna bindik. Yalova'da küçük bir sürprizimiz vardı: Çarpışan Türk'e uğrayıp yeni ürettikleri offroad çekme karavan Cross'u teslim aldık. Bu kampı onunla yapacaktık. Bursa'da ekibin geri kalanıyla buluştuk, Berk Grand California'sıyla oradan katıldı.
+Sabah İstanbul'dan Yalova feribotuna bindik. Yalova'da küçük bir sürprizimiz vardı: ÇARPIŞANTÜRK'e uğrayıp yeni ürettikleri offroad çekme karavan Cross'u teslim aldık. Bu kampı onunla yapacaktık. Bursa'da ekibin geri kalanıyla buluştuk, Berk Grand California'sıyla oradan katıldı.
 
 ## Karavanla otoyol
 

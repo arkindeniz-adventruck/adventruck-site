@@ -54,9 +54,9 @@ POSTS = [
         "file": "21-borka-pro-offroad-romork.md",
         "title": "Borka Pro: Karavan Yerine Offroad Kamp Römorku",
         "card_title": "Borka Pro: Karavan Yerine Offroad Kamp Römorku",
-        "seo_title": "Çarpışan Türk Borka Pro İnceleme: Bağımsız Süspansiyonlu Offroad Kamp Römorku",
-        "meta": "Çarpışan Türk Borka Pro offroad kamp römorkunu Ayvalık Badavut'ta deniz kampında denedik: bağımsız süspansiyon, arka mutfak, araç üstü çadır, buzdolabı, su ve enerji sistemi, kimler için uygun.",
-        "summary": "Ayvalık Badavut'ta Çarpışan Türk'ün bağımsız süspansiyonlu offroad kamp römorkunu denedik: mutfağı, çadırı, yük bölmesi ve kimler için biçilmiş kaftan olduğu.",
+        "seo_title": "ÇARPIŞANTÜRK Borka Pro İnceleme: Bağımsız Süspansiyonlu Offroad Kamp Römorku",
+        "meta": "ÇARPIŞANTÜRK Borka Pro offroad kamp römorkunu Ayvalık Badavut'ta deniz kampında denedik: bağımsız süspansiyon, arka mutfak, araç üstü çadır, buzdolabı, su ve enerji sistemi, kimler için uygun.",
+        "summary": "Ayvalık Badavut'ta ÇARPIŞANTÜRK'ün bağımsız süspansiyonlu offroad kamp römorkunu denedik: mutfağı, çadırı, yük bölmesi ve kimler için biçilmiş kaftan olduğu.",
         "cats": ["arac-ve-karavan"],
         "image": "borka-kapak.jpg",
         "date": "2026-12-10",
@@ -721,7 +721,7 @@ DISCLOSE = {
     "evo-corse-dakar-super-zero": ("Bu yazıdaki ürün Huma Oto tarafından sağlandı.", "The product in this post was provided by Huma Oto."),
     "adventruck-hilux": ("Bu yazıdaki bazı ARB ürünleri Tarotomotiv (Taroto Store), Ironman ürünleri Huma Oto tarafından sağlandı.", "Some of the ARB products in this post were provided by Tarotomotiv (Taroto Store) and the Ironman products by Huma Oto."),
     "borka-pro-offroad-kamp-romorku": ("", ""),
-    "ayvalik-maden-adasi-deniz-kampi": ("Bu yazı Çarpışan Türk ile ücretli iş birliği içerir; Cross karavan Çarpışan Türk tarafından sağlandı.", "This post includes a paid partnership with Çarpışan Türk; the Cross caravan was provided by Çarpışan Türk."),
+    "ayvalik-maden-adasi-deniz-kampi": ("Bu yazı ÇARPIŞANTÜRK ile ücretli iş birliği içerir; Cross karavan ÇARPIŞANTÜRK tarafından sağlandı.", "This post includes a paid partnership with ÇARPIŞANTÜRK; the Cross caravan was provided by ÇARPIŞANTÜRK."),
     "kampciya-hediye-rehberi": ("Bu rehberde Tarotomotiv (Taroto Store) ve Huma Oto'nun ürünlerine yer verilmiştir. Hepsiburada linkleri satış ortaklığı (Link Gelir) linkidir; bu linklerden yapılan alışverişlerden komisyon alırız.", "This guide features products from Tarotomotiv (Taroto Store) and Huma Oto. The Hepsiburada links are affiliate links; we earn a commission on purchases made through them."),
 }
 

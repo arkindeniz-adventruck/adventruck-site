@@ -2,7 +2,7 @@
 baslik: "Maden Island, Ayvalık: A Windy Beach Camp"
 ---
 
-Our plan was Biga, but the north wind changed it. We looked for a bay facing south and found Ladik Beach in Ayvalık, opposite Maden Island. We also had a new guest on this trip: the Cross, an off-road trailer caravan made by Çarpışan Türk.
+Our plan was Biga, but the north wind changed it. We looked for a bay facing south and found Ladik Beach in Ayvalık, opposite Maden Island. We also had a new guest on this trip: the Cross, an off-road trailer caravan made by ÇARPIŞANTÜRK.
 
 | Route card | |
 | --- | --- |
@@ -23,7 +23,7 @@ Its old Greek name is Pyrgos, meaning "tower". The bay between Cunda and Maden I
 
 Our original plan was to camp in Biga. But the spot faced north, and strong northerly winds were forecast for the weekend. Last summer, around the same time, we had camped at another bay in Ayvalık and spent the whole trip fighting the wind. This time we planned ahead and chose a south-facing bay with a hill behind it. Some friends had camped there before.
 
-In the morning we took the ferry from Istanbul to Yalova. In Yalova we had a small surprise: we stopped at Çarpışan Türk to pick up the Cross, their new off-road trailer caravan. We would be camping with it this time. In Bursa we met the rest of the crew, and Berk joined with his Grand California.
+In the morning we took the ferry from Istanbul to Yalova. In Yalova we had a small surprise: we stopped at ÇARPIŞANTÜRK to pick up the Cross, their new off-road trailer caravan. We would be camping with it this time. In Bursa we met the rest of the crew, and Berk joined with his Grand California.
 
 ## Towing on the motorway
 

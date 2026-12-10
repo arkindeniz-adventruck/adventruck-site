@@ -3,11 +3,11 @@ baslik: "Borka Pro: An Off-Road Camper Trailer Instead of a Caravan"
 kategori: [Vehicles & Campers]
 ---
 
-In summer 2025, as we do every summer, our crew headed to our untouched bay at Badavut in Ayvalık. This camp had one difference: behind the Hilux was a trailer I had been curious about for a long time. The **Borka Pro**, an off-road camper trailer with independent suspension, built by the Turkish maker Çarpışan Türk.
+In summer 2025, as we do every summer, our crew headed to our untouched bay at Badavut in Ayvalık. This camp had one difference: behind the Hilux was a trailer I had been curious about for a long time. The **Borka Pro**, an off-road camper trailer with independent suspension, built by the Turkish maker ÇARPIŞANTÜRK.
 
 | Trailer card | |
 | --- | --- |
-| Model | Çarpışan Türk Borka Pro |
+| Model | ÇARPIŞANTÜRK Borka Pro |
 | Weight | About 580 kg (empty) |
 | Running gear | Independent suspension, MT (mud terrain) off-road tyres, spare wheel at the back |
 | Sleeping | 150x200 cm aluminium hard-shell rooftop tent |
@@ -15,13 +15,13 @@ In summer 2025, as we do every summer, our crew headed to our untouched bay at B
 | Water | 65-litre fresh water tank, water pump, outdoor shower |
 | Power | Solar panel, MPPT charge controller, 100 Ah gel battery, 12 V and USB outlets, 220 V shore power inlet |
 | Other | Two-compartment fridge, 270-degree awning, shower and toilet enclosure, recovery boards, large cargo space |
-| Where? | Çarpışan Türk, Yalova, Türkiye |
+| Where? | ÇARPIŞANTÜRK, Yalova, Türkiye |
 
 ## Why people love these trailers
 
 Off-road camper trailers are especially common in Australia. Hooking your whole camp setup to the back of the car and heading down long, rough, dusty roads has become a culture there. They are very useful in Türkiye too. The roads to our plateaus and remote bays are anything but easy.
 
-The Borka Pro was something I had wanted to try for a long time. I had sold my old caravan and was thinking about moving to a more compact setup. A good beach camp came up, so I took the Borka Pro from Çarpışan Türk for a trial and we went to Badavut with it.
+The Borka Pro was something I had wanted to try for a long time. I had sold my old caravan and was thinking about moving to a more compact setup. A good beach camp came up, so I took the Borka Pro from ÇARPIŞANTÜRK for a trial and we went to Badavut with it.
 
 <figure><img src="/img/borka-badavut.jpg" alt="Aerial view of the beach and dirt track leading to the camp at Badavut, Ayvalık" loading="lazy"><figcaption>Our bay at Badavut. Only 4x4s can get here.</figcaption></figure>
 
@@ -79,7 +79,7 @@ There is also an awning that opens 270 degrees and covers both the kitchen side 
 
 ### Small but important details
 
-- **Support legs:** There are two support legs at the back that stop the trailer rocking while you sleep in the tent. With the legs fully down, it stands rock solid. Most makers skip a front leg because of the jockey wheel. Çarpışan Türk added one at the front too.
+- **Support legs:** There are two support legs at the back that stop the trailer rocking while you sleep in the tent. With the legs fully down, it stands rock solid. Most makers skip a front leg because of the jockey wheel. ÇARPIŞANTÜRK added one at the front too.
 - **Protected LED tail lights:** The lights have guards so they don't break if you knock them.
 - **Recovery boards:** Standard, carried on top of the trailer.
 - **Colour:** A special colour for the Borka Pro series that suits both nature and the car.
@@ -98,9 +98,9 @@ One more thing. Before I got into trailers, people around me used to say, "What'
 - **Put the support legs fully down.** When the legs weren't firmly on the ground, the tent rocked slightly. Fully down, it stopped completely.
 - **Plan for chains in snow.** At 580 kg the trailer isn't heavy, but anything you tow will strain the car off-road in winter. Chains are a must on snowy roads.
 
-## Visit Çarpışan Türk
+## Visit ÇARPIŞANTÜRK
 
-Çarpışan Türk has a nice showroom in Yalova. If you are in the area, I recommend taking a close look at the Borka Pro and their other models. The following summer we camped with their off-road trailer caravan, the Cross; you can read about it in our [Maden Island, Ayvalık post](/en/blog/ayvalik-maden-island-beach-camp/).
+ÇARPIŞANTÜRK has a nice showroom in Yalova. If you are in the area, I recommend taking a close look at the Borka Pro and their other models. The following summer we camped with their off-road trailer caravan, the Cross; you can read about it in our [Maden Island, Ayvalık post](/en/blog/ayvalik-maden-island-beach-camp/).
 
 We covered every detail of the Borka Pro, our camp at Badavut and our boat trip in the video (in Turkish):
 
