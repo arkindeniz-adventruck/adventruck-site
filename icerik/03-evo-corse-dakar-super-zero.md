@@ -31,3 +31,5 @@ Aracımızda 17×8,5 ET0 ölçüsünü tercih ettik. Mevcut BFGoodrich KM3 265/7
 Montaj sonrasında en çok hoşumuza giden şey, jantların Hilux'ın genel duruşuyla bütünleşmesi oldu. Tasarımı, lastiklerle birlikte oluşturduğu görünüm ve aracın üzerindeki diğer ekipmanlarla uyumu, aradığımız görüntüyü tamamladı. Bizim için bu değişimin anlamı, beğendiğimiz bir tasarımı arazi ve kamp odaklı bir ürünle bir araya getirmekti. Dakar Super Zero'yu seçmemizin temelinde de bu denge yatıyor. Jantlarımızı Hüma Oto'dan temin ettik. Ürünü incelemek isteyenler için satın alma bağlantısını aşağıda paylaşıyoruz.
 
 <p><a class="btn" href="https://www.humaoto.com/urun/se533003c111-8-5x17-dakar-super-zero-6x139-7-mat-bronz-jant" target="_blank" rel="noopener">Ürünü Hüma Oto'da İncele ↗</a> <a class="btn" href="https://evocorse.com/en/dakarsuperzero-17/" target="_blank" rel="noopener">Üretici teknik bilgileri: EVO Corse DakarSuperZero 17 ↗</a></p>
+
+Jant genişliği ve ET değişiminin tekerleği kaç milimetre dışarı çıkaracağını, lastik ebatı değişiminin çapa ve kilometre saatine etkisini [Lastik ve Jant Hesaplayıcı](/lastik-ve-jant-hesaplayici/) ile kendi aracın için hesaplayabilirsin.

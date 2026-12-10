@@ -334,6 +334,7 @@ NAV = [
     ("/kategori/rehberler/", "Rehberler", [
         ("/kategori/rehberler/", "Tüm Rehberler"),
         ("/kamp-araci-agirlik-hesaplayici/", "Kamp Aracı Ağırlık Hesaplayıcı"),
+        ("/lastik-ve-jant-hesaplayici/", "Lastik ve Jant Hesaplayıcı"),
     ]),
     ("/iletisim/", "İletişim"),
 ]
@@ -452,7 +453,7 @@ def page(path, title, description, body, og_image="hero.jpg", jsonld=None, activ
     calc = "" if lang == "en" else ('<a class="chip calc" href="/kamp-araci-agirlik-hesaplayici/">'
             '<svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path d="M8 2v12M3 14h10M3 5h10M3 5 1 10h4zM13 5l-2 5h4z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>'
             'Ağırlık Hesaplayıcı</a>')
-    foot_extra = [("/en/work-with-us/", "Work With Us")] if lang == "en" else [("/kamp-araci-agirlik-hesaplayici/", "Ağırlık Hesaplayıcı"), ("/etkinlikler/", "Etkinlikler"), ("/is-birligi/", "Reklam ve İş Birliği")]
+    foot_extra = [("/en/work-with-us/", "Work With Us")] if lang == "en" else [("/kamp-araci-agirlik-hesaplayici/", "Ağırlık Hesaplayıcı"), ("/lastik-ve-jant-hesaplayici/", "Lastik ve Jant Hesaplayıcı"), ("/etkinlikler/", "Etkinlikler"), ("/is-birligi/", "Reklam ve İş Birliği")]
     foot_links = "".join(f'<li><a href="{i[0]}">{esc(i[1])}</a></li>' for i in list(navlist[1:]) + foot_extra)
     switch_href = alt or L["switch_home"]
     hreflang = ""
@@ -717,6 +718,11 @@ def build():
          "Adventruck ile marka iş birliği: ürün deneyimi, araç ve karavan incelemesi, kamp sponsorluğu ve ortak etkinlikler. 16.000+ Instagram, 8.100+ YouTube takipçisi.",
          (ROOT / "assets" / "is-birligi.html").read_text(encoding="utf-8"), active="/is-birligi/", alt="/en/work-with-us/")
 
+    # Lastik ve jant
+    page("/lastik-ve-jant-hesaplayici/", "Lastik ve Jant Hesaplayıcı: Ebat, Çap ve ET Farkı",
+         "Offroad için büyük lastiğe geçerken orijinal lastikle kaç cm ve kaç inç fark olduğunu hesapla. A/T, M/T, R/T ve kış lastiği farkları, lastik ebatı okuma, jant ET ve PCD rehberi.",
+         (ROOT / "assets" / "lastik-jant.html").read_text(encoding="utf-8"), active="/lastik-ve-jant-hesaplayici/")
+
     # Kamp aracını tasarla
     page("/kamp-araci-agirlik-hesaplayici/", "Kamp Aracı Ağırlık Hesaplayıcı",
          "Kamp ve offroad ekipmanları aracına kaç kilo ekliyor? Ruhsatındaki ağırlıkları gir, lastikten çadıra ekipmanları seç; toplam ağırlığı, kalan taşıma kapasitesini ve tavan yükünü hesapla.",
@@ -739,7 +745,7 @@ def build():
     en_urls = build_en(posts)
 
     # sitemap, robots, CNAME
-    urls = ["/", "/hakkimizda/", "/etkinlikler/", "/is-birligi/", "/kamp-araci-agirlik-hesaplayici/", "/iletisim/", "/gizlilik/"] + [f"/kategori/{c}/" for c in CATEGORIES] + [f"/yazi/{p['slug']}/" for p in posts] + en_urls
+    urls = ["/", "/hakkimizda/", "/etkinlikler/", "/is-birligi/", "/kamp-araci-agirlik-hesaplayici/", "/lastik-ve-jant-hesaplayici/", "/iletisim/", "/gizlilik/"] + [f"/kategori/{c}/" for c in CATEGORIES] + [f"/yazi/{p['slug']}/" for p in posts] + en_urls
     sm = "".join(f"<url><loc>{SITE_URL}{u}</loc></url>" for u in urls)
     (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>', encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")

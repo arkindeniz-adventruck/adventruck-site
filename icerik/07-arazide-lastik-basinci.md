@@ -36,3 +36,5 @@ Jant kilidi olmayan jantlarda **12 psi'nin (yaklaşık 0,8 bar) altına inmemeni
 Düşük basınçla asfaltta sürmek fren mesafesini uzatır, yol tutuşunu bozar ve lastiğin aşırı ısınmasına yol açar. Bu yüzden araçta bir **12 V kompresör** ve güvenilir bir **basınç ölçer** bulundurun. Asfalta çıkmadan önce üreticinin önerdiği değerlere geri dönün; bu değer genellikle sürücü kapısının iç kısmındaki etikette yazar. Lastiğin yanağındaki "maksimum basınç" değeri ise kullanım basıncı değildir.
 
 Lastiğin jant yatağından sıyrılmasına karşı geliştirilmiş jantları [EVO Corse Dakar Super Zero](/yazi/evo-corse-dakar-super-zero/) yazımızda anlattık. Arazi sürüşünün diğer temel kuralları için [arazide araç kullanımı rehberimize](/yazi/arazide-arac-kullanimi/) bakabilirsiniz.
+
+Büyük lastiğe geçmeyi düşünüyorsan, mevcut lastiğinle aradaki çap, yükseklik ve kilometre saati farkını [Lastik ve Jant Hesaplayıcı](/lastik-ve-jant-hesaplayici/) ile hesaplayabilirsin.
