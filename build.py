@@ -348,7 +348,7 @@ def stamp_copyright(folder):
     from PIL import Image as _I
     ex = _I.Exif()
     ex[0x013B] = "Adventruck"                                   # Artist
-    ex[0x8298] = f"© {date.today().year} Adventruck - adventruck.com. Izinsiz kullanilamaz / All rights reserved."  # Copyright
+    ex[0x8298] = f"Copyright (c) {date.today().year} Adventruck - adventruck.com. Izinsiz kullanilamaz / All rights reserved."  # Copyright
     ex[0x010E] = "adventruck.com"                               # ImageDescription
     payload = b"Exif\x00\x00" + ex.tobytes()
     seg = b"\xff\xe1" + (len(payload) + 2).to_bytes(2, "big") + payload
