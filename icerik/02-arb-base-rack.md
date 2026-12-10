@@ -37,3 +37,5 @@ Bu ürünü ARB ürünleri satan ve montajını kendi bünyelerinde yapan Taroto
 Montajı ve kullanımı Instagram'daki Reels videomuzda da izleyebilirsiniz.
 
 <p><a class="btn" href="https://www.instagram.com/adventruck/" target="_blank" rel="noopener">Instagram'da izle ↗</a></p>
+
+<img src="/img/arb-base-rack-yakin.jpg" alt="Yağmur damlaları altında ARB BASE Rack logosu ve platforma bağlı tente, yakın çekim" loading="lazy">

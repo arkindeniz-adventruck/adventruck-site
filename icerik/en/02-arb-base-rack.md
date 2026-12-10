@@ -25,3 +25,5 @@ We bought the rack from Tarotomotiv, an ARB dealer in Türkiye that also handles
 You can also see the installation and the rack in use in our Instagram Reels.
 
 <p><a class="btn" href="https://www.instagram.com/adventruck/" target="_blank" rel="noopener">Watch on Instagram ↗</a></p>
+
+<img src="/img/arb-base-rack-yakin.jpg" alt="Close-up of the ARB BASE Rack logo and the awning mounted to the platform, covered in raindrops" loading="lazy">
