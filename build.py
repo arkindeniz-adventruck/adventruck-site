@@ -311,7 +311,10 @@ NAV = [
     ("/kategori/kamp-ve-yol-hikayeleri/", "Kamp ve Yol Hikâyeleri"),
     ("/kategori/ekipman-deneyimleri/", "Ekipman Deneyimleri"),
     ("/kategori/arac-ve-karavan/", "Araç ve Karavan"),
-    ("/kategori/rehberler/", "Rehberler"),
+    ("/kategori/rehberler/", "Rehberler", [
+        ("/kategori/rehberler/", "Tüm Rehberler"),
+        ("/kamp-araci-agirlik-hesaplayici/", "Kamp Aracı Ağırlık Hesaplayıcı"),
+    ]),
     ("/iletisim/", "İletişim"),
 ]
 
@@ -344,11 +347,25 @@ def page(path, title, description, body, og_image="hero.jpg", jsonld=None, activ
     L = STR[lang]
     navlist = NAV_EN if lang == "en" else NAV
     full_title = title if title.endswith(SITE_NAME) else f"{title} | {SITE_NAME}"
-    nav = "".join(
-        f'<li><a href="{h}"{" aria-current=\"page\"" if h == active else ""}>{esc(t)}</a></li>' for h, t in navlist
-    )
+    def cur(h):
+        return ' aria-current="page"' if h == active else ""
+    nav = ""
+    for item in navlist:
+        h, t = item[0], item[1]
+        sub = item[2] if len(item) > 2 else None
+        if sub:
+            on = any(sh == active for sh, _ in sub)
+            subs = "".join(f'<li><a href="{sh}"{cur(sh) if sh != h else ""}>{esc(st)}</a></li>' for sh, st in sub)
+            nav += (f'<li class="has-sub"><a href="{h}"{" aria-current=\"page\"" if on else ""} aria-haspopup="true">{esc(t)}'
+                    f'<svg class="caret" aria-hidden="true" width="10" height="10" viewBox="0 0 10 10"><path d="M2 3.5 5 6.5 8 3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>'
+                    f'<ul class="sub">{subs}</ul></li>')
+        else:
+            nav += f'<li><a href="{h}"{cur(h)}>{esc(t)}</a></li>'
+    calc = "" if lang == "en" else ('<a class="chip calc" href="/kamp-araci-agirlik-hesaplayici/">'
+            '<svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path d="M8 2v12M3 14h10M3 5h10M3 5 1 10h4zM13 5l-2 5h4z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>'
+            'Ağırlık Hesaplayıcı</a>')
     foot_extra = [("/en/work-with-us/", "Work With Us")] if lang == "en" else [("/kamp-araci-agirlik-hesaplayici/", "Ağırlık Hesaplayıcı"), ("/is-birligi/", "Reklam ve İş Birliği")]
-    foot_links = "".join(f'<li><a href="{h}">{esc(t)}</a></li>' for h, t in navlist[1:] + foot_extra)
+    foot_links = "".join(f'<li><a href="{i[0]}">{esc(i[1])}</a></li>' for i in list(navlist[1:]) + foot_extra)
     switch_href = alt or L["switch_home"]
     hreflang = ""
     if alt:
@@ -394,6 +411,7 @@ def page(path, title, description, body, og_image="hero.jpg", jsonld=None, activ
     <a class="chip" href="{YOUTUBE}" target="_blank" rel="noopener">YouTube {ICON_EXT}</a>
     <a class="chip" href="{INSTAGRAM}" target="_blank" rel="noopener">Instagram {ICON_EXT}</a>
     <a class="chip lang" href="{switch_href}" hreflang="{'en' if lang == 'tr' else 'tr'}">{L['switch']}</a>
+    {calc}
   </div>
 </header>
 <main id="icerik">
