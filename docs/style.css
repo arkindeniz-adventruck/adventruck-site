@@ -64,6 +64,7 @@ nav a:hover,nav a[aria-current=page]{border-color:var(--rust)}
 .tile strong{display:block;font:700 1.5rem var(--serif)}
 .tile em{font-style:normal;font-size:.95rem;opacity:.9}
 .card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 1px 2px #0000000d,0 6px 20px #00000008;display:flex}
+a.card{color:inherit;text-decoration:none}
 .card-link{display:flex;flex-direction:column;color:inherit;text-decoration:none;width:100%}
 .card-img{aspect-ratio:4/3;overflow:hidden;background:var(--sand)}
 .card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
@@ -157,3 +158,5 @@ nav a:hover,nav a[aria-current=page]{border-color:var(--rust)}
 .prose figure{margin:1.5em 0}.prose figure img{margin:0 auto .5em}.prose figcaption{font-size:.82rem;color:#6b6b6b;text-align:center}.prose figcaption a{color:inherit}
 
 .prose .pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5em 0}.prose .pair figure{margin:0}.prose .pair img{width:100%;max-height:none;margin:0 0 .4em}
+
+a.card:hover .more,.card-link:hover .more{text-decoration:underline}
