@@ -56,6 +56,8 @@ ARB'nin swag'leri SkyDome adıyla satılıyor ve tek kişilik ve çift kişilik 
 
 Benimki krem rengi, önceki seriden bir model. ARB yeni dönemde SkyDome 3 serisiyle koyu gri ve siyah tonlara geçti; havalandırma pencereleri, kapı kapatma sistemi ve çubuklar yenilendi, içine aydınlatma eklendi. Kampetleri de yeni renklerle revize edildi. Ama ben şimdilik çadırımdan çok memnunum. Özellikle kanvas kumaşı gerçekten çok dayanıklı.
 
+<p><a class="btn" href="https://www.tarotostore.com/urun/arb-tek-kisilik-cadir-4-mevsim-arb-sky-dome-arb-sds102" target="_blank" rel="noopener">ARB SkyDome tek kişilik swag: Taroto Store ↗</a></p>
+
 ## Kimler için uygun?
 
 - **Uygun:** Araç üstü çadır kullanmayan, yer çadırında rahat uyuyamayan, kampı hızlı kurup toplamak isteyenler.
