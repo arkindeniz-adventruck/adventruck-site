@@ -8,7 +8,10 @@ We went with the Deltawing 270-degree awning from Ironman 4x4, the Australian of
 
 According to the manufacturer, the XL gives roughly 25% more shaded area, and that is its main selling point. For us, the goal of the upgrade was simply to enlarge the living space around the vehicle and make our camp layout more comfortable.
 
-<img src="/img/ironman-ustten.jpg" alt="Hilux with the Ironman 270 XL awning open, drone shot from above" loading="lazy">
+<div class="pair">
+<figure><img src="/img/ironman-standart-ustten.jpg" alt="Hilux with the standard Ironman Deltawing 270 awning open, drone shot from above" loading="lazy"><figcaption>Before: the standard Deltawing 270</figcaption></figure>
+<figure><img src="/img/ironman-ustten.jpg" alt="Hilux with the Ironman 270 XL awning open, drone shot from above" loading="lazy"><figcaption>After: the Deltawing 270 XL</figcaption></figure>
+</div>
 
 ## Side walls make the space far more useful
 

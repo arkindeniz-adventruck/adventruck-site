@@ -154,3 +154,5 @@ nav a:hover,nav a[aria-current=page]{border-color:var(--rust)}
 @media (max-width:720px){.prose table{display:block;overflow-x:auto;white-space:nowrap}}
 
 .prose figure{margin:1.5em 0}.prose figure img{margin:0 auto .5em}.prose figcaption{font-size:.82rem;color:#6b6b6b;text-align:center}.prose figcaption a{color:inherit}
+
+.prose .pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5em 0}.prose .pair figure{margin:0}.prose .pair img{width:100%;max-height:none;margin:0 0 .4em}

@@ -18,7 +18,10 @@ Tercihimizi Avustralyalı off-road ve kamp ekipmanları markası Ironman 4x4'ün
 
 Üreticinin belirttiği yaklaşık %25 daha fazla gölgelik alan, XL modelin öne çıkan farkı. Bizim için de bu geçişin amacı, aracın çevresindeki kamp alanını büyütmek ve yerleşimimizi daha rahat yapabilmekti.
 
-<img src="/img/ironman-ustten.jpg" alt="Hilux ve açık Ironman 270 XL tente, üstten drone görüntüsü" loading="lazy">
+<div class="pair">
+<figure><img src="/img/ironman-standart-ustten.jpg" alt="Hilux ve açık standart Ironman Deltawing 270 tente, üstten drone görüntüsü" loading="lazy"><figcaption>Önce: standart Deltawing 270</figcaption></figure>
+<figure><img src="/img/ironman-ustten.jpg" alt="Hilux ve açık Ironman 270 XL tente, üstten drone görüntüsü" loading="lazy"><figcaption>Sonra: Deltawing 270 XL</figcaption></figure>
+</div>
 
 ## Yan duvarlarla daha kullanışlı bir kamp alanı
 
