@@ -28,7 +28,7 @@ Kampçıya hediye almak zor görünür: "Onda zaten her şey var" dersiniz. Ama 
 
 - **Kompresörlü araç buzdolabı:** Bizim de kullandığımız Dometic, ARB gibi kompresörlü bir buzdolabı, buz kalıplı soğutuculara veda ettirir; araçta, evde ve kampta çalışır. Önerimiz: [Evacool EVA55L 55 litre kompresörlü oto buzdolabı](https://app.hb.biz/MjKqGJ446u3H).
 - **Araç tentesi:** Güneşten ve yağmurdan korunacak bir yaşam alanı. Önerimiz: [Ironman Deltawing 270° tente](https://www.humaoto.com/urun/iawn270l045bu-deltawing-270deg-sol-taraftan-tente). (Kendi tentemizi [Ironman 270 XL tente yazısında](/yazi/ironman-270-xl-tente/) anlattık.)
-- **Taşınabilir güç istasyonu ve katlanır güneş paneli:** Buzdolabı, ışık, telefon ve kamera için birkaç gün enerji.
+- **Taşınabilir güç istasyonu ve katlanır güneş paneli:** Buzdolabı, ışık, telefon ve kamera için birkaç gün enerji. Önerimiz: [EcoFlow DELTA 3, 1024 Wh kapasite, 1800 W AC çıkış](https://app.hb.biz/pICzQLMtu21i).
 - **Saklama kutuları:** Alüminyum kutular hem dayanıklı hem de araçta düzeni sağlar.
 - **Araç üstü çadır:** Listenin en büyük kalemi. Almadan önce [araç üstü çadır mı, yer çadırı mı](/yazi/arac-ustu-cadir-mi-yer-cadiri-mi/) karşılaştırmamıza göz atın.
 
