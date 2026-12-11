@@ -18,7 +18,7 @@ As the Adventruck crew, we usually head for the plateaus around İzmit, Sakarya,
 
 ## Ketenlik Plateau
 
-Ketenlik Plateau is a wide upland meadow on the southern slopes of Uludağ, above the village of Soğukpınar. Sources put its altitude between 1,450 and 1,600 metres, and its name is said to come from the flax (keten) once grown in the area. It is surrounded by black pine and beech forest and faces Uludağ's peaks above 2,000 metres, snow-capped in winter. A short walk above the plateau takes you to Aras Waterfall. Hikers and campers come here often, but there are no facilities and almost no phone signal. As it is surrounded by forest, be very careful with fire; the plateau went through a forest fire a few years ago.
+Ketenlik Plateau is a wide upland meadow on the southern slopes of Uludağ, above the village of Soğukpınar. It sits at around 1,600 metres, and its name is said to come from the flax (keten) once grown in the area. It is surrounded by black pine and beech forest and faces Uludağ's peaks above 2,000 metres, snow-capped in winter. A short walk above the plateau takes you to Aras Waterfall. Hikers and campers come here often, but there are no facilities and almost no phone signal. As it is surrounded by forest, be very careful with fire; the plateau went through a forest fire a few years ago.
 
 <figure><img src="/img/ketenlik-konvoy.jpg" alt="Aerial view of five 4x4s driving in line on a dirt track through pine forest" loading="lazy"><figcaption>The convoy on the forest track to camp.</figcaption></figure>
 
