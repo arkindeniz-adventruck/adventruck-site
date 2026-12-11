@@ -62,12 +62,13 @@
       <span>⭐ <b id="tgScore">0</b></span>
       <span>🛍️ <b id="tgBag">0/12</b></span>
       <span class="tg-nat">🌿 <i><em id="tgNat"></em></i></span>
+      <button type="button" class="tg-snd" id="tgSnd" aria-label="Sesi kapat" title="Ses">🔊</button>
     </div>
     <div class="tg-stage">
       <canvas id="tgCv" width="900" height="900" aria-label="Piknik alanında çöp toplama oyunu"></canvas>
       <div class="tg-ov" id="tgOv"></div>
     </div>
-    <p class="tg-help">Telefonda: gitmek istediğin yere dokun ya da parmağını sürükle. Bilgisayarda: tıkla ya da ok tuşlarını kullan. Torba 12 çöp alır. Sol alttaki ♻️ kutusunun yanına giderek boşalt. Uzun süre yerde kalan çöpler rüzgârla göle sürüklenir.</p>
+    <p class="tg-help">Telefonda: gitmek istediğin yere dokun ya da parmağını sürükle. Bilgisayarda: tıkla ya da ok tuşlarını kullan. Torba 12 çöp alır. Sol alttaki ♻️ kutusunun yanına giderek boşalt. Uzun süre yerde kalan çöpler rüzgârla göle sürüklenir. Sesi 🔊 düğmesiyle kapatabilirsin; art arda hızlı topladıkça notalar yükselir.</p>
   </div>
 </section>
 
@@ -103,6 +104,7 @@
 .tg-panel .btns{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
 .tg-panel .wa{background:#25d366 !important;border-color:#25d366 !important}
 .tg-panel .msg{font-family:var(--serif);font-size:1.1rem;color:var(--forest);margin-top:.8em}
+.tg-snd{font-size:1.1rem;background:none;border:1px solid #ffffff33;border-radius:6px;padding:2px 8px;cursor:pointer;line-height:1.4}
 .tg-help{font-size:.88rem;color:var(--muted);margin:.8em 0 0}
 @media (max-width:520px){.tg-hud{font-size:.85rem;gap:6px 12px}.tg-panel{padding:16px 14px}.tg-panel h2{font-size:1.3rem}.tg-panel .big{font-size:2.4rem}.tg-panel ul{font-size:.82rem}}
 </style>
@@ -157,6 +159,32 @@ function drawTrees(c){trees.forEach(function(t){c.fillStyle="rgba(0,0,0,.18)";c.
   c.fillStyle="#2f5a2c";c.beginPath();c.arc(t.x,t.y,t.r,0,7);c.fill();c.fillStyle="#3d7136";c.beginPath();c.arc(t.x-t.r*.25,t.y-t.r*.25,t.r*.7,0,7);c.fill();c.fillStyle="#4e8a43";c.beginPath();c.arc(t.x-t.r*.35,t.y-t.r*.4,t.r*.35,0,7);c.fill()})}
 var tr=document.createElement("canvas");tr.width=tr.height=S;drawTrees(tr.getContext("2d"));
 
+// --- ses (Web Audio ile üretilir, dosya yok)
+var AC=null,muted=false,combo=0,lastPick=-9;
+try{muted=localStorage.getItem("tg-mute")==="1"}catch(e){}
+var sndBtn=document.getElementById("tgSnd");
+function sndUi(){sndBtn.textContent=muted?"🔇":"🔊";sndBtn.setAttribute("aria-label",muted?"Sesi aç":"Sesi kapat")}
+sndUi();
+sndBtn.onclick=function(){muted=!muted;try{localStorage.setItem("tg-mute",muted?"1":"0")}catch(e){}sndUi();if(!muted){initAudio();tone(880,.08,"sine",.12)}};
+function initAudio(){if(!AC){try{AC=new (window.AudioContext||window.webkitAudioContext)()}catch(e){}}if(AC&&AC.state==="suspended")AC.resume()}
+function tone(f,dur,type,vol,delay,slide){
+  if(muted||!AC)return;var t=AC.currentTime+(delay||0),o=AC.createOscillator(),g=AC.createGain();
+  o.type=type||"sine";o.frequency.setValueAtTime(f,t);if(slide)o.frequency.exponentialRampToValueAtTime(slide,t+dur);
+  g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(vol||.15,t+.008);g.gain.exponentialRampToValueAtTime(0.0001,t+dur);
+  o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+dur+.02);
+}
+var SCALE=[659,740,831,880,988,1109,1245,1319];
+var SFX={
+  pick:function(){combo=(st.t-lastPick<1.6)?Math.min(combo+1,SCALE.length-1):0;lastPick=st.t;var f=SCALE[combo];tone(f,.16,"triangle",.16);tone(f*2,.09,"sine",.05)},
+  full:function(){tone(220,.12,"square",.05);tone(196,.14,"square",.05,.12)},
+  bin:function(){[523,659,784,1047].forEach(function(f,i){tone(f,.14,"triangle",.13,i*.07)})},
+  good:function(){[784,988,1175].forEach(function(f,i){tone(f,.2,"sine",.1,i*.09)})},
+  litter:function(){tone(330,.22,"sine",.07,0,220)},
+  lake:function(){tone(500,.3,"sawtooth",.05,0,160)},
+  end:function(){[523,659,784,659,1047].forEach(function(f,i){tone(f,.22,"triangle",.13,i*.12)})},
+  start:function(){[392,523,659].forEach(function(f,i){tone(f,.12,"triangle",.11,i*.08)})}
+};
+
 // --- durum
 var st,keys={},target=null,best=0;
 try{best=+localStorage.getItem("tg-best")||0}catch(e){}
@@ -203,15 +231,15 @@ function update(dt){
     if(inLake(me)){me.x-=mx*sp*dt;me.y-=my*sp*dt}}
   // topla
   for(var i=st.items.length-1;i>=0;i--){var it=st.items[i];
-    if(d2(it,me)<46*46){if(st.bag>=BAG){if(!st.fullWarn||st.t-st.fullWarn>2){fx(me.x,me.y-30,"Torba dolu! ♻️","#ffe08a");st.fullWarn=st.t}continue}
-      st.items.splice(i,1);st.bag++;st.collected++;var p=TYPES[it.type].p;st.score+=p;st.byType[it.type]=(st.byType[it.type]||0)+1;fx(it.x,it.y-10,"+"+p,"#fff");
+    if(d2(it,me)<46*46){if(st.bag>=BAG){if(!st.fullWarn||st.t-st.fullWarn>2){fx(me.x,me.y-30,"Torba dolu! ♻️","#ffe08a");st.fullWarn=st.t;SFX.full()}continue}
+      st.items.splice(i,1);st.bag++;st.collected++;var p=TYPES[it.type].p;st.score+=p;st.byType[it.type]=(st.byType[it.type]||0)+1;fx(it.x,it.y-10,"+"+p,"#fff");SFX.pick();
       if(st.collected%8===0){for(var f=0;f<5;f++)st.flowers.push({x:R(60,S-60),y:R(60,S-60),c:pick(["#f7d6e0","#ffe066","#fff","#c8a2c8","#ff9f80"]),g:0})}
       if(st.collected%15===0)st.butter.push({x:R(100,800),y:R(100,800),p:R(0,6),c:pick(["#ffd166","#f7f7f7","#ff9f80"])});}
     else{it.age+=dt;
       if(it.age>28){var tx=LAKE.x-it.x,ty=LAKE.y-it.y,tl=Math.hypot(tx,ty);var w=it.type==="poset"?26:9;it.x+=tx/tl*w*dt;it.y+=ty/tl*w*dt;it.rot+=dt;
-        if(inLake(it)){st.items.splice(i,1);st.lake++;st.score=Math.max(0,st.score-5);fx(it.x,it.y,"Göle karıştı -5","#ffb4a0")}}}}
+        if(inLake(it)){st.items.splice(i,1);st.lake++;st.score=Math.max(0,st.score-5);fx(it.x,it.y,"Göle karıştı -5","#ffb4a0");SFX.lake()}}}}
   // boşalt
-  if(st.bag&&d2(me,BIN)<60*60){st.score+=st.bag*5;st.binned+=st.bag;fx(BIN.x+40,BIN.y-40,"Geri dönüşüm +"+st.bag*5,"#bff0a8");st.bag=0}
+  if(st.bag&&d2(me,BIN)<60*60){st.score+=st.bag*5;st.binned+=st.bag;fx(BIN.x+40,BIN.y-40,"Geri dönüşüm +"+st.bag*5,"#bff0a8");st.bag=0;SFX.bin()}
   // gruplar
   st.next-=dt;var rate=Math.max(3.2,9-st.t/18);
   if(st.next<=0&&st.t<DUR-12){spawn();st.next=rate*R(.8,1.2)}
@@ -220,7 +248,7 @@ function update(dt){
     else if(g.state==="sit"){g.timer-=dt;g.people.forEach(function(p){p.face=Math.atan2(s.y-p.y,s.x-p.x)});
       if(g.timer<=0){g.state="up";g.timer=1.2}}
     else if(g.state==="up"){g.timer-=dt;if(g.timer<=0){g.state="leave";
-      if(g.good){st.goodGroups++;st.score+=20;fx(s.x,s.y-50,"👏 Çöplerini topladılar! +20","#bff0a8")}else{litter(g);fx(s.x,s.y-50,"Çöpler kaldı…","#ffd0b0")}}}
+      if(g.good){st.goodGroups++;st.score+=20;fx(s.x,s.y-50,"👏 Çöplerini topladılar! +20","#bff0a8");SFX.good()}else{litter(g);fx(s.x,s.y-50,"Çöpler kaldı…","#ffd0b0");SFX.litter()}}}
     else if(g.state==="leave"){var gone=true;g.people.forEach(function(p,k){var tx=-60-k*24,ty=890,dx=tx-p.x,dy=ty-p.y,dd=Math.hypot(dx,dy);if(dd>4){gone=false;p.x+=dx/dd*110*dt;p.y+=dy/dd*110*dt;p.face=Math.atan2(dy,dx);p.bob+=dt*10}});if(gone)g.done=true}
   });
   st.groups=st.groups.filter(function(g){return !g.done});
@@ -303,14 +331,14 @@ function loop(ts){var dt=Math.min(.05,(ts-last)/1000||0);last=ts;if(st.run&&!st.
 
 // --- ekranlar
 function ev(p){if(window.goatcounter&&goatcounter.count)goatcounter.count({path:p,event:true})}
-function start(){reset();st.run=true;ov.hidden=true;ov.parentNode.classList.remove('ended');last=performance.now();requestAnimationFrame(loop);ev("temizlik-oyunu-basla")}
+function start(){initAudio();combo=0;lastPick=-9;reset();st.run=true;ov.hidden=true;ov.parentNode.classList.remove('ended');last=performance.now();requestAnimationFrame(loop);SFX.start();ev("temizlik-oyunu-basla")}
 function intro(){
   reset();draw();hud();ov.hidden=false;
   ov.innerHTML='<div class="tg-panel"><h2>Bulduğundan Temiz Bırak</h2><p>Gruplar piknik yapıp kalkınca çöplerini toplamaya koş. Torban dolunca ♻️ kutusuna boşalt. Ne kadar temizlersen doğa o kadar canlanır, bazı gruplar da senden örnek alır.</p><div class="btns"><button type="button" class="btn" id="tgGo">Oyuna başla</button></div>'+(best?'<p style="font-size:.85rem;color:var(--muted)">En iyi skorun: '+best+'</p>':'')+'</div>';
   document.getElementById("tgGo").onclick=start;
 }
 function end(){
-  st.over=true;st.run=false;var left=st.items.length,nb=best<st.score;if(nb){best=st.score;try{localStorage.setItem("tg-best",best)}catch(e){}}
+  st.over=true;st.run=false;SFX.end();var left=st.items.length,nb=best<st.score;if(nb){best=st.score;try{localStorage.setItem("tg-best",best)}catch(e){}}
   var lst=Object.keys(st.byType).sort(function(a,c){return st.byType[c]-st.byType[a]}).slice(0,4).map(function(k){return '<li><strong>'+st.byType[k]+' × '+TYPES[k].n+'</strong>: '+TYPES[k].f+'</li>'}).join("");
   var msg=st.collected>=40?"Bu alan sana emanet. Doğa teşekkür ediyor! 🌲":st.collected>=20?"Güzel iş! Gerçek bir piknik alanında da her şey birinin eğilip çöp almasıyla başlıyor.":"Çöp bırakmak kolay, toplamak zor. Gerçek hayatta da öyle.";
   ov.hidden=false;ov.parentNode.classList.add('ended');
