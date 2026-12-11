@@ -20,7 +20,7 @@
 <link rel="icon" href="/img/favicon.png">
 <link rel="preconnect" href="https://fonts.bunny.net">
 <link rel="stylesheet" href="https://fonts.bunny.net/css?family=fraunces:600,700|work-sans:400,500,600&display=swap">
-<link rel="stylesheet" href="/style.css?v=19382055">
+<link rel="stylesheet" href="/style.css?v=3593050f">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "EVO Corse Dakar Super Zero: Why We Chose This Wheel for Our Hilux", "inLanguage": "en", "description": "Why we picked the Dakar Super Zero for our Hilux: a 2,000 kg load rating per wheel and a new setup without spacers.", "datePublished": "2026-11-15", "image": "https://adventruck.com/img/evo-corse.jpg", "author": {"@type": "Organization", "name": "Adventruck"}, "mainEntityOfPage": "https://adventruck.com/en/blog/evo-corse-dakar-super-zero/"}</script>
 </head>
 <body>
@@ -70,6 +70,14 @@
 <h2>What changed in the look?</h2>
 <p>What we liked most after fitting them was how well the wheels blend with the Hilux's overall stance. The design, the look together with the tyres and the match with the rest of the equipment completed the appearance we were after. For us, this change was about bringing a design we love together with a product built for off-road and camping, and that balance is the reason we chose the Dakar Super Zero. We bought our wheels from Hüma Oto in Türkiye; you'll find the product link and the manufacturer's specs below.</p>
 <p><a class="btn" href="https://www.humaoto.com/urun/se533003c111-8-5x17-dakar-super-zero-6x139-7-mat-bronz-jant" target="_blank" rel="noopener">View at Hüma Oto (Turkish store) ↗</a> <a class="btn" href="https://evocorse.com/en/dakarsuperzero-17/" target="_blank" rel="noopener">Manufacturer specs: EVO Corse DakarSuperZero 17 ↗</a></p></div>
+  <div class="wrap narrow share-box" data-url="https://adventruck.com/en/blog/evo-corse-dakar-super-zero/" data-title="EVO Corse Dakar Super Zero: Why We Chose This Wheel for Our Hilux" data-ok="Link copied">
+  <p>Enjoyed it? Share it with your camp crew</p>
+  <div class="share-btns">
+    <a class="sh-wa" href="https://wa.me/?text=EVO%20Corse%20Dakar%20Super%20Zero%3A%20Why%20We%20Chose%20This%20Wheel%20for%20Our%20Hilux%20https%3A//adventruck.com/en/blog/evo-corse-dakar-super-zero/" target="_blank" rel="noopener" onclick="shareEv('wa')">WhatsApp</a>
+    <button type="button" class="sh-copy" onclick="shareCopy(this)">Copy link</button>
+    <button type="button" class="sh-native" hidden onclick="shareNative(this)">Share</button>
+  </div>
+</div>
 </article>
 <section class="section alt"><div class="wrap">
   <h2>Related stories</h2>
@@ -155,6 +163,12 @@ inp.addEventListener('keydown',function(e){if(e.key==='Enter'){var a=res.querySe
 res.addEventListener('click',function(e){if(e.target.closest('a'))track();});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!ov.hidden)close();if(e.key==='/'&&ov.hidden&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){e.preventDefault();open();}});
 })();
+</script>
+<script>
+function shareEv(k){if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'paylas-'+k+location.pathname,event:true});}
+function shareCopy(b){var box=b.closest('.share-box'),u=box.dataset.url;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){var t=b.textContent;b.textContent=box.dataset.ok+' ✓';setTimeout(function(){b.textContent=t;},2500);},function(){prompt('',u);});shareEv('link');}
+function shareNative(b){var box=b.closest('.share-box');navigator.share({title:box.dataset.title,url:box.dataset.url}).catch(function(){});shareEv('native');}
+if(navigator.share)document.querySelectorAll('.sh-native').forEach(function(b){b.hidden=false;});
 </script>
 <script data-goatcounter="https://adventruck.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

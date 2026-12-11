@@ -345,9 +345,14 @@ NAV = [
     ("/kategori/arac-ve-karavan/", "Araç ve Karavan"),
     ("/kategori/rehberler/", "Rehberler", [
         ("/kategori/rehberler/", "Tüm Rehberler"),
+        ("/kamp-hesaplayicilari/", "Kamp Hesaplayıcıları"),
+        ("/yakit-maliyeti-hesaplayici/", "Yakıt Maliyeti Hesaplayıcı"),
+        ("/kamp-hava-durumu/", "Kamp Hava Durumu"),
+        ("/kamp-enerji-hesaplayici/", "Kamp Enerji Hesaplayıcı"),
         ("/kamp-araci-agirlik-hesaplayici/", "Kamp Aracı Ağırlık Hesaplayıcı"),
         ("/lastik-ve-jant-hesaplayici/", "Lastik ve Jant Hesaplayıcı"),
-        ("/yakit-maliyeti-hesaplayici/", "Yakıt Maliyeti Hesaplayıcı"),
+        ("/hangi-kampcisin/", "Sen Nasıl Bir Kampçısın?"),
+        ("/temizlik-oyunu/", "Temizlik Oyunu"),
     ]),
     ("/iletisim/", "İletişim"),
 ]
@@ -445,6 +450,37 @@ def responsive(doc):
     return re.sub(r'<img [^>]*src="/img/([^"/]+\.jpg)"[^>]*>', rep, doc)
 
 
+def share_box(path, title, lang="tr"):
+    """Yazı sonunda WhatsApp / link kopyala / (telefonda) paylaş düğmeleri."""
+    from urllib.parse import quote
+    url = f"{SITE_URL}{path}"
+    wa = "https://wa.me/?text=" + quote(f"{title} {url}")
+    t = {"tr": ("Beğendiysen kamp ekibinle paylaş", "WhatsApp", "Linki kopyala", "Paylaş", "Link kopyalandı"),
+         "en": ("Enjoyed it? Share it with your camp crew", "WhatsApp", "Copy link", "Share", "Link copied")}[lang]
+    return f"""<div class="wrap narrow share-box" data-url="{esc(url)}" data-title="{esc(title)}" data-ok="{t[4]}">
+  <p>{t[0]}</p>
+  <div class="share-btns">
+    <a class="sh-wa" href="{wa}" target="_blank" rel="noopener" onclick="shareEv('wa')">{t[1]}</a>
+    <button type="button" class="sh-copy" onclick="shareCopy(this)">{t[2]}</button>
+    <button type="button" class="sh-native" hidden onclick="shareNative(this)">{t[3]}</button>
+  </div>
+</div>"""
+
+
+TOOLS = [("/yakit-maliyeti-hesaplayici/", "⛽", "Yakıt Maliyeti"), ("/kamp-hava-durumu/", "⛅", "Kamp Hava Durumu"),
+         ("/kamp-enerji-hesaplayici/", "🔋", "Enerji Hesaplayıcı"), ("/kamp-araci-agirlik-hesaplayici/", "⚖️", "Ağırlık Hesaplayıcı"),
+         ("/lastik-ve-jant-hesaplayici/", "🛞", "Lastik ve Jant"), ("/hangi-kampcisin/", "🔥", "Kampçı Testi"),
+         ("/temizlik-oyunu/", "🌲", "Temizlik Oyunu")]
+
+
+def tool_more(path, title):
+    """Araç sayfalarının altına paylaş kutusu ve diğer hesaplayıcılar şeridi."""
+    links = "".join(f'<a href="{u}"><span>{e}</span>{esc(n)}</a>' for u, e, n in TOOLS if u != path)
+    return f"""<section class="section alt tools-more">{share_box(path, title)}
+<div class="wrap"><h2>Diğer kamp hesaplayıcıları</h2><div class="tools-row">{links}</div>
+<p><a class="more-link" href="/kamp-hesaplayicilari/">Hepsini gör →</a></p></div></section>"""
+
+
 def page(path, title, description, body, og_image="hero.jpg", jsonld=None, active=None, lang="tr", alt=None):
     L = STR[lang]
     navlist = NAV_EN if lang == "en" else NAV
@@ -468,7 +504,7 @@ def page(path, title, description, body, og_image="hero.jpg", jsonld=None, activ
     calc = "" if lang == "en" else ('<a class="chip calc" href="/kamp-araci-agirlik-hesaplayici/">'
             '<svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path d="M8 2v12M3 14h10M3 5h10M3 5 1 10h4zM13 5l-2 5h4z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>'
             'Ağırlık Hesaplayıcı</a>')
-    foot_extra = [("/en/work-with-us/", "Work With Us")] if lang == "en" else [("/kamp-araci-agirlik-hesaplayici/", "Ağırlık Hesaplayıcı"), ("/lastik-ve-jant-hesaplayici/", "Lastik ve Jant Hesaplayıcı"), ("/yakit-maliyeti-hesaplayici/", "Yakıt Maliyeti Hesaplayıcı"), ("/etkinlikler/", "Etkinlikler"), ("/is-birligi/", "Reklam ve İş Birliği")]
+    foot_extra = [("/en/work-with-us/", "Work With Us")] if lang == "en" else [("/kamp-hesaplayicilari/", "Kamp Hesaplayıcıları"), ("/temizlik-oyunu/", "Temizlik Oyunu"), ("/etkinlikler/", "Etkinlikler"), ("/is-birligi/", "Reklam ve İş Birliği")]
     foot_links = "".join(f'<li><a href="{i[0]}">{esc(i[1])}</a></li>' for i in list(navlist[1:]) + foot_extra)
     switch_href = alt or L["switch_home"]
     hreflang = ""
@@ -578,6 +614,12 @@ inp.addEventListener('keydown',function(e){{if(e.key==='Enter'){{var a=res.query
 res.addEventListener('click',function(e){{if(e.target.closest('a'))track();}});
 document.addEventListener('keydown',function(e){{if(e.key==='Escape'&&!ov.hidden)close();if(e.key==='/'&&ov.hidden&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){{e.preventDefault();open();}}}});
 }})();
+</script>
+<script>
+function shareEv(k){{if(window.goatcounter&&goatcounter.count)goatcounter.count({{path:'paylas-'+k+location.pathname,event:true}});}}
+function shareCopy(b){{var box=b.closest('.share-box'),u=box.dataset.url;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){{var t=b.textContent;b.textContent=box.dataset.ok+' ✓';setTimeout(function(){{b.textContent=t;}},2500);}},function(){{prompt('',u);}});shareEv('link');}}
+function shareNative(b){{var box=b.closest('.share-box');navigator.share({{title:box.dataset.title,url:box.dataset.url}}).catch(function(){{}});shareEv('native');}}
+if(navigator.share)document.querySelectorAll('.sh-native').forEach(function(b){{b.hidden=false;}});
 </script>
 <script data-goatcounter="https://adventruck.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
@@ -736,6 +778,7 @@ def build():
   </header>
   <figure class="wrap post-cover">{img(p['image'], p['title'], eager=True)}</figure>
   <div class="wrap narrow prose">{read_body(p['file'])}</div>
+  {share_box(f"/yazi/{p['slug']}/", p['title'])}
 </article>
 <section class="section alt"><div class="wrap">
   <h2>İlgili yazılar</h2>
@@ -767,19 +810,36 @@ def build():
     # Lastik ve jant
     page("/lastik-ve-jant-hesaplayici/", "Lastik ve Jant Hesaplayıcı: Ebat, Çap ve ET Farkı",
          "Offroad için büyük lastiğe geçerken orijinal lastikle kaç cm ve kaç inç fark olduğunu hesapla. A/T, M/T, R/T ve kış lastiği farkları, lastik ebatı okuma, jant ET ve PCD rehberi.",
-         (ROOT / "assets" / "lastik-jant.html").read_text(encoding="utf-8"), active="/lastik-ve-jant-hesaplayici/")
+         (ROOT / "assets" / "lastik-jant.html").read_text(encoding="utf-8") + tool_more("/lastik-ve-jant-hesaplayici/", "Lastik ve Jant Hesaplayıcı"), og_image="og-lastik.jpg", active="/lastik-ve-jant-hesaplayici/")
+
+    # Kamp hesaplayıcıları
+    page("/kamp-hesaplayicilari/", "Kamp Hesaplayıcıları: Yakıt, Enerji, Hava ve Daha Fazlası",
+         "Kamp planlarken işine yarayacak araçlar: yakıt maliyeti, kamp hava durumu, powerstation enerji hesabı, araç ağırlığı, lastik ve jant hesaplayıcı. Bir de kampçı testi ve temizlik oyunu.",
+         (ROOT / "assets" / "hesaplayicilar.html").read_text(encoding="utf-8"), og_image="og-hesaplayicilar.jpg", active="/kamp-hesaplayicilari/")
 
     # Yakıt maliyeti
     page("/yakit-maliyeti-hesaplayici/", "Yakıt Maliyeti Hesaplayıcı: Kampa Kaça Gideriz?",
          "Kampa gidiş-dönüş yakıt masrafını güncel benzin, motorin ve LPG fiyatıyla hesapla. 81 ilin Opet fiyatları otomatik gelir; sonucu kamp fişi olarak ekibinle paylaş.",
-         (ROOT / "assets" / "yakit-maliyeti.html").read_text(encoding="utf-8"), active="/yakit-maliyeti-hesaplayici/")
+         (ROOT / "assets" / "yakit-maliyeti.html").read_text(encoding="utf-8") + tool_more("/yakit-maliyeti-hesaplayici/", "Yakıt Maliyeti Hesaplayıcı"), og_image="og-yakit.jpg", active="/yakit-maliyeti-hesaplayici/")
+    page("/kamp-enerji-hesaplayici/", "Kamp Enerji Hesaplayıcı: Powerstation Kaç Saat Dayanır?",
+         "Buzdolabı, lamba, telefon ve drone için günlük enerji ihtiyacını hesapla. Taşınabilir güç kaynağının kaç gün yeteceğini ve kaç watt güneş paneli gerektiğini gör.",
+         (ROOT / "assets" / "enerji.html").read_text(encoding="utf-8") + tool_more("/kamp-enerji-hesaplayici/", "Kamp Enerji Hesaplayıcı"), og_image="og-enerji.jpg", active="/kamp-enerji-hesaplayici/")
+    page("/kamp-hava-durumu/", "Kamp Hava Durumu: Bu Hafta Sonu Kamp Olur mu?",
+         "Kamp yerini ve günü seç; gece en düşük sıcaklık, rüzgâr ve yağışa göre 10 üzerinden kamp puanını, uyku tulumu önerisini gör ve ekibinle paylaş.",
+         (ROOT / "assets" / "kamp-hava.html").read_text(encoding="utf-8") + tool_more("/kamp-hava-durumu/", "Bu hafta sonu kamp olur mu?"), og_image="og-hava.jpg", active="/kamp-hava-durumu/")
+    page("/hangi-kampcisin/", "Sen Nasıl Bir Kampçısın? Kampçı Testi",
+         "Ateş Ustası mı, Ekipman Delisi mi, Son Dakika Kampçısı mı? Dokuz soruluk kampçı testini çöz, kamp ekibindeki rolünü öğren ve sonucunu hikâyende paylaş.",
+         (ROOT / "assets" / "kampci-testi.html").read_text(encoding="utf-8") + tool_more("/hangi-kampcisin/", "Sen Nasıl Bir Kampçısın?"), og_image="og-test.jpg", active="/hangi-kampcisin/")
+    page("/temizlik-oyunu/", "Bulduğundan Temiz Bırak: Doğada Temizlik Oyunu",
+         "Piknikçiler kalkınca arkalarında kalan çöpleri topla, geri dönüşüme at, doğayı canlandır. İki dakikalık eğlenceli bir oyun ve küçük bir hatırlatma: Kamp yerini bulduğundan temiz bırak.",
+         (ROOT / "assets" / "temizlik-oyunu.html").read_text(encoding="utf-8") + tool_more("/temizlik-oyunu/", "Bulduğundan Temiz Bırak"), og_image="og-oyun.jpg", active="/temizlik-oyunu/")
     if (ROOT / "data" / "yakit-fiyatlari.json").exists():
         shutil.copy(ROOT / "data" / "yakit-fiyatlari.json", OUT / "yakit-fiyatlari.json")
 
     # Kamp aracını tasarla
     page("/kamp-araci-agirlik-hesaplayici/", "Kamp Aracı Ağırlık Hesaplayıcı",
          "Kamp ve offroad ekipmanları aracına kaç kilo ekliyor? Ruhsatındaki ağırlıkları gir, lastikten çadıra ekipmanları seç; toplam ağırlığı, kalan taşıma kapasitesini ve tavan yükünü hesapla.",
-         (ROOT / "assets" / "arac-tasarla.html").read_text(encoding="utf-8"), active="/kamp-araci-agirlik-hesaplayici/")
+         (ROOT / "assets" / "arac-tasarla.html").read_text(encoding="utf-8") + tool_more("/kamp-araci-agirlik-hesaplayici/", "Kamp Aracı Ağırlık Hesaplayıcı"), og_image="og-agirlik.jpg", active="/kamp-araci-agirlik-hesaplayici/")
 
     # İletişim
     contact = (ROOT / "assets" / "iletisim.html").read_text(encoding="utf-8").replace("{FORM_EMAIL}", FORM_EMAIL).replace("{SITE_URL}", SITE_URL)
@@ -804,6 +864,11 @@ def build():
     tr_idx += [{"t": v["title"], "s": v.get("intro", ""), "u": f"/kategori/{c}/", "c": "Kategori"} for c, v in CATEGORIES.items()]
     tr_idx += [
         {"t": "Kamp Aracı Ağırlık Hesaplayıcı", "s": "Aracına taktığın ekipmanların kaç kilo eklediğini, ruhsat ve tavan yük sınırını hesapla.", "u": "/kamp-araci-agirlik-hesaplayici/", "c": "Hesaplayıcı", "k": "kantar tarti yuk kilo agirlik ekipman"},
+        {"t": "Kamp Hesaplayıcıları", "s": "Yakıt, hava, enerji, ağırlık ve lastik hesaplayıcıları; kampçı testi ve temizlik oyunu bir arada.", "u": "/kamp-hesaplayicilari/", "c": "Hesaplayıcı", "k": "hesaplayici hesaplama arac araclar tool"},
+        {"t": "Kamp Enerji Hesaplayıcı", "s": "Powerstation kaç saat dayanır? Buzdolabı, lamba, telefon için günlük Wh ve güneş paneli hesabı.", "u": "/kamp-enerji-hesaplayici/", "c": "Hesaplayıcı", "k": "enerji powerstation guc kaynagi ecoflow aku gunes paneli wh watt buzdolabi elektrik"},
+        {"t": "Bu Hafta Sonu Kamp Olur mu?", "s": "Kamp yeri ve güne göre 10 üzerinden kamp puanı, gece sıcaklığı, rüzgâr ve uyku tulumu önerisi.", "u": "/kamp-hava-durumu/", "c": "Hesaplayıcı", "k": "hava durumu ruzgar yagmur kar sicaklik tahmin hafta sonu uyku tulumu"},
+        {"t": "Sen Nasıl Bir Kampçısın?", "s": "Dokuz soruluk kampçı testi. Ateş Ustası mı, Ekipman Delisi mi?", "u": "/hangi-kampcisin/", "c": "Test", "k": "test kisilik quiz kampci tipi"},
+        {"t": "Bulduğundan Temiz Bırak", "s": "Piknikçilerin bıraktığı çöpleri topladığın doğa temizlik oyunu.", "u": "/temizlik-oyunu/", "c": "Oyun", "k": "oyun cop temizlik piknik doga game"},
         {"t": "Yakıt Maliyeti Hesaplayıcı", "s": "Kampa gidiş-dönüş yakıt masrafını güncel benzin, motorin ve LPG fiyatıyla hesapla, kamp fişini paylaş.", "u": "/yakit-maliyeti-hesaplayici/", "c": "Hesaplayıcı", "k": "yakit benzin motorin mazot lpg fiyat masraf maliyet akaryakit opet tuketim"},
         {"t": "Lastik ve Jant Hesaplayıcı", "s": "Büyük lastiğe geçerken çap, yükseklik ve kilometre saati farkını; jant ET ve genişlik değişimini hesapla. A/T, M/T, R/T ve kış lastiği rehberi.", "u": "/lastik-ve-jant-hesaplayici/", "c": "Hesaplayıcı", "k": "lastik jant ebat inc offset et pcd at mt rt kis lastigi 33 35"},
         {"t": "Etkinlikler: Adventruck Boot Sale", "s": "Kampçıların fazla ekipmanlarını bagajda sergileyip takas ettiği buluşmalar.", "u": "/etkinlikler/", "c": "Etkinlik", "k": "bootsale takas ikinci el bulusma"},
@@ -828,7 +893,7 @@ def build():
     (OUT / "search-en.json").write_text(json.dumps(en_idx, ensure_ascii=False), encoding="utf-8")
 
     # sitemap, robots, CNAME
-    urls = ["/", "/hakkimizda/", "/etkinlikler/", "/is-birligi/", "/kamp-araci-agirlik-hesaplayici/", "/lastik-ve-jant-hesaplayici/", "/yakit-maliyeti-hesaplayici/", "/iletisim/", "/gizlilik/"] + [f"/kategori/{c}/" for c in CATEGORIES] + [f"/yazi/{p['slug']}/" for p in posts] + en_urls
+    urls = ["/", "/hakkimizda/", "/etkinlikler/", "/is-birligi/", "/kamp-araci-agirlik-hesaplayici/", "/lastik-ve-jant-hesaplayici/", "/yakit-maliyeti-hesaplayici/", "/kamp-hesaplayicilari/", "/kamp-enerji-hesaplayici/", "/kamp-hava-durumu/", "/hangi-kampcisin/", "/temizlik-oyunu/", "/iletisim/", "/gizlilik/"] + [f"/kategori/{c}/" for c in CATEGORIES] + [f"/yazi/{p['slug']}/" for p in posts] + en_urls
     sm = "".join(f"<url><loc>{SITE_URL}{u}</loc></url>" for u in urls)
     (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>', encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
@@ -973,6 +1038,7 @@ def build_en(tr_posts):
   </header>
   <figure class="wrap post-cover">{img(p['image'], p['title'], eager=True)}</figure>
   <div class="wrap narrow prose">{read_body(p['file'])}</div>
+  {share_box(post_url(p, "en"), p['title'], "en")}
 </article>
 <section class="section alt"><div class="wrap">
   <h2>Related stories</h2>

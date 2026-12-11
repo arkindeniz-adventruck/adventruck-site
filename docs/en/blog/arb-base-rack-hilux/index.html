@@ -20,7 +20,7 @@
 <link rel="icon" href="/img/favicon.png">
 <link rel="preconnect" href="https://fonts.bunny.net">
 <link rel="stylesheet" href="https://fonts.bunny.net/css?family=fraunces:600,700|work-sans:400,500,600&display=swap">
-<link rel="stylesheet" href="/style.css?v=19382055">
+<link rel="stylesheet" href="/style.css?v=3593050f">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "ARB BASE Rack: An Aluminium Roof Platform for Our Hilux", "inLanguage": "en", "description": "Fitting the ARB BASE Rack to our Hilux, the space it creates for camp gear and how it has worked for us.", "datePublished": "2026-11-05", "image": "https://adventruck.com/img/arb-base-rack.jpg", "author": {"@type": "Organization", "name": "Adventruck"}, "mainEntityOfPage": "https://adventruck.com/en/blog/arb-base-rack-hilux/"}</script>
 </head>
 <body>
@@ -76,6 +76,14 @@
 <p><a class="btn" href="https://www.instagram.com/adventruck/" target="_blank" rel="noopener">Watch on Instagram ↗</a></p>
 
 <p><img src="/img/arb-base-rack-yakin.jpg" srcset="/img/arb-base-rack-yakin-800.jpg 800w, /img/arb-base-rack-yakin.jpg 1800w" sizes="(max-width: 900px) 100vw, 900px" alt="Close-up of the ARB BASE Rack logo and the awning mounted to the platform, covered in raindrops" loading="lazy"></p></div>
+  <div class="wrap narrow share-box" data-url="https://adventruck.com/en/blog/arb-base-rack-hilux/" data-title="ARB BASE Rack: An Aluminium Roof Platform for Our Hilux" data-ok="Link copied">
+  <p>Enjoyed it? Share it with your camp crew</p>
+  <div class="share-btns">
+    <a class="sh-wa" href="https://wa.me/?text=ARB%20BASE%20Rack%3A%20An%20Aluminium%20Roof%20Platform%20for%20Our%20Hilux%20https%3A//adventruck.com/en/blog/arb-base-rack-hilux/" target="_blank" rel="noopener" onclick="shareEv('wa')">WhatsApp</a>
+    <button type="button" class="sh-copy" onclick="shareCopy(this)">Copy link</button>
+    <button type="button" class="sh-native" hidden onclick="shareNative(this)">Share</button>
+  </div>
+</div>
 </article>
 <section class="section alt"><div class="wrap">
   <h2>Related stories</h2>
@@ -161,6 +169,12 @@ inp.addEventListener('keydown',function(e){if(e.key==='Enter'){var a=res.querySe
 res.addEventListener('click',function(e){if(e.target.closest('a'))track();});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!ov.hidden)close();if(e.key==='/'&&ov.hidden&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){e.preventDefault();open();}});
 })();
+</script>
+<script>
+function shareEv(k){if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'paylas-'+k+location.pathname,event:true});}
+function shareCopy(b){var box=b.closest('.share-box'),u=box.dataset.url;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){var t=b.textContent;b.textContent=box.dataset.ok+' ✓';setTimeout(function(){b.textContent=t;},2500);},function(){prompt('',u);});shareEv('link');}
+function shareNative(b){var box=b.closest('.share-box');navigator.share({title:box.dataset.title,url:box.dataset.url}).catch(function(){});shareEv('native');}
+if(navigator.share)document.querySelectorAll('.sh-native').forEach(function(b){b.hidden=false;});
 </script>
 <script data-goatcounter="https://adventruck.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

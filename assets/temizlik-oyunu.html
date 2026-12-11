@@ -1,0 +1,296 @@
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow light">Oyun</p>
+    <h1>Bulduğundan Temiz Bırak</h1>
+    <p class="lead">Güzel bir piknik alanı. Gruplar geliyor, örtülerini seriyor, mangalı yakıyor. Sonra kalkıp gidiyorlar ama arkalarında çöp kalıyor. Çöpleri topla, torban dolunca geri dönüşüm kutusuna boşalt. Alan temizlendikçe doğa canlanıyor. Bakalım iki dakikada ne kadar temizleyebileceksin?</p>
+  </div>
+</section>
+
+<section class="section alt" id="oyun">
+  <div class="wrap tg">
+    <div class="tg-hud" aria-live="off">
+      <span>⏱ <b id="tgTime">2:00</b></span>
+      <span>⭐ <b id="tgScore">0</b></span>
+      <span>🛍️ <b id="tgBag">0/12</b></span>
+      <span class="tg-nat">🌿 <i><em id="tgNat"></em></i></span>
+    </div>
+    <div class="tg-stage">
+      <canvas id="tgCv" width="900" height="900" aria-label="Piknik alanında çöp toplama oyunu"></canvas>
+      <div class="tg-ov" id="tgOv"></div>
+    </div>
+    <p class="tg-help">Telefonda: gitmek istediğin yere dokun ya da parmağını sürükle. Bilgisayarda: tıkla ya da ok tuşlarını kullan. Torba 12 çöp alır. Sol alttaki ♻️ kutusunun yanına giderek boşalt. Uzun süre yerde kalan çöpler rüzgârla göle sürüklenir.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap narrow prose">
+    <h2>Neden böyle bir oyun?</h2>
+    <p>Kamp yaptığımız yerlerde, özellikle yazın piknik alanlarında, en çok gördüğümüz şey ne yazık ki çöp. Kışın gittiğimiz bir yaylada "yazın burada çöpten duramıyorduk" diye konuştuğumuzu <a href="/yazi/sinekli-yaylasi-kar-kampi/">Sinekli Yaylası yazımızda</a> anlatmıştık. Kimse çöp bırakmak için doğaya gitmiyor. Ama "bir tane şişeden ne olur" düşüncesi bir araya gelince ortaya oyundaki tablo çıkıyor.</p>
+    <p>İyi haber şu: Temizlik bulaşıcı. Bir alanda birinin eğilip çöp topladığını görenler kendi çöplerine daha çok dikkat ediyor. Oyunda da öyle: Sen topladıkça bazı gruplar çöplerini kendileri toplamaya başlıyor.</p>
+    <h2>Doğada çöp ne kadar kalır?</h2>
+    <p>Yaygın olarak kullanılan tahminlere göre doğada bir alüminyum içecek kutusu yaklaşık 200 yıl, plastik bir su şişesi yaklaşık 450 yıl kalıyor. Plastik poşetler yıllarca parçalanıp mikroplastiğe dönüşüyor. Sigara izmaritleri toprağa ve suya zehirli kimyasallar bırakıyor. Karpuz kabuğu gibi organik atıklar bile yaban hayvanlarını insanlara alıştırıyor ve beslenme düzenlerini bozuyor.</p>
+    <p>Kamp ve pikniğe giderken yanına fazladan bir çöp torbası al. Kendi çöpünle birlikte yerde gördüğün birkaç çöpü de topla. Kamp yerini bulduğundan temiz bırak.</p>
+  </div>
+</section>
+
+<style>
+.tg{max-width:760px}
+.tg-hud{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;background:var(--forest);color:var(--cream);border-radius:10px 10px 0 0;padding:10px 14px;font-size:.95rem}
+.tg-hud b{color:#fff;font-variant-numeric:tabular-nums}
+.tg-nat{display:flex;align-items:center;gap:6px;flex:1;min-width:140px}
+.tg-nat i{flex:1;height:10px;background:#36503f;border-radius:999px;overflow:hidden;display:block}
+.tg-nat em{display:block;height:100%;width:50%;background:linear-gradient(90deg,#d27d4f,#e9b07c,#7fb069);transition:width .4s}
+.tg-stage{position:relative;line-height:0;background:#6d8f4e;border-radius:0 0 10px 10px;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
+.tg-stage canvas{width:100%;height:auto;display:block;cursor:crosshair}
+.tg-ov{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(23,35,28,.78);padding:18px;line-height:1.5}
+.tg-ov[hidden]{display:none}
+.tg-stage.ended canvas{display:none}.tg-stage.ended .tg-ov{position:static;background:var(--forest);padding:16px}
+.tg-panel{background:var(--cream);color:var(--ink);border-radius:12px;padding:22px 22px 18px;max-width:440px;width:100%;text-align:center;max-height:100%;overflow:auto}
+.tg-panel h2{font-family:var(--serif);color:var(--forest);margin:.1em 0 .3em;font-size:1.6rem}
+.tg-panel p{margin:.4em 0;font-size:.95rem}
+.tg-panel .big{font-family:var(--serif);font-size:3rem;color:var(--rust);line-height:1;margin:.1em 0}
+.tg-panel ul{list-style:none;padding:0;margin:.6em 0;text-align:left;font-size:.9rem}
+.tg-panel li{padding:4px 0;border-bottom:1px solid #0000000f}
+.tg-panel .btns{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
+.tg-panel .wa{background:#25d366 !important;border-color:#25d366 !important}
+.tg-panel .msg{font-family:var(--serif);font-size:1.1rem;color:var(--forest);margin-top:.8em}
+.tg-help{font-size:.88rem;color:var(--muted);margin:.8em 0 0}
+@media (max-width:520px){.tg-hud{font-size:.85rem;gap:6px 12px}.tg-panel{padding:16px 14px}.tg-panel h2{font-size:1.3rem}.tg-panel .big{font-size:2.4rem}.tg-panel ul{font-size:.82rem}}
+</style>
+
+<script>
+(function(){
+var cv=document.getElementById("tgCv"),x=cv.getContext("2d"),ov=document.getElementById("tgOv");
+var S=900,DUR=120,BAG=12,BIN={x:70,y:810},LAKE={x:755,y:150,rx:130,ry:85};
+var SPOTS=[{x:250,y:270},{x:520,y:250},{x:700,y:470},{x:420,y:500},{x:230,y:620},{x:610,y:710}];
+var TYPES={
+ sise:{n:"Plastik şişe",p:10,f:"Doğada yaklaşık 450 yıl kalır."},
+ kutu:{n:"İçecek kutusu",p:10,f:"Doğada yaklaşık 200 yıl kalır."},
+ poset:{n:"Plastik poşet",p:15,f:"Rüzgârla uçar, parçalanıp mikroplastiğe dönüşür."},
+ cips:{n:"Cips paketi",p:10,f:"Çok katmanlıdır, geri dönüştürülemez."},
+ izmarit:{n:"Sigara izmariti",p:5,f:"Toprağa ve suya zehirli kimyasallar bırakır."},
+ kabuk:{n:"Karpuz kabuğu",p:5,f:"Organik ama yaban hayvanlarını insanlara alıştırır."},
+ pecete:{n:"Islak mendil",p:5,f:"Kâğıt değildir, içinde plastik lif vardır."}
+};
+var TK=Object.keys(TYPES);
+var SHIRT=["#c0392b","#2e86c1","#f1c40f","#8e44ad","#16a085","#e67e22","#ecf0f1","#34495e","#d35400","#27ae60"];
+var SKIN=["#f2d3b1","#e0b48c","#c68e5e","#a8714a","#8a5a3b"];
+var BLANKET=[["#c0392b","#f5f5f5"],["#2e86c1","#f5f5f5"],["#27ae60","#f1c40f"],["#8e44ad","#f5f5f5"],["#e67e22","#fff3d6"]];
+// sabit rastgele
+var seed=7;function rnd(){seed=(seed*16807)%2147483647;return (seed-1)/2147483646}
+function R(a,b){return a+Math.random()*(b-a)}
+function pick(a){return a[Math.floor(Math.random()*a.length)]}
+function d2(a,b){var dx=a.x-b.x,dy=a.y-b.y;return dx*dx+dy*dy}
+function inLake(p){var dx=(p.x-LAKE.x)/LAKE.rx,dy=(p.y-LAKE.y)/LAKE.ry;return dx*dx+dy*dy<1}
+
+// --- arka plan (bir kez çizilir)
+var bg=document.createElement("canvas");bg.width=bg.height=S;var b=bg.getContext("2d");
+var trees=[],flowersBase=[];
+(function(){
+  b.fillStyle="#7aa05a";b.fillRect(0,0,S,S);
+  for(var i=0;i<1400;i++){b.fillStyle=rnd()<.5?"rgba(60,95,40,.18)":"rgba(160,190,100,.16)";var r=4+rnd()*22;b.beginPath();b.ellipse(rnd()*S,rnd()*S,r,r*.6,rnd()*3,0,7);b.fill()}
+  // yol
+  b.strokeStyle="#c9b38a";b.lineWidth=46;b.lineCap="round";b.beginPath();b.moveTo(-20,880);b.quadraticCurveTo(160,820,330,700);b.quadraticCurveTo(470,600,450,430);b.stroke();
+  b.strokeStyle="rgba(150,125,85,.35)";b.lineWidth=2;b.setLineDash([3,9]);b.stroke();b.setLineDash([]);
+  // açıklıklar
+  SPOTS.forEach(function(s){var g=b.createRadialGradient(s.x,s.y,10,s.x,s.y,95);g.addColorStop(0,"rgba(190,200,120,.55)");g.addColorStop(1,"rgba(190,200,120,0)");b.fillStyle=g;b.beginPath();b.arc(s.x,s.y,95,0,7);b.fill()});
+  // göl
+  b.fillStyle="#6f8f4a";b.beginPath();b.ellipse(LAKE.x,LAKE.y,LAKE.rx+14,LAKE.ry+12,0,0,7);b.fill();
+  b.fillStyle="#d8c79a";b.beginPath();b.ellipse(LAKE.x,LAKE.y,LAKE.rx+6,LAKE.ry+5,0,0,7);b.fill();
+  // ağaçlar
+  for(var t=0;t<160&&trees.length<70;t++){var p={x:rnd()*S,y:rnd()*S,r:22+rnd()*22};
+    var edge=Math.min(p.x,p.y,S-p.x,S-p.y);if(edge>150&&rnd()<.85)continue;
+    if(SPOTS.some(function(s){return d2(s,p)<130*130})||d2(p,BIN)<120*120||d2(p,LAKE)<200*200||(p.x<380&&p.y>620&&Math.abs(p.y-(880-p.x*.55))<90))continue;
+    if(trees.some(function(q){return d2(q,p)<(q.r+p.r)*(q.r+p.r)*.5}))continue;trees.push(p)}
+  trees.sort(function(a,c){return a.y-c.y});
+})();
+function drawTrees(c){trees.forEach(function(t){c.fillStyle="rgba(0,0,0,.18)";c.beginPath();c.ellipse(t.x+8,t.y+10,t.r,t.r*.8,0,0,7);c.fill();
+  c.fillStyle="#2f5a2c";c.beginPath();c.arc(t.x,t.y,t.r,0,7);c.fill();c.fillStyle="#3d7136";c.beginPath();c.arc(t.x-t.r*.25,t.y-t.r*.25,t.r*.7,0,7);c.fill();c.fillStyle="#4e8a43";c.beginPath();c.arc(t.x-t.r*.35,t.y-t.r*.4,t.r*.35,0,7);c.fill()})}
+var tr=document.createElement("canvas");tr.width=tr.height=S;drawTrees(tr.getContext("2d"));
+
+// --- durum
+var st,keys={},target=null,best=0;
+try{best=+localStorage.getItem("tg-best")||0}catch(e){}
+function reset(){
+  st={t:0,score:0,bag:0,items:[],groups:[],fx:[],flowers:[],butter:[],collected:0,binned:0,lake:0,goodGroups:0,byType:{},next:2,over:false,run:false,
+      me:{x:110,y:760,dir:0,step:0}};
+  target=null;
+  // başlangıç: iki grup oturuyor
+  spawn(0,true,4);spawn(3,true,9);
+}
+function freeSpot(){var f=SPOTS.map(function(s,i){return i}).filter(function(i){return !st.groups.some(function(g){return g.spot===i})});return f.length?pick(f):-1}
+function spawn(i,seated,sitFor){
+  if(i==null)i=freeSpot();if(i<0)return;
+  var s=SPOTS[i],n=3+Math.floor(Math.random()*4),good=Math.random()<Math.min(.55,st.collected/90);
+  var g={spot:i,state:seated?"sit":"arrive",timer:seated?sitFor:R(9,15),people:[],blanket:pick(BLANKET),ang:R(0,6.28),good:good,grill:Math.random()<.7,ball:Math.random()<.3};
+  for(var k=0;k<n;k++){var a=g.ang+k/n*6.283;g.people.push({shirt:pick(SHIRT),skin:pick(SKIN),hair:pick(["#2b1d14","#5a3b22","#151515","#8b6a3e","#9c9c9c"]),
+    seat:{x:s.x+Math.cos(a)*68,y:s.y+Math.sin(a)*52},x:seated?s.x+Math.cos(a)*68:-30-k*30,y:seated?s.y+Math.sin(a)*52:885+k*8,face:a+3.14,bob:R(0,6)})}
+  st.groups.push(g);
+}
+function litter(g){
+  var s=SPOTS[g.spot],n=g.people.length+Math.floor(R(1,4));
+  for(var k=0;k<n;k++){var a=R(0,6.28),r=R(20,105);var it={type:pick(TK),x:s.x+Math.cos(a)*r,y:s.y+Math.sin(a)*r*.8,rot:R(0,6.28),age:0,vx:0,vy:0};
+    if(Math.random()<.25)it.type="izmarit";st.items.push(it)}
+}
+function fx(xx,yy,t,c){st.fx.push({x:xx,y:yy,t:t,c:c||"#fff",a:1.4})}
+
+// --- girdi
+function toWorld(e){var r=cv.getBoundingClientRect();return {x:(e.clientX-r.left)/r.width*S,y:(e.clientY-r.top)/r.height*S}}
+var down=false;
+cv.addEventListener("pointerdown",function(e){if(!st.run)return;down=true;target=toWorld(e);cv.setPointerCapture(e.pointerId)});
+cv.addEventListener("pointermove",function(e){if(down&&st.run)target=toWorld(e)});
+cv.addEventListener("pointerup",function(){down=false});
+addEventListener("keydown",function(e){if(!st||!st.run)return;if(/Arrow|^[wasd]$/.test(e.key)){keys[e.key]=1;target=null;e.preventDefault()}});
+addEventListener("keyup",function(e){delete keys[e.key]});
+
+// --- güncelle
+function update(dt){
+  st.t+=dt;var me=st.me,sp=230;
+  var kx=(keys.ArrowRight||keys.d?1:0)-(keys.ArrowLeft||keys.a?1:0),ky=(keys.ArrowDown||keys.s?1:0)-(keys.ArrowUp||keys.w?1:0);
+  var mx=0,my=0;
+  if(kx||ky){var l=Math.hypot(kx,ky);mx=kx/l;my=ky/l}
+  else if(target){var dx=target.x-me.x,dy=target.y-me.y,dd=Math.hypot(dx,dy);if(dd>6){mx=dx/dd;my=dy/dd}else target=null}
+  if(mx||my){me.x=Math.max(14,Math.min(S-14,me.x+mx*sp*dt));me.y=Math.max(14,Math.min(S-14,me.y+my*sp*dt));me.dir=Math.atan2(my,mx);me.step+=dt*10;
+    if(inLake(me)){me.x-=mx*sp*dt;me.y-=my*sp*dt}}
+  // topla
+  for(var i=st.items.length-1;i>=0;i--){var it=st.items[i];
+    if(d2(it,me)<46*46){if(st.bag>=BAG){if(!st.fullWarn||st.t-st.fullWarn>2){fx(me.x,me.y-30,"Torba dolu! ♻️","#ffe08a");st.fullWarn=st.t}continue}
+      st.items.splice(i,1);st.bag++;st.collected++;var p=TYPES[it.type].p;st.score+=p;st.byType[it.type]=(st.byType[it.type]||0)+1;fx(it.x,it.y-10,"+"+p,"#fff");
+      if(st.collected%8===0){for(var f=0;f<5;f++)st.flowers.push({x:R(60,S-60),y:R(60,S-60),c:pick(["#f7d6e0","#ffe066","#fff","#c8a2c8","#ff9f80"]),g:0})}
+      if(st.collected%15===0)st.butter.push({x:R(100,800),y:R(100,800),p:R(0,6),c:pick(["#ffd166","#f7f7f7","#ff9f80"])});}
+    else{it.age+=dt;
+      if(it.age>28){var tx=LAKE.x-it.x,ty=LAKE.y-it.y,tl=Math.hypot(tx,ty);var w=it.type==="poset"?26:9;it.x+=tx/tl*w*dt;it.y+=ty/tl*w*dt;it.rot+=dt;
+        if(inLake(it)){st.items.splice(i,1);st.lake++;st.score=Math.max(0,st.score-5);fx(it.x,it.y,"Göle karıştı -5","#ffb4a0")}}}}
+  // boşalt
+  if(st.bag&&d2(me,BIN)<60*60){st.score+=st.bag*5;st.binned+=st.bag;fx(BIN.x+40,BIN.y-40,"Geri dönüşüm +"+st.bag*5,"#bff0a8");st.bag=0}
+  // gruplar
+  st.next-=dt;var rate=Math.max(3.2,9-st.t/18);
+  if(st.next<=0&&st.t<DUR-12){spawn();st.next=rate*R(.8,1.2)}
+  st.groups.forEach(function(g){var s=SPOTS[g.spot];
+    if(g.state==="arrive"){var all=true;g.people.forEach(function(p,k){var dx=p.seat.x-p.x,dy=p.seat.y-p.y,dd=Math.hypot(dx,dy);if(dd>3){all=false;var v=95;p.x+=dx/dd*Math.min(dd,v*dt);p.y+=dy/dd*Math.min(dd,v*dt);p.face=Math.atan2(dy,dx);p.bob+=dt*10}});if(all)g.state="sit"}
+    else if(g.state==="sit"){g.timer-=dt;g.people.forEach(function(p){p.face=Math.atan2(s.y-p.y,s.x-p.x)});
+      if(g.timer<=0){g.state="up";g.timer=1.2}}
+    else if(g.state==="up"){g.timer-=dt;if(g.timer<=0){g.state="leave";
+      if(g.good){st.goodGroups++;st.score+=20;fx(s.x,s.y-50,"👏 Çöplerini topladılar! +20","#bff0a8")}else{litter(g);fx(s.x,s.y-50,"Çöpler kaldı…","#ffd0b0")}}}
+    else if(g.state==="leave"){var gone=true;g.people.forEach(function(p,k){var tx=-60-k*24,ty=890,dx=tx-p.x,dy=ty-p.y,dd=Math.hypot(dx,dy);if(dd>4){gone=false;p.x+=dx/dd*110*dt;p.y+=dy/dd*110*dt;p.face=Math.atan2(dy,dx);p.bob+=dt*10}});if(gone)g.done=true}
+  });
+  st.groups=st.groups.filter(function(g){return !g.done});
+  st.flowers.forEach(function(f){f.g=Math.min(1,f.g+dt)});
+  st.butter.forEach(function(bf){bf.p+=dt;bf.x+=Math.cos(bf.p*.7)*40*dt;bf.y+=Math.sin(bf.p*.5)*30*dt});
+  st.fx.forEach(function(f){f.y-=28*dt;f.a-=dt});st.fx=st.fx.filter(function(f){return f.a>0});
+  if(st.t>=DUR)end();
+}
+
+// --- çizim
+function person(p,sitting){
+  x.save();x.translate(p.x,p.y+(sitting?0:Math.sin(p.bob)*1.5));x.rotate(p.face||0);x.scale(1.5,1.5);
+  x.fillStyle="rgba(0,0,0,.18)";x.beginPath();x.ellipse(3,4,11,9,0,0,7);x.fill();
+  x.fillStyle=p.shirt;x.beginPath();x.ellipse(0,0,9,12,0,0,7);x.fill();
+  if(sitting){x.fillStyle="#3b4a6b";x.fillRect(6,-7,9,6);x.fillRect(6,1,9,6)}
+  x.fillStyle=p.skin;x.beginPath();x.arc(2,0,6.5,0,7);x.fill();
+  x.fillStyle=p.hair;x.beginPath();x.arc(0,0,6,1.6,4.7);x.fill();
+  x.restore();
+}
+function drawItem(it){
+  x.save();x.translate(it.x,it.y);x.rotate(it.rot);x.scale(1.8,1.8);
+  x.fillStyle="rgba(0,0,0,.2)";x.beginPath();x.ellipse(2,3,9,6,0,0,7);x.fill();
+  switch(it.type){
+   case"sise":x.fillStyle="rgba(170,215,235,.95)";x.fillRect(-11,-4.5,18,9);x.fillStyle="#2e86c1";x.fillRect(7,-2.5,5,5);x.fillStyle="#e74c3c";x.fillRect(-4,-4.5,5,9);break;
+   case"kutu":x.fillStyle="#c0392b";x.fillRect(-8,-5,16,10);x.fillStyle="#d9d9d9";x.fillRect(-9,-5,3,10);x.fillRect(6,-5,3,10);break;
+   case"poset":x.fillStyle="rgba(250,250,250,.9)";x.beginPath();x.moveTo(-10,-6);x.quadraticCurveTo(0,-12,10,-6);x.lineTo(8,8);x.quadraticCurveTo(0,4,-8,8);x.closePath();x.fill();x.strokeStyle="#bbb";x.lineWidth=1;x.stroke();break;
+   case"cips":x.fillStyle="#f1c40f";x.beginPath();x.moveTo(-9,-7);x.lineTo(9,-6);x.lineTo(8,7);x.lineTo(-8,8);x.closePath();x.fill();x.fillStyle="#e67e22";x.fillRect(-4,-3,8,6);break;
+   case"izmarit":x.fillStyle="#f5f5f5";x.fillRect(-5,-1.6,7,3.2);x.fillStyle="#e0a050";x.fillRect(2,-1.6,4,3.2);break;
+   case"kabuk":x.strokeStyle="#2e7d32";x.lineWidth=5;x.beginPath();x.arc(0,4,9,3.3,6.1);x.stroke();x.strokeStyle="#e57373";x.lineWidth=2;x.beginPath();x.arc(0,4,6,3.4,6);x.stroke();break;
+   case"pecete":x.fillStyle="#fafafa";x.fillRect(-6,-6,12,12);x.strokeStyle="#ddd";x.strokeRect(-6,-6,12,12);break;
+  }
+  x.restore();
+}
+function draw(){
+  x.drawImage(bg,0,0);
+  // göl (kirlendikçe bulanık)
+  var lk=Math.min(1,st.lake/12);
+  x.fillStyle="rgb("+Math.round(70+60*lk)+","+Math.round(140+10*lk)+","+Math.round(190-90*lk)+")";x.beginPath();x.ellipse(LAKE.x,LAKE.y,LAKE.rx,LAKE.ry,0,0,7);x.fill();
+  x.strokeStyle="rgba(255,255,255,.35)";x.lineWidth=2;for(var w=0;w<3;w++){var o=(st.t*12+w*40)%80;x.beginPath();x.ellipse(LAKE.x-30+w*25,LAKE.y-20+w*18,20+o*.2,4,0,0,3.14);x.stroke()}
+  // çiçekler
+  st.flowers.forEach(function(f){var r=4*f.g;x.fillStyle=f.c;for(var k=0;k<5;k++){x.beginPath();x.arc(f.x+Math.cos(k*1.26)*r,f.y+Math.sin(k*1.26)*r,r*.7,0,7);x.fill()}x.fillStyle="#f4a300";x.beginPath();x.arc(f.x,f.y,r*.5,0,7);x.fill()});
+  // geri dönüşüm kutusu
+  x.fillStyle="rgba(0,0,0,.2)";x.beginPath();x.ellipse(BIN.x+5,BIN.y+8,30,20,0,0,7);x.fill();
+  x.fillStyle="#1e7e4a";x.fillRect(BIN.x-32,BIN.y-26,64,52);x.fillStyle="#2ecc71";x.fillRect(BIN.x-32,BIN.y-26,64,10);
+  x.fillStyle="#fff";x.font="bold 32px sans-serif";x.textAlign="center";x.textBaseline="middle";x.fillText("♻",BIN.x,BIN.y+6);
+  if(st.bag>=BAG){x.strokeStyle="rgba(255,224,138,"+(.5+.5*Math.sin(st.t*6))+")";x.lineWidth=4;x.beginPath();x.arc(BIN.x,BIN.y,44,0,7);x.stroke()}
+  // gruplar
+  st.groups.forEach(function(g){var s=SPOTS[g.spot],sit=g.state==="sit"||g.state==="up";
+    if(sit){x.save();x.translate(s.x,s.y);x.rotate(g.ang);x.scale(1.4,1.4);var c=g.blanket;for(var i=0;i<6;i++)for(var j=0;j<4;j++){x.fillStyle=(i+j)%2?c[0]:c[1];x.fillRect(-48+i*16,-32+j*16,16,16)}x.restore();
+      if(g.grill){var gx=s.x+Math.cos(g.ang+.4)*110,gy=s.y+Math.sin(g.ang+.4)*85;x.fillStyle="#333";x.fillRect(gx-20,gy-11,40,22);x.fillStyle="#e67e22";x.fillRect(gx-16,gy-7,32,14);
+        for(var k=0;k<3;k++){var ph=(st.t*.8+k/3)%1;x.fillStyle="rgba(230,230,230,"+(.5*(1-ph))+")";x.beginPath();x.arc(gx+Math.sin(ph*6+k)*6,gy-12-ph*40,5+ph*10,0,7);x.fill()}}
+      x.fillStyle="#ddd";x.beginPath();x.arc(s.x-9,s.y,7,0,7);x.fill();x.fillStyle="#f6c";x.beginPath();x.arc(s.x+11,s.y+5,7,0,7);x.fill();}
+    g.people.forEach(function(p){person(p,g.state==="sit")});
+  });
+  // çöpler
+  st.items.forEach(drawItem);
+  // ben
+  var me=st.me;x.save();x.translate(me.x,me.y+Math.sin(me.step)*1.5);x.rotate(me.dir);x.scale(1.6,1.6);
+  x.fillStyle="rgba(0,0,0,.2)";x.beginPath();x.ellipse(3,5,13,11,0,0,7);x.fill();
+  x.fillStyle="#d27d4f";x.beginPath();x.ellipse(0,0,11,14,0,0,7);x.fill();x.fillStyle="#ffd34d";x.fillRect(-3,-14,3,28);
+  x.fillStyle="#f2d3b1";x.beginPath();x.arc(3,0,7,0,7);x.fill();x.fillStyle="#17231c";x.beginPath();x.arc(1,0,7.5,1.3,5);x.fill();
+  var bs=6+st.bag/BAG*8;x.fillStyle="#2c3e50";x.beginPath();x.arc(-6,15,bs,0,7);x.fill();
+  x.restore();
+  if(target&&!keys.length){x.strokeStyle="rgba(255,255,255,.6)";x.lineWidth=2;x.beginPath();x.arc(target.x,target.y,10,0,7);x.stroke()}
+  x.drawImage(tr,0,0);
+  // kirlilik perdesi
+  var dirt=Math.min(.45,st.items.length/55+st.lake/40);if(dirt>0){x.fillStyle="rgba(110,95,70,"+dirt+")";x.fillRect(0,0,S,S)}
+  // kelebekler
+  st.butter.forEach(function(bf){var f=Math.abs(Math.sin(st.t*14+bf.p))*6+2;x.fillStyle=bf.c;x.beginPath();x.ellipse(bf.x-f/2,bf.y,f,5,0,0,7);x.ellipse(bf.x+f/2,bf.y,f,5,0,0,7);x.fill()});
+  // yazılar
+  st.fx.forEach(function(f){x.globalAlpha=Math.min(1,f.a);x.font="bold 30px sans-serif";x.textAlign="center";x.lineWidth=4;x.strokeStyle="rgba(0,0,0,.55)";x.strokeText(f.t,f.x,f.y);x.fillStyle=f.c;x.fillText(f.t,f.x,f.y);x.globalAlpha=1});
+}
+function hud(){
+  var left=Math.max(0,DUR-st.t);document.getElementById("tgTime").textContent=Math.floor(left/60)+":"+String(Math.floor(left%60)).padStart(2,"0");
+  document.getElementById("tgScore").textContent=st.score;document.getElementById("tgBag").textContent=st.bag+"/"+BAG;
+  var nat=Math.max(5,Math.min(100,70-st.items.length*2.2-st.lake*4+st.flowers.length*.8));document.getElementById("tgNat").style.width=nat+"%";
+}
+var last=0;
+function loop(ts){var dt=Math.min(.05,(ts-last)/1000||0);last=ts;if(st.run&&!st.over)update(dt);draw();hud();if(st.run&&!st.over)requestAnimationFrame(loop)}
+
+// --- ekranlar
+function ev(p){if(window.goatcounter&&goatcounter.count)goatcounter.count({path:p,event:true})}
+function start(){reset();st.run=true;ov.hidden=true;ov.parentNode.classList.remove('ended');last=performance.now();requestAnimationFrame(loop);ev("temizlik-oyunu-basla")}
+function intro(){
+  reset();draw();hud();ov.hidden=false;
+  ov.innerHTML='<div class="tg-panel"><h2>Bulduğundan Temiz Bırak</h2><p>Gruplar piknik yapıp kalkınca çöplerini toplamaya koş. Torban dolunca ♻️ kutusuna boşalt. Ne kadar temizlersen doğa o kadar canlanır, bazı gruplar da senden örnek alır.</p><div class="btns"><button type="button" class="btn" id="tgGo">Oyuna başla</button></div>'+(best?'<p style="font-size:.85rem;color:var(--muted)">En iyi skorun: '+best+'</p>':'')+'</div>';
+  document.getElementById("tgGo").onclick=start;
+}
+function end(){
+  st.over=true;st.run=false;var left=st.items.length,nb=best<st.score;if(nb){best=st.score;try{localStorage.setItem("tg-best",best)}catch(e){}}
+  var lst=Object.keys(st.byType).sort(function(a,c){return st.byType[c]-st.byType[a]}).slice(0,4).map(function(k){return '<li><strong>'+st.byType[k]+' × '+TYPES[k].n+'</strong>: '+TYPES[k].f+'</li>'}).join("");
+  var msg=st.collected>=40?"Bu alan sana emanet. Doğa teşekkür ediyor! 🌲":st.collected>=20?"Güzel iş! Gerçek bir piknik alanında da her şey birinin eğilip çöp almasıyla başlıyor.":"Çöp bırakmak kolay, toplamak zor. Gerçek hayatta da öyle.";
+  ov.hidden=false;ov.parentNode.classList.add('ended');
+  ov.innerHTML='<div class="tg-panel"><h2>Süre doldu!</h2><div class="big">'+st.score+'</div><p>puan'+(nb?' · <strong>Yeni rekorun!</strong>':'')+'</p>'+
+   '<p><strong>'+st.collected+'</strong> çöp topladın.'+(st.goodGroups?' <strong>'+st.goodGroups+'</strong> grup senden örnek alıp çöpünü topladı.':'')+(st.lake?' <strong>'+st.lake+'</strong> çöp göle karıştı.':'')+(left?' Yerde '+left+' çöp kaldı.':'')+'</p>'+
+   (lst?'<ul>'+lst+'</ul>':'')+'<p class="msg">'+msg+'</p><p style="font-size:.85rem">Bir dahaki kampına fazladan bir çöp torbası al.</p>'+
+   '<div class="btns"><a class="btn wa" id="tgWa" target="_blank" rel="noopener">WhatsApp\'ta meydan oku</a><button type="button" class="btn" id="tgShare">Skorunu paylaş</button><button type="button" class="btn btn-ghost" id="tgAgain">Tekrar oyna</button></div></div>';
+  var url=location.origin+location.pathname;
+  var wa=document.getElementById("tgWa");wa.href="https://wa.me/?text="+encodeURIComponent("🌲 Doğada temizlik oyununda "+st.collected+" çöp topladım, "+st.score+" puan yaptım. Sen kaç yaparsın? "+url);wa.onclick=function(){ev("temizlik-oyunu-whatsapp")};
+  document.getElementById("tgAgain").onclick=start;document.getElementById("tgShare").onclick=card;
+  document.getElementById("oyun").scrollIntoView({behavior:"smooth",block:"start"});
+  ev("temizlik-oyunu-bitti");
+}
+function card(){
+  var W=1080,H=1350,c=document.createElement("canvas");c.width=W;c.height=H;var k=c.getContext("2d");
+  var cs=getComputedStyle(document.documentElement),serif=cs.getPropertyValue("--serif")||"Georgia,serif",sans=cs.getPropertyValue("--sans")||"sans-serif";
+  k.fillStyle="#17231c";k.fillRect(0,0,W,H);k.drawImage(cv,90,250,900,900);
+  k.fillStyle="rgba(23,35,28,.55)";k.fillRect(90,250,900,900);
+  k.textAlign="center";k.fillStyle="#e9b07c";k.font="600 40px "+sans;k.fillText("BULDUĞUNDAN TEMİZ BIRAK",W/2,120);
+  k.fillStyle="#f8f4ec";k.font="700 64px "+serif;k.fillText(st.collected+" çöp topladım",W/2,200);
+  k.fillStyle="#fff";k.font="700 200px "+serif;k.fillText(st.score,W/2,720);k.font="600 54px "+sans;k.fillText("puan",W/2,800);
+  if(st.goodGroups){k.font="40px "+sans;k.fillText(st.goodGroups+" grup benden örnek aldı 👏",W/2,900)}
+  k.fillStyle="#f8f4ec";k.font="600 46px "+sans;k.fillText("Sen kaç yaparsın?",W/2,1230);
+  k.fillStyle="#e9b07c";k.font="700 46px "+sans;k.fillText("adventruck.com/temizlik-oyunu",W/2,1295);
+  c.toBlob(function(bl){var f=new File([bl],"temizlik-oyunu-skor.png",{type:"image/png"});
+    if(navigator.canShare&&navigator.canShare({files:[f]}))navigator.share({files:[f]}).catch(function(){});
+    else{var a=document.createElement("a");a.href=URL.createObjectURL(bl);a.download=f.name;a.click()}ev("temizlik-oyunu-paylas")},"image/png");
+}
+window.__tg={start:start,st:function(){return st},update:update,draw:draw,end:end};
+intro();
+})();
+</script>

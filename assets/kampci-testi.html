@@ -1,0 +1,120 @@
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow light">Kampçı Testi</p>
+    <h1>Sen Nasıl Bir Kampçısın?</h1>
+    <p class="lead">Her kamp ekibinde aynı tipler vardır: Ateşi kimseye bırakmayan, bagajında her şeyden iki tane taşıyan, cuma öğlen "Bu hafta gidiyor muyuz?" diye yazan… Dokuz soruyu cevapla, hangisi olduğunu öğren, sonucunu hikâyende paylaş.</p>
+  </div>
+</section>
+
+<section class="section alt" id="test">
+  <div class="wrap qz">
+    <div class="qz-card" id="qzBox" aria-live="polite"></div>
+  </div>
+</section>
+
+<style>
+.qz{max-width:680px}
+.qz-card{background:#fff;border:1px solid #0000001a;border-radius:12px;padding:26px;min-height:360px}
+.qz-prog{height:6px;background:var(--sand);border-radius:999px;overflow:hidden;margin-bottom:18px}
+.qz-prog i{display:block;height:100%;background:var(--rust);transition:width .3s}
+.qz-n{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.qz-q{font-family:var(--serif);font-size:1.5rem;color:var(--forest);line-height:1.25;margin:.3em 0 .9em}
+.qz-a{display:grid;gap:10px}
+.qz-a button{font:inherit;font-size:1rem;text-align:left;padding:13px 16px;border-radius:10px;border:1px solid #00000026;background:var(--cream);cursor:pointer;color:var(--ink);transition:border-color .15s,background .15s}
+.qz-a button:hover,.qz-a button:focus-visible{border-color:var(--rust);background:#fbf1e6;outline:0}
+.qz-back{margin-top:14px;font:inherit;font-size:.88rem;background:none;border:0;color:var(--muted);cursor:pointer;padding:0}
+.qz-res{text-align:center}
+.qz-emo{font-size:4.2rem;line-height:1}
+.qz-res h2{font-family:var(--serif);font-size:2.1rem;color:var(--forest);margin:.2em 0 .1em}
+.qz-res .qz-tag{color:var(--rust);font-weight:600;margin:0 0 1em}
+.qz-res p{text-align:left}
+.qz-res .qz-box{text-align:left;background:var(--cream);border-radius:8px;padding:12px 14px;margin:.7em 0;font-size:.95rem}
+.qz-bars{text-align:left;margin:1.2em 0;font-size:.88rem}
+.qz-bars div{display:grid;grid-template-columns:150px 1fr 40px;gap:8px;align-items:center;margin:5px 0}
+.qz-bars span:nth-child(2){height:8px;background:var(--sand);border-radius:999px;overflow:hidden}
+.qz-bars span:nth-child(2) i{display:block;height:100%;background:var(--forest)}
+.qz-act{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:1.2em}
+.qz-wa{background:#25d366 !important;border-color:#25d366 !important}
+.qz-clean{margin-top:1.4em;font-size:.92rem;color:var(--muted);border-top:1px solid #0000001a;padding-top:1em}
+@media (max-width:520px){.qz-card{padding:20px 16px}.qz-q{font-size:1.25rem}.qz-bars div{grid-template-columns:118px 1fr 34px}}
+</style>
+
+<script>
+(function(){
+var T={
+ ates:{e:"🔥",n:"Ateş Ustası",t:"Kamp ateşi senden sorulur.",d:"Kampa vardığında herkes çadır kurarken sen çoktan odun toplamaya gitmişsindir. Közün ne zaman hazır olduğunu bakmadan bilirsin. Akşam olunca ekip senin etrafında toplanır, çünkü sıcaklık ve sohbet ateşin başında başlar.",g:"Ateşi kurmak, közü yönetmek ve gece sohbetlerini başlatmak.",w:"Rüzgârlı günlerde ateş yakmamak da ustalığın parçası. Kıvılcım orman demek.",m:"kasif"},
+ ekip:{e:"🧰",n:"Ekipman Delisi",t:"Bagajında her şeyden iki tane var.",d:"\"Lazım olur mu?\" sorusunun cevabı her zaman sende. Pense, yedek kazık, üç farklı fener, bir de olur da lazım olur diye aldığın o alet. Ekip bir şeyi unuttuğunda ilk sana bakar, hiç boş çevirmezsin.",g:"Ekipte bozulan, eksik kalan ne varsa çözmek.",w:"Arada bir sepetteki ürünleri sipariş etmeden önce aracın yükünü hesapla.",m:"son"},
+ kasif:{e:"🧭",n:"Rota Kâşifi",t:"Haritada boş yer görünce içi gidiyor.",d:"Herkes bilinen yerlere giderken sen uydu görüntüsünde bir açıklık, bir orman yolu bulursun. Toprak yol bittiğinde asıl kamp başlar. Sayende ekip her seferinde yeni bir yer keşfeder.",g:"Rotayı çizmek, yeni kamp yerleri bulmak, önden gitmek.",w:"Çekim olmayan yerlere gitmeden önce birine rotanı mutlaka bildir.",m:"huzur"},
+ huzur:{e:"🌿",n:"Huzur Arayan",t:"Sen kampa dinlenmeye geliyorsun.",d:"Sandalyeni açar, manzaraya döner, kahveni yudumlarsın. Telefonun çekmiyorsa daha da iyi. Ekipteki telaşı sen dengelersin. Herkes koşuştururken \"Bir oturun, manzaraya bakın\" diyen hep sensin.",g:"Ekibin temposunu ayarlamak ve kampı keyfe çevirmek.",w:"Sabah gün doğumunu kaçırma. Kampın en sessiz anı o.",m:"sef"},
+ sef:{e:"🍳",n:"Kamp Şefi",t:"Döküm tava senin emanetin.",d:"Menü kampın planından önce hazırdır. Sabah menemen, akşam ızgara, arada bir de sürpriz tatlı. Doğada yenen yemeğin tadı başka olur ama seninkiler gerçekten başka. Ekip seni yemek saati geldiğinde fark eder.",g:"Ekibi doyurmak ve kampı bir sofraya çevirmek.",w:"Yemek artıklarını doğada bırakma. Hayvanların beslenme düzenini bozar.",m:"ates"},
+ son:{e:"🎒",n:"Son Dakika Kampçısı",t:"\"Bu hafta gidiyor muyuz?\" mesajı senden gelir.",d:"Plan yapmazsın ama her kampta oradasın. Cuma öğlen karar verir, akşam yoldasın. Çadırın kazığını unutsan da bir şekilde hallolur. Senin enerjin olmasa çoğu kamp hiç gerçekleşmezdi.",g:"Ekibi harekete geçirmek ve plan yapılmayan kampları gerçekleştirmek.",w:"Kampa gitmeden önce küçük bir kontrol listesi hayat kurtarır. Malzeme listemize bir göz at.",m:"ekip"}
+};
+var Q=[
+ ["Kampa vardınız. İlk işin ne?",[["Ateşliği kurar, odun toplamaya giderim","ates"],["Tente, çadır, ışık. Önce sistemi kurarım","ekip"],["Etrafı keşfe çıkarım, ileride daha iyi bir yer olabilir","kasif"],["Sandalyeyi açar, manzaraya karşı otururum","huzur"]]],
+ ["Bagajında kesin olan şey?",[["Döküm tava ve baharat kutusu","sef"],["Her şeyin yedeği olan bir alet çantası","ekip"],["Kuru odun ve çıra","ates"],["Bilmiyorum, arkadaşlar getirir herhalde","son"]]],
+ ["Kamp planı nasıl başlar?",[["Haftalar önce, harita başında","kasif"],["Cuma öğlen WhatsApp'ta: \"Bu hafta gidiyor muyuz?\"","son"],["Önce menüyü düşünürüm, yer sonra belli olur","sef"],["Güzel bir göl kenarı olsun, gerisi önemli değil","huzur"]]],
+ ["Kampta en sevdiğin an?",[["Herkes uyurken içilen ilk kahve","huzur"],["Akşam ateşin başında sohbet","ates"],["Kahvaltıda menemenin tavada fokurdadığı an","sef"],["Yeni bir patikayı ilk kez yürüdüğüm an","kasif"]]],
+ ["Arkadaşın soruyor: \"Şundan getirdin mi?\"",[["Getirdim, hatta iki tane","ekip"],["Yok, senden alırım diye düşünmüştüm","son"],["Gerek yok, yerinde bir çözüm buluruz","kasif"],["Lazım olmaz, sade kamp güzel","huzur"]]],
+ ["Yemek zamanı. Senin rolün?",[["Şef benim, tavaya kimse dokunmasın","sef"],["Közü ben ayarlarım, gerisi sizde","ates"],["Bulaşığı yıkarım, yeter ki telaş olmasın","huzur"],["Yemeği unutmuşum ama çekirdek var","son"]]],
+ ["Asfalt bitti, önünde çamurlu bir toprak yol var.",[["Harika, asıl kamp şimdi başlıyor","kasif"],["Önce lastik basıncını düşürür, vinci kontrol ederim","ekip"],["Kim önden gidiyor? Ben arkadan gelirim","son"],["Burası da güzel, burada kuralım","huzur"]]],
+ ["Kamptan sonra Instagram'a ne atarsın?",[["Çıtırdayan ateşin videosu","ates"],["Tabak tabak kamp yemekleri","sef"],["Drone'la çekilmiş rota görüntüsü","kasif"],["Kurulu kamp düzeni, ekipmanlar tek tek","ekip"]]],
+ ["Kamptan dönüş yolunda?",[["Bir sonraki kampın yerini araştırırım","kasif"],["Arabada mışıl mışıl uyurum","huzur"],["Eksik kalan ekipmanların listesini yaparım","ekip"],["Bir şeyi kamp alanında unuttuğumu fark ederim","son"]]]
+];
+var box=document.getElementById("qzBox"),ans=[],res=null;
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function ev(p){if(window.goatcounter&&goatcounter.count)goatcounter.count({path:p,event:true})}
+function q(i){
+  var it=Q[i];
+  box.innerHTML='<div class="qz-prog"><i style="width:'+(i/Q.length*100)+'%"></i></div><div class="qz-n">Soru '+(i+1)+' / '+Q.length+'</div><h2 class="qz-q">'+esc(it[0])+'</h2><div class="qz-a"></div>'+(i?'<button type="button" class="qz-back">← Önceki soru</button>':'');
+  var a=box.querySelector(".qz-a");
+  it[1].slice().sort(function(){return Math.random()-.5}).forEach(function(x){var b=document.createElement("button");b.type="button";b.textContent=x[0];
+    b.onclick=function(){ans[i]=x[1];if(i+1<Q.length)q(i+1);else done()};a.appendChild(b)});
+  var bk=box.querySelector(".qz-back");if(bk)bk.onclick=function(){q(i-1)};
+  if(i===0)ev("kampci-testi-basla");
+}
+function done(){
+  var c={};Object.keys(T).forEach(function(k){c[k]=0});ans.forEach(function(k){c[k]++});
+  var order=Object.keys(c).sort(function(a,b){return c[b]-c[a]||ans.lastIndexOf(b)-ans.lastIndexOf(a)});
+  show(order[0],c);ev("kampci-testi/"+order[0]);
+}
+function show(k,c){
+  res=k;var t=T[k],m=T[t.m];
+  history.replaceState(null,"","#sonuc="+k);
+  var bars=c?'<div class="qz-bars">'+Object.keys(c).sort(function(a,b){return c[b]-c[a]}).map(function(x){return '<div><span>'+T[x].e+' '+T[x].n+'</span><span><i style="width:'+Math.round(c[x]/Q.length*100)+'%"></i></span><span>%'+Math.round(c[x]/Q.length*100)+'</span></div>'}).join("")+'</div>':"";
+  box.innerHTML='<div class="qz-res"><div class="qz-emo">'+t.e+'</div><div class="qz-n">Sen bir…</div><h2>'+t.n+'</h2><p class="qz-tag">'+t.t+'</p><p>'+t.d+'</p>'+
+   '<div class="qz-box"><strong>Ekipteki görevin:</strong> '+t.g+'</div><div class="qz-box"><strong>Küçük bir not:</strong> '+t.w+(k==="son"?' <a href="/yazi/aracla-kamp-malzeme-listesi/">Malzeme listesi →</a>':'')+'</div>'+
+   '<div class="qz-box"><strong>En iyi kamp arkadaşın:</strong> '+m.e+' '+m.n+'</div>'+bars+
+   '<div class="qz-act"><button type="button" class="btn" id="qzStory">Hikâyende paylaş</button><a class="btn qz-wa" id="qzWa" target="_blank" rel="noopener">WhatsApp\'ta sor</a><button type="button" class="btn btn-ghost" id="qzAgain">Testi yeniden çöz</button></div>'+
+   '<p class="qz-clean">Hangi tip kampçı olursan ol, hepimizin ortak bir kuralı var: Kamp yerini bulduğumuzdan temiz bırakmak. 🌲</p></div>';
+  var url=location.origin+location.pathname;
+  document.getElementById("qzWa").href="https://wa.me/?text="+encodeURIComponent("Kampçı testinde "+t.e+" "+t.n+" çıktım. Sen hangisisin? "+url);
+  document.getElementById("qzWa").onclick=function(){ev("kampci-testi-whatsapp")};
+  document.getElementById("qzAgain").onclick=function(){ans=[];history.replaceState(null,"",location.pathname);q(0)};
+  document.getElementById("qzStory").onclick=story;
+}
+function wrap(x,text,maxW){var w=text.split(" "),l=[],cur="";w.forEach(function(s){var t=cur?cur+" "+s:s;if(x.measureText(t).width>maxW&&cur){l.push(cur);cur=s}else cur=t});if(cur)l.push(cur);return l}
+function story(){
+  var t=T[res],W=1080,H=1920,cv=document.createElement("canvas");cv.width=W;cv.height=H;var x=cv.getContext("2d");
+  var cs=getComputedStyle(document.documentElement),serif=cs.getPropertyValue("--serif")||"Georgia,serif",sans=cs.getPropertyValue("--sans")||"sans-serif";
+  x.fillStyle="#17231c";x.fillRect(0,0,W,H);
+  // dağ silueti
+  x.fillStyle="#24362b";x.beginPath();x.moveTo(0,1560);x.lineTo(260,1330);x.lineTo(420,1460);x.lineTo(640,1250);x.lineTo(860,1440);x.lineTo(1080,1300);x.lineTo(1080,1920);x.lineTo(0,1920);x.fill();
+  x.fillStyle="#1d2c23";x.beginPath();x.moveTo(0,1700);x.lineTo(300,1560);x.lineTo(560,1680);x.lineTo(800,1540);x.lineTo(1080,1690);x.lineTo(1080,1920);x.lineTo(0,1920);x.fill();
+  x.textAlign="center";x.fillStyle="#e9b07c";x.font="600 40px "+sans;x.fillText("SEN NASIL BİR KAMPÇISIN?",W/2,210);
+  x.font="230px serif";x.fillText(t.e,W/2,520);
+  x.fillStyle="#f8f4ec";x.font="700 104px "+serif;wrap(x,t.n,900).forEach(function(l,i){x.fillText(l,W/2,700+i*112)});
+  var y=700+wrap(x,t.n,900).length*112;
+  x.fillStyle="#d27d4f";x.font="600 46px "+sans;wrap(x,t.t,900).forEach(function(l){x.fillText(l,W/2,y);y+=60});
+  y+=40;x.fillStyle="#f8f4ec";x.font="38px "+sans;wrap(x,t.d,880).slice(0,7).forEach(function(l){x.fillText(l,W/2,y);y+=56});
+  x.fillStyle="#e9b07c";x.font="600 38px "+sans;x.fillText("En iyi kamp arkadaşı: "+T[t.m].e+" "+T[t.m].n,W/2,y+50);
+  x.fillStyle="#f8f4ec";x.font="600 44px "+sans;x.fillText("Sen hangisisin?",W/2,1740);
+  x.font="700 48px "+sans;x.fillStyle="#e9b07c";x.fillText("adventruck.com/hangi-kampcisin",W/2,1810);
+  cv.toBlob(function(b){var f=new File([b],"kampci-testi-"+res+".png",{type:"image/png"});
+    if(navigator.canShare&&navigator.canShare({files:[f]}))navigator.share({files:[f]}).catch(function(){});
+    else{var a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=f.name;a.click()}
+    ev("kampci-testi-hikaye");},"image/png");
+}
+var h=(location.hash.match(/sonuc=(\w+)/)||[])[1];
+if(h&&T[h])show(h,null);else q(0);
+})();
+</script>

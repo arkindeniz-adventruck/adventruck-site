@@ -20,7 +20,7 @@
 <link rel="icon" href="/img/favicon.png">
 <link rel="preconnect" href="https://fonts.bunny.net">
 <link rel="stylesheet" href="https://fonts.bunny.net/css?family=fraunces:600,700|work-sans:400,500,600&display=swap">
-<link rel="stylesheet" href="/style.css?v=19382055">
+<link rel="stylesheet" href="/style.css?v=3593050f">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "The ARB Swag: The Overlander's Favourite Tent", "inLanguage": "en", "description": "A tent that rolls up with its own foam mattress and sleeps like a home bed on a stretcher: what a swag is, where the name comes from, and our ARB experience.", "datePublished": "2026-12-10", "image": "https://adventruck.com/img/arb-swag-kampet.jpg", "author": {"@type": "Organization", "name": "Adventruck"}, "mainEntityOfPage": "https://adventruck.com/en/blog/arb-swag/"}</script>
 </head>
 <body>
@@ -133,6 +133,14 @@
 <li><strong>Less suitable:</strong> People who want room to stand up and change. You can sit up inside a swag, but you can't stand.</li>
 </ul>
 <p><em>Sources: <a href="https://www.arb.com.au/tents-swags-awnings/single-double-swags">ARB SkyDome swag</a>, <a href="https://en.wikipedia.org/wiki/Swagman">Swagman (Wikipedia)</a>, <a href="https://en.wikipedia.org/wiki/Swag_(bedroll)">Swag (Wikipedia)</a>, <a href="https://slll.cass.anu.edu.au/centres/andc/convict-era">Australian National Dictionary Centre</a></em></p></div>
+  <div class="wrap narrow share-box" data-url="https://adventruck.com/en/blog/arb-swag/" data-title="The ARB Swag: The Overlander&#x27;s Favourite Tent" data-ok="Link copied">
+  <p>Enjoyed it? Share it with your camp crew</p>
+  <div class="share-btns">
+    <a class="sh-wa" href="https://wa.me/?text=The%20ARB%20Swag%3A%20The%20Overlander%27s%20Favourite%20Tent%20https%3A//adventruck.com/en/blog/arb-swag/" target="_blank" rel="noopener" onclick="shareEv('wa')">WhatsApp</a>
+    <button type="button" class="sh-copy" onclick="shareCopy(this)">Copy link</button>
+    <button type="button" class="sh-native" hidden onclick="shareNative(this)">Share</button>
+  </div>
+</div>
 </article>
 <section class="section alt"><div class="wrap">
   <h2>Related stories</h2>
@@ -218,6 +226,12 @@ inp.addEventListener('keydown',function(e){if(e.key==='Enter'){var a=res.querySe
 res.addEventListener('click',function(e){if(e.target.closest('a'))track();});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!ov.hidden)close();if(e.key==='/'&&ov.hidden&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){e.preventDefault();open();}});
 })();
+</script>
+<script>
+function shareEv(k){if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'paylas-'+k+location.pathname,event:true});}
+function shareCopy(b){var box=b.closest('.share-box'),u=box.dataset.url;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){var t=b.textContent;b.textContent=box.dataset.ok+' ✓';setTimeout(function(){b.textContent=t;},2500);},function(){prompt('',u);});shareEv('link');}
+function shareNative(b){var box=b.closest('.share-box');navigator.share({title:box.dataset.title,url:box.dataset.url}).catch(function(){});shareEv('native');}
+if(navigator.share)document.querySelectorAll('.sh-native').forEach(function(b){b.hidden=false;});
 </script>
 <script data-goatcounter="https://adventruck.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

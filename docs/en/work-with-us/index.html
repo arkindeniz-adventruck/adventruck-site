@@ -20,7 +20,7 @@
 <link rel="icon" href="/img/favicon.png">
 <link rel="preconnect" href="https://fonts.bunny.net">
 <link rel="stylesheet" href="https://fonts.bunny.net/css?family=fraunces:600,700|work-sans:400,500,600&display=swap">
-<link rel="stylesheet" href="/style.css?v=19382055">
+<link rel="stylesheet" href="/style.css?v=3593050f">
 
 </head>
 <body>
@@ -152,6 +152,12 @@ inp.addEventListener('keydown',function(e){if(e.key==='Enter'){var a=res.querySe
 res.addEventListener('click',function(e){if(e.target.closest('a'))track();});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!ov.hidden)close();if(e.key==='/'&&ov.hidden&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){e.preventDefault();open();}});
 })();
+</script>
+<script>
+function shareEv(k){if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'paylas-'+k+location.pathname,event:true});}
+function shareCopy(b){var box=b.closest('.share-box'),u=box.dataset.url;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){var t=b.textContent;b.textContent=box.dataset.ok+' ✓';setTimeout(function(){b.textContent=t;},2500);},function(){prompt('',u);});shareEv('link');}
+function shareNative(b){var box=b.closest('.share-box');navigator.share({title:box.dataset.title,url:box.dataset.url}).catch(function(){});shareEv('native');}
+if(navigator.share)document.querySelectorAll('.sh-native').forEach(function(b){b.hidden=false;});
 </script>
 <script data-goatcounter="https://adventruck.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

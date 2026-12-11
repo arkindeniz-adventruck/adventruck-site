@@ -20,7 +20,7 @@
 <link rel="icon" href="/img/favicon.png">
 <link rel="preconnect" href="https://fonts.bunny.net">
 <link rel="stylesheet" href="https://fonts.bunny.net/css?family=fraunces:600,700|work-sans:400,500,600&display=swap">
-<link rel="stylesheet" href="/style.css?v=19382055">
+<link rel="stylesheet" href="/style.css?v=3593050f">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "It Took Us 10 Hours to Reach Turnalık Plateau", "inLanguage": "en", "description": "A wrong turn, a winch remote that failed and untouched hard snow: nine vehicles, 10 hours to the plateau.", "datePublished": "2026-12-10", "image": "https://adventruck.com/img/hikaye-turnalik-kapak2.jpg", "author": {"@type": "Organization", "name": "Adventruck"}, "mainEntityOfPage": "https://adventruck.com/en/blog/turnalik-plateau-snow-camp/"}</script>
 </head>
 <body>
@@ -139,6 +139,14 @@
 <li>Set a turnaround time. If it has passed and you're not close to your goal, turning back is an option too.</li>
 </ul>
 <p><a class="btn" href="https://www.youtube.com/watch?v=JL2tgG9trEE" target="_blank" rel="noopener">Watch the video on YouTube (in Turkish) ↗</a></p></div>
+  <div class="wrap narrow share-box" data-url="https://adventruck.com/en/blog/turnalik-plateau-snow-camp/" data-title="It Took Us 10 Hours to Reach Turnalık Plateau" data-ok="Link copied">
+  <p>Enjoyed it? Share it with your camp crew</p>
+  <div class="share-btns">
+    <a class="sh-wa" href="https://wa.me/?text=It%20Took%20Us%2010%20Hours%20to%20Reach%20Turnal%C4%B1k%20Plateau%20https%3A//adventruck.com/en/blog/turnalik-plateau-snow-camp/" target="_blank" rel="noopener" onclick="shareEv('wa')">WhatsApp</a>
+    <button type="button" class="sh-copy" onclick="shareCopy(this)">Copy link</button>
+    <button type="button" class="sh-native" hidden onclick="shareNative(this)">Share</button>
+  </div>
+</div>
 </article>
 <section class="section alt"><div class="wrap">
   <h2>Related stories</h2>
@@ -224,6 +232,12 @@ inp.addEventListener('keydown',function(e){if(e.key==='Enter'){var a=res.querySe
 res.addEventListener('click',function(e){if(e.target.closest('a'))track();});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!ov.hidden)close();if(e.key==='/'&&ov.hidden&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){e.preventDefault();open();}});
 })();
+</script>
+<script>
+function shareEv(k){if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'paylas-'+k+location.pathname,event:true});}
+function shareCopy(b){var box=b.closest('.share-box'),u=box.dataset.url;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){var t=b.textContent;b.textContent=box.dataset.ok+' ✓';setTimeout(function(){b.textContent=t;},2500);},function(){prompt('',u);});shareEv('link');}
+function shareNative(b){var box=b.closest('.share-box');navigator.share({title:box.dataset.title,url:box.dataset.url}).catch(function(){});shareEv('native');}
+if(navigator.share)document.querySelectorAll('.sh-native').forEach(function(b){b.hidden=false;});
 </script>
 <script data-goatcounter="https://adventruck.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
