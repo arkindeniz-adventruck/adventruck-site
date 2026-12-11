@@ -367,12 +367,12 @@ STR = {
            "follow": "Yolda bizi takip edin:", "tagline": "Doğada yaşananlar doğada kalmasın.",
            "explore": "Keşfet", "followh": "Takip et", "rights": "Tüm hakları saklıdır.", "usage": "Sitedeki fotoğraf ve yazılar izinsiz kullanılamaz. İzin için",
            "privacy": "Gizlilik ve KVKK Aydınlatma Metni", "privacy_href": "/gizlilik/",
-           "switch": "English", "switch_home": "/en/", "locale": "tr_TR", "read": "Yazıyı oku →"},
+           "switch": "English", "switch_home": "/en/", "locale": "tr_TR", "read": "Yazıyı oku →", "search": "Ara", "search_ph": "Ara: çadır, ARB, kar kampı, lastik…", "search_none": "Sonuç bulunamadı. Başka bir kelime dene.", "search_close": "Kapat", "search_hint": "Yazılarda, rehberlerde ve hesaplayıcılarda ara"},
     "en": {"skip": "Skip to content", "home_aria": "Adventruck home", "menu": "Menu", "menu_aria": "Main menu",
            "follow": "Follow us on the road:", "tagline": "What happens in nature shouldn't stay in nature.",
            "explore": "Explore", "followh": "Follow", "rights": "All rights reserved.", "usage": "Photos and text on this site may not be used without permission. For permission:",
            "privacy": "Privacy notice (in Turkish)", "privacy_href": "/gizlilik/",
-           "switch": "Türkçe", "switch_home": "/", "locale": "en_GB", "read": "Read more →"},
+           "switch": "Türkçe", "switch_home": "/", "locale": "en_GB", "read": "Read more →", "search": "Search", "search_ph": "Search: rooftop tent, ARB, snow camp, tyres…", "search_none": "No results. Try another word.", "search_close": "Close", "search_hint": "Search stories, guides and gear"},
 }
 
 
@@ -462,6 +462,8 @@ def page(path, title, description, body, og_image="hero.jpg", jsonld=None, activ
                     f'<ul class="sub">{subs}</ul></li>')
         else:
             nav += f'<li><a href="{h}"{cur(h)}>{esc(t)}</a></li>'
+    none_js = json.dumps(L['search_none'], ensure_ascii=False)
+    idx_url = '/search-en.json' if lang == 'en' else '/search-tr.json'
     calc = "" if lang == "en" else ('<a class="chip calc" href="/kamp-araci-agirlik-hesaplayici/">'
             '<svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path d="M8 2v12M3 14h10M3 5h10M3 5 1 10h4zM13 5l-2 5h4z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>'
             'Ağırlık Hesaplayıcı</a>')
@@ -506,15 +508,24 @@ def page(path, title, description, body, og_image="hero.jpg", jsonld=None, activ
     <a class="logo" href="{navlist[0][0]}" aria-label="{L['home_aria']}"><img src="/img/logo.png" alt="Adventruck" width="120" height="78"></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="menu">{L['menu']}</button>
     <nav id="menu" aria-label="{L['menu_aria']}"><ul>{nav}</ul></nav>
+    <button class="search-btn" type="button" aria-label="{L['search']}" aria-haspopup="dialog"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
   </div>
   <div class="wrap social-row">
     <span>{L['follow']}</span>
     <a class="chip" href="{YOUTUBE}" target="_blank" rel="noopener">YouTube {ICON_EXT}</a>
     <a class="chip" href="{INSTAGRAM}" target="_blank" rel="noopener">Instagram {ICON_EXT}</a>
     <a class="chip lang" href="{switch_href}" hreflang="{'en' if lang == 'tr' else 'tr'}">{L['switch']}</a>
+    <button class="search-btn sb-row" type="button" aria-label="{L['search']}" aria-haspopup="dialog"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
     {calc}
   </div>
 </header>
+<div class="search-ov" hidden role="dialog" aria-modal="true" aria-label="{L['search']}">
+  <div class="search-box">
+    <div class="search-top"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" placeholder="{L['search_ph']}" aria-label="{L['search']}" autocomplete="off"><button type="button" class="search-x">{L['search_close']}</button></div>
+    <p class="search-hint">{L['search_hint']}</p>
+    <ul class="search-res"></ul>
+  </div>
+</div>
 <main id="icerik">
 {body}
 </main>
@@ -544,6 +555,28 @@ def page(path, title, description, body, og_image="hero.jpg", jsonld=None, activ
 </footer>
 <script>
 document.querySelector('.menu-btn').addEventListener('click',function(){{var o=document.body.classList.toggle('menu-open');this.setAttribute('aria-expanded',o);}});
+</script>
+<script>
+(function(){{
+var ov=document.querySelector('.search-ov'),inp=ov.querySelector('input'),res=ov.querySelector('.search-res'),hint=ov.querySelector('.search-hint'),idx=null,sent='';
+var NONE={none_js};
+function norm(t){{return (t||'').toLocaleLowerCase('tr').replace(/[çğıöşüâîû]/g,function(c){{return {{'ç':'c','ğ':'g','ı':'i','ö':'o','ş':'s','ü':'u','â':'a','î':'i','û':'u'}}[c];}});}}
+function esc(t){{return t.replace(/[&<>"]/g,function(c){{return {{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}}[c];}});}}
+function load(){{if(idx)return Promise.resolve(idx);return fetch('{idx_url}').then(function(r){{return r.json();}}).then(function(d){{idx=d.map(function(e){{e.n=norm(e.t);e.m=norm(e.t+' '+e.s+' '+e.c+' '+(e.k||''));return e;}});return idx;}});}}
+function open(){{ov.hidden=false;document.body.classList.add('search-open');inp.focus();load();}}
+function close(){{ov.hidden=true;document.body.classList.remove('search-open');track();}}
+function track(){{var q=inp.value.trim();if(q.length>1&&q!==sent&&window.goatcounter&&goatcounter.count){{sent=q;goatcounter.count({{path:'arama/'+q.toLocaleLowerCase('tr'),title:'Arama: '+q,event:true}});}}}}
+function run(){{var q=norm(inp.value.trim());if(!q){{res.innerHTML='';hint.hidden=false;return;}}hint.hidden=true;
+load().then(function(d){{var w=q.split(/\\s+/).map(function(x){{return new RegExp('(^|[^a-z0-9])'+x.replace(/[.*+?^${{}}()|[\\]\\\\]/g,'\\\\$&'));}});var r=d.filter(function(e){{return w.every(function(x){{return x.test(e.m);}});}}).map(function(e){{var sc=0;w.forEach(function(x){{if(x.test(e.n))sc+=3;}});if(e.p)sc+=1;return [sc,e];}}).sort(function(a,b){{return b[0]-a[0];}}).slice(0,12);
+res.innerHTML=r.length?r.map(function(x){{var e=x[1];return '<li><a href="'+e.u+'"><span class="sr-c">'+esc(e.c)+'</span><strong>'+esc(e.t)+'</strong><span class="sr-s">'+esc(e.s)+'</span></a></li>';}}).join(''):'<li class="sr-none">'+NONE+'</li>';}});}}
+document.querySelectorAll('.search-btn').forEach(function(b){{b.addEventListener('click',open);}});
+ov.querySelector('.search-x').addEventListener('click',close);
+ov.addEventListener('click',function(e){{if(e.target===ov)close();}});
+inp.addEventListener('input',run);
+inp.addEventListener('keydown',function(e){{if(e.key==='Enter'){{var a=res.querySelector('a');if(a){{track();location.href=a.href;}}}}}});
+res.addEventListener('click',function(e){{if(e.target.closest('a'))track();}});
+document.addEventListener('keydown',function(e){{if(e.key==='Escape'&&!ov.hidden)close();if(e.key==='/'&&ov.hidden&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){{e.preventDefault();open();}}}});
+}})();
 </script>
 <script data-goatcounter="https://adventruck.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
@@ -755,6 +788,35 @@ def build():
          '<section class="section"><div class="wrap narrow"><h1>Bu rota kapalı görünüyor.</h1><p class="lead">Aradığınız sayfa taşınmış ya da hiç var olmamış olabilir.</p><a class="btn" href="/">Ana sayfaya dön →</a></div></section>')
 
     en_urls = build_en(posts)
+
+    # arama dizinleri
+    def _cat_title(cmap, c):
+        return cmap.get(c, {}).get("title", "")
+    tr_idx = [{"t": p["title"], "s": p["summary"], "u": f"/yazi/{p['slug']}/", "c": _cat_title(CATEGORIES, p["cats"][0]), "p": 1} for p in posts]
+    tr_idx += [{"t": v["title"], "s": v.get("intro", ""), "u": f"/kategori/{c}/", "c": "Kategori"} for c, v in CATEGORIES.items()]
+    tr_idx += [
+        {"t": "Kamp Aracı Ağırlık Hesaplayıcı", "s": "Aracına taktığın ekipmanların kaç kilo eklediğini, ruhsat ve tavan yük sınırını hesapla.", "u": "/kamp-araci-agirlik-hesaplayici/", "c": "Hesaplayıcı", "k": "kantar tarti yuk kilo agirlik ekipman"},
+        {"t": "Lastik ve Jant Hesaplayıcı", "s": "Büyük lastiğe geçerken çap, yükseklik ve kilometre saati farkını; jant ET ve genişlik değişimini hesapla. A/T, M/T, R/T ve kış lastiği rehberi.", "u": "/lastik-ve-jant-hesaplayici/", "c": "Hesaplayıcı", "k": "lastik jant ebat inc offset et pcd at mt rt kis lastigi 33 35"},
+        {"t": "Etkinlikler: Adventruck Boot Sale", "s": "Kampçıların fazla ekipmanlarını bagajda sergileyip takas ettiği buluşmalar.", "u": "/etkinlikler/", "c": "Etkinlik", "k": "bootsale takas ikinci el bulusma"},
+        {"t": "Reklam ve İş Birliği", "s": "Markalar için Adventruck ile iş birliği, ürün deneyimi ve sponsorluk.", "u": "/is-birligi/", "c": "Sayfa", "k": "reklam sponsor marka"},
+        {"t": "Adventruck Kimdir?", "s": "Adventruck ekibi, aracımız ve hikâyemiz.", "u": "/hakkimizda/", "c": "Sayfa"},
+        {"t": "İletişim", "s": "Bize ulaşın: adventruck@gmail.com", "u": "/iletisim/", "c": "Sayfa"},
+    ]
+    (OUT / "search-tr.json").write_text(json.dumps(tr_idx, ensure_ascii=False), encoding="utf-8")
+    trmap = {p["slug"]: p for p in posts}
+    en_idx = []
+    for e in EN_POSTS:
+        tp = trmap.get(e["tr_slug"])
+        if not tp:
+            continue
+        en_idx.append({"t": e["title"], "s": e["summary"], "u": f"/en/blog/{e['slug']}/", "c": _cat_title(EN_CATEGORIES, tp["cats"][0]), "p": 1})
+    en_idx += [{"t": v["title"], "s": v.get("intro", ""), "u": cat_url(c, "en"), "c": "Category"} for c, v in EN_CATEGORIES.items()]
+    en_idx += [
+        {"t": "Work With Us", "s": "Partnerships, product experiences and sponsorship with Adventruck.", "u": "/en/work-with-us/", "c": "Page"},
+        {"t": "About Us", "s": "The Adventruck crew, our vehicle and our story.", "u": "/en/about/", "c": "Page"},
+        {"t": "Contact", "s": "Get in touch: adventruck@gmail.com", "u": "/en/contact/", "c": "Page"},
+    ]
+    (OUT / "search-en.json").write_text(json.dumps(en_idx, ensure_ascii=False), encoding="utf-8")
 
     # sitemap, robots, CNAME
     urls = ["/", "/hakkimizda/", "/etkinlikler/", "/is-birligi/", "/kamp-araci-agirlik-hesaplayici/", "/lastik-ve-jant-hesaplayici/", "/iletisim/", "/gizlilik/"] + [f"/kategori/{c}/" for c in CATEGORIES] + [f"/yazi/{p['slug']}/" for p in posts] + en_urls
