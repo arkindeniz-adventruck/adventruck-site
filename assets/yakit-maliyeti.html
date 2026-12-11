@@ -1,0 +1,199 @@
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow light">Yakıt Maliyeti</p>
+    <h1>Yakıt Maliyeti Hesaplayıcı</h1>
+    <p class="lead">Kamp planı yapılırken biri mutlaka sorar: "Bu yol bize kaça patlar?" Biz de her kamptan önce bu hesabı yapıyoruz. Artık uğraşmayalım diye bir hesaplayıcı hazırladık. Mesafeyi ve aracının ne kadar yaktığını yaz, güncel fiyatla yakıt fişin hazır.</p>
+  </div>
+</section>
+
+<section class="section alt" id="hesaplayici">
+  <div class="wrap ym">
+    <div class="ym-layout">
+      <form class="ym-form" id="ymForm" onsubmit="return false">
+        <label>Nereden?
+          <select id="ymIl" aria-label="Yola çıkılan il"></select>
+        </label>
+        <label>Nereye?
+          <input id="ymTo" type="text" maxlength="28" value="Kamp alanı" autocomplete="off">
+        </label>
+        <label>Kampa mesafe (tek yön)
+          <span class="ym-unit"><input id="ymKm" type="number" inputmode="decimal" min="1" max="5000" step="1" value="250"><em>km</em></span>
+        </label>
+        <label>Araç 100 km'de yakar
+          <span class="ym-unit"><input id="ymL" type="number" inputmode="decimal" min="1" max="60" step="0.1" value="11"><em>L</em></span>
+        </label>
+        <div class="ym-field">
+          <span class="ym-lbl">Yakıt</span>
+          <div class="ym-seg" role="radiogroup" aria-label="Yakıt türü">
+            <button type="button" data-y="benzin" role="radio">Benzin</button>
+            <button type="button" data-y="motorin" role="radio">Motorin</button>
+            <button type="button" data-y="lpg" role="radio">LPG</button>
+          </div>
+        </div>
+        <label>Litre fiyatı
+          <span class="ym-unit"><input id="ymF" type="number" inputmode="decimal" min="1" max="500" step="0.01"><em>TL</em></span>
+          <small id="ymSrc" class="ym-src"></small>
+        </label>
+        <label class="ym-check"><input id="ymGD" type="checkbox" checked> Gidiş-dönüş hesapla</label>
+      </form>
+
+      <div class="ym-out">
+        <div class="fis" id="ymFis" aria-live="polite"></div>
+        <div class="ym-actions">
+          <button type="button" class="btn" id="ymShare">Fişi paylaş</button>
+          <button type="button" class="btn btn-ghost" id="ymLink">Linki kopyala</button>
+          <span class="ym-msg" id="ymMsg" aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
+    <p class="ym-note">Benzin ve motorin fiyatları Opet'in il bazındaki pompa fiyatlarından günde birkaç kez otomatik alınır. LPG için litre fiyatını kendin yazmalısın. Bilgilendirme amaçlıdır, istasyona göre küçük farklar olabilir. İstanbul'da Avrupa ve Anadolu yakası fiyatları arasında birkaç kuruş fark olabilir. Farklı bir fiyatla hesaplamak istersen litre fiyatını kendin değiştirebilirsin.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap narrow prose">
+    <h2>Aracım 100 km'de kaç litre yakıyor?</h2>
+    <p>Katalogdaki tüketim değeri kamp yolunda pek tutmaz. En sağlam yöntem depodan depoya ölçmek:</p>
+    <ol>
+      <li>Depoyu tam doldur ve kilometre saatini sıfırla.</li>
+      <li>Normal kullanımına devam et. Depo yarıya indiğinde yine tam doldur.</li>
+      <li>Aldığın litreyi gittiğin kilometreye böl ve 100 ile çarp. Örneğin 300 km'de 33 litre aldıysan aracın 100 km'de 11 litre yakıyor demektir.</li>
+    </ol>
+    <p>Kampa giderken araç her zamankinden fazla yakar. Hesap yaparken bunları da düşün:</p>
+    <ul>
+      <li><strong>Yük:</strong> Kasa dolusu ekipman, su ve yakıt bidonları tüketimi artırır. Aracına ne kadar yük bindiğini merak ediyorsan <a href="/kamp-araci-agirlik-hesaplayici/">Kamp Aracı Ağırlık Hesaplayıcı</a>'ya göz at.</li>
+      <li><strong>Rüzgâr direnci:</strong> Araç üstü çadır, tavan sepeti ve tente özellikle otoyol hızında fark yaratır.</li>
+      <li><strong>Lastik:</strong> Dişli ve büyük lastikler daha ağırdır, yuvarlanma direnci de yüksektir. <a href="/lastik-ve-jant-hesaplayici/">Lastik ve Jant Hesaplayıcı</a>'da büyük lastiğin kilometre saatini ne kadar şaşırttığını da görebilirsin. Bu da tüketim hesabını etkiler.</li>
+      <li><strong>Arazi ve dağ yolu:</strong> Düşük viteste, yokuş yukarı ve 4x4 ile geçen kilometreler otoyoldakinden çok daha pahalıdır. Kampın son birkaç kilometresi toprak yolsa payı biraz yüksek tut.</li>
+    </ul>
+    <p>Hesabı ekiple bölüşmek size kalmış. Fişi WhatsApp grubuna at, gerisini kendiniz halledersiniz.</p>
+  </div>
+</section>
+
+<style>
+.ym{max-width:1000px}
+.ym-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:28px;align-items:start}
+.ym-form{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;background:#fff;border:1px solid #0000001a;border-radius:var(--radius);padding:18px}
+.ym-form label,.ym-field{display:flex;flex-direction:column;gap:5px;font-size:.88rem;color:var(--muted)}
+.ym-form input[type=text],.ym-form input[type=number],.ym-form select{font:inherit;font-size:1.05rem;color:var(--ink);padding:9px 10px;border:1px solid #00000033;border-radius:6px;background:#fff;width:100%;box-sizing:border-box;min-width:0}
+.ym-form input:focus,.ym-form select:focus{outline:2px solid var(--rust);outline-offset:1px}
+.ym-unit{position:relative;display:block}
+.ym-unit input{padding-right:38px !important}
+.ym-unit em{position:absolute;right:10px;top:50%;transform:translateY(-50%);font-style:normal;color:var(--muted);font-size:.9rem;pointer-events:none}
+.ym-seg{display:flex;border:1px solid #00000033;border-radius:6px;overflow:hidden;background:#fff}
+.ym-seg button{flex:1;font:inherit;font-size:.95rem;padding:9px 0;border:0;background:none;cursor:pointer;color:var(--ink)}
+.ym-seg button+button{border-left:1px solid #0000001a}
+.ym-seg button[aria-checked=true]{background:var(--rust);color:#fff;font-weight:600}
+.ym-src{font-size:.78rem;color:var(--muted);min-height:1em}
+.ym-check{flex-direction:row !important;align-items:center;gap:8px !important;grid-column:1/-1;color:var(--ink) !important;font-size:.95rem !important}
+.ym-check input{width:18px;height:18px;accent-color:var(--rust)}
+.fis{position:relative;overflow:hidden;background:#fffdf7;max-width:400px;margin:0 auto;padding:26px 26px 74px;font-family:"SFMono-Regular",Menlo,Consolas,"DejaVu Sans Mono","Liberation Mono",monospace;font-size:14px;line-height:1.55;color:#222;box-shadow:0 6px 18px rgba(0,0,0,.12);
+ -webkit-mask:radial-gradient(circle 7px at 50% 100%,transparent 98%,#000) 0 0/18px 100%;mask:radial-gradient(circle 7px at 50% 100%,transparent 98%,#000) 0 0/18px 100%}
+.fis .wm{position:absolute;left:50%;top:50%;width:66%;transform:translate(-46%,-50%);pointer-events:none;z-index:0}
+.fis > *:not(.wm){position:relative;z-index:1}
+.fis .c{text-align:center}
+.fis .r{display:flex;justify-content:space-between;gap:12px}
+.fis .r span:last-child{text-align:right;white-space:nowrap}
+.fis hr{border:0;border-top:2px dashed #bbb;margin:12px 0}
+.fis .tot{font-size:20px;font-weight:700}
+.fis .foot{font-size:12px;text-align:center}
+.fis .stamp{position:absolute;right:22px;bottom:26px;transform:rotate(-12deg);border:3px solid var(--rust);color:var(--rust);font-weight:700;padding:3px 10px;border-radius:6px;font-size:15px;opacity:.85;letter-spacing:.04em}
+.ym-actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;margin-top:18px}
+.ym-msg{font-size:.9rem;color:var(--muted);width:100%;text-align:center;min-height:1.2em}
+.ym-note{font-size:.85rem;color:var(--muted);margin:22px 0 0}
+@media (max-width:820px){.ym-layout{grid-template-columns:1fr}}
+@media (max-width:420px){.ym-form{grid-template-columns:1fr;padding:14px}.fis{padding:22px 18px 70px;font-size:13px}.fis .tot{font-size:18px}}
+</style>
+
+<script>
+(function(){
+var IL={"01":"Adana","02":"Adıyaman","03":"Afyonkarahisar","04":"Ağrı","05":"Amasya","06":"Ankara","07":"Antalya","08":"Artvin","09":"Aydın","10":"Balıkesir","11":"Bilecik","12":"Bingöl","13":"Bitlis","14":"Bolu","15":"Burdur","16":"Bursa","17":"Çanakkale","18":"Çankırı","19":"Çorum","20":"Denizli","21":"Diyarbakır","22":"Edirne","23":"Elazığ","24":"Erzincan","25":"Erzurum","26":"Eskişehir","27":"Gaziantep","28":"Giresun","29":"Gümüşhane","30":"Hakkari","31":"Hatay","32":"Isparta","33":"Mersin","34":"İstanbul","35":"İzmir","36":"Kars","37":"Kastamonu","38":"Kayseri","39":"Kırklareli","40":"Kırşehir","41":"Kocaeli","42":"Konya","43":"Kütahya","44":"Malatya","45":"Manisa","46":"Kahramanmaraş","47":"Mardin","48":"Muğla","49":"Muş","50":"Nevşehir","51":"Niğde","52":"Ordu","53":"Rize","54":"Sakarya","55":"Samsun","56":"Siirt","57":"Sinop","58":"Sivas","59":"Tekirdağ","60":"Tokat","61":"Trabzon","62":"Tunceli","63":"Şanlıurfa","64":"Uşak","65":"Van","66":"Yozgat","67":"Zonguldak","68":"Aksaray","69":"Bayburt","70":"Karaman","71":"Kırıkkale","72":"Batman","73":"Şırnak","74":"Bartın","75":"Ardahan","76":"Iğdır","77":"Yalova","78":"Karabük","79":"Kilis","80":"Osmaniye","81":"Düzce"};
+var YN={benzin:"Benzin",motorin:"Motorin",lpg:"LPG"};
+var $=function(i){return document.getElementById(i)};
+var sel=$("ymIl"),to=$("ymTo"),km=$("ymKm"),lt=$("ymL"),fp=$("ymF"),gd=$("ymGD"),src=$("ymSrc"),fis=$("ymFis"),msg=$("ymMsg");
+var segs=[].slice.call(document.querySelectorAll(".ym-seg button"));
+var DATA=null,fuel="motorin",manual=false;
+var PUMP='<svg class="wm" viewBox="0 0 220 250" aria-hidden="true"><g opacity=".08"><g fill="#17231c"><rect x="18" y="34" width="104" height="186" rx="12"/><rect x="6" y="216" width="128" height="22" rx="5"/></g><rect x="36" y="54" width="68" height="46" rx="5" fill="#fffdf7"/><rect x="44" y="122" width="52" height="8" rx="4" fill="#fffdf7"/><path d="M122 186h10c14 0 22-8 22-22V92" fill="none" stroke="#17231c" stroke-width="9" stroke-linecap="round"/><g fill="#17231c"><rect x="140" y="56" width="28" height="40" rx="6"/><path d="M164 62l32 18-5 9-31-15z"/><rect x="146" y="92" width="16" height="10" rx="3"/></g></g><g fill="#d27d4f" opacity=".32"><path d="M194 96c-4 6-6 9-6 12a6 6 0 0 0 12 0c0-3-2-6-6-12z"/><path d="M194 122c-5 7-8 11-8 15a8 8 0 0 0 16 0c0-4-3-8-8-15z"/><path d="M194 154c-6 9-10 14-10 19a10 10 0 0 0 20 0c0-5-4-10-10-19z"/></g></svg>';
+Object.keys(IL).forEach(function(k){var o=document.createElement("option");o.value=k;o.textContent=IL[k];sel.appendChild(o)});
+sel.value="34";
+function nf(n,d){return n.toLocaleString("tr-TR",{minimumFractionDigits:d,maximumFractionDigits:d})}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function dateTR(iso){var d=new Date(iso);return isNaN(d)?"":d.toLocaleDateString("tr-TR",{day:"2-digit",month:"2-digit",year:"numeric"})}
+function priceFor(){var p=DATA&&DATA.iller&&DATA.iller[sel.value];return p&&p[fuel]?p[fuel]:null}
+function setFuel(y){fuel=y;segs.forEach(function(b){b.setAttribute("aria-checked",b.dataset.y===y)})}
+function autoPrice(){
+  manual=false;var p=priceFor();
+  if(p){fp.value=p.toFixed(2);src.textContent="Opet, "+IL[sel.value]+" · "+dateTR(DATA.guncelleme)}
+  else{fp.value="";src.textContent=DATA?(fuel==="lpg"?"Opet LPG fiyatı yayınlamıyor. Litre fiyatını kendin yaz.":"Fiyat bulunamadı, kendin yaz."):"Güncel fiyat yükleniyor…"}
+}
+function calc(){
+  var d=parseFloat(km.value)||0,l=parseFloat(lt.value)||0,f=parseFloat(fp.value)||0,rt=gd.checked;
+  var tot=d*(rt?2:1),lit=tot*l/100,cost=lit*f;
+  return {d:d,l:l,f:f,rt:rt,tot:tot,lit:lit,cost:cost,from:IL[sel.value],to:(to.value.trim()||"Kamp alanı")};
+}
+function lines(c){
+  return [["Mesafe",(c.rt?"Gidiş-dönüş ":"Tek yön ")+nf(c.tot,0)+" km"],["Tüketim",nf(c.l,1)+" L / 100 km"],["Yakılacak yakıt",nf(c.lit,1)+" L"],[YN[fuel]+" ("+c.from+")",c.f?nf(c.f,2)+" TL/L":"—"]];
+}
+var FOOT=["Köprü ve otoyol ücretleri, sucuk-ekmek","ve \"şurada bir çay içelim\" molaları","dahil değildir."];
+function render(){
+  var c=calc(),h=PUMP+'<div class="c"><b>ADVENTRUCK KAMP FİŞİ</b><br>Rota: '+esc(c.from)+" → "+esc(c.to)+"</div><hr>";
+  lines(c).forEach(function(r){h+='<div class="r"><span>'+esc(r[0])+"</span><span>"+esc(r[1])+"</span></div>"});
+  h+='<hr><div class="r tot"><span>TOPLAM</span><span>'+(c.f?nf(c.cost,2)+" TL":"—")+"</span></div><hr>";
+  h+='<div class="foot">'+FOOT.join("<br>")+"<br><br>"+(DATA&&!manual&&priceFor()?"Fiyat: Opet · "+dateTR(DATA.guncelleme):"Fiyat: elle girildi")+'<br>adventruck.com</div><div class="stamp">KAMPA HAZIR</div>';
+  fis.innerHTML=h;
+  var q="#il="+sel.value+"&y="+fuel+"&km="+c.d+"&l="+c.l+"&gd="+(c.rt?1:0)+"&n="+encodeURIComponent(to.value.trim())+(manual?"&f="+c.f:"");
+  history.replaceState(null,"",q);
+}
+// Hash'ten durum
+(function(){var h=new URLSearchParams(location.hash.slice(1));
+  if(IL[h.get("il")])sel.value=h.get("il");
+  if(YN[h.get("y")])fuel=h.get("y");
+  if(h.get("km"))km.value=h.get("km");if(h.get("l"))lt.value=h.get("l");
+  if(h.get("gd")==="0")gd.checked=false;if(h.has("n"))to.value=h.get("n");
+  if(h.get("f")){fp.value=h.get("f");manual=true}
+})();
+setFuel(fuel);
+segs.forEach(function(b){b.addEventListener("click",function(){setFuel(b.dataset.y);autoPrice();render()})});
+sel.addEventListener("change",function(){autoPrice();render()});
+fp.addEventListener("input",function(){manual=true;src.textContent="Elle girildi · ";var a=document.createElement("a");a.href="#";a.textContent="Opet fiyatına dön";a.onclick=function(e){e.preventDefault();autoPrice();render()};src.appendChild(a);render()});
+[to,km,lt].forEach(function(i){i.addEventListener("input",render)});gd.addEventListener("change",render);
+if(!manual)autoPrice();render();
+fetch("/yakit-fiyatlari.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null}).then(function(j){DATA=j;if(!manual)autoPrice();render()}).catch(function(){DATA={};if(!manual)autoPrice();render()});
+
+// Fişi görsel olarak paylaş
+var PIMG=new Image();PIMG.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(PUMP.replace('class="wm"','xmlns="http://www.w3.org/2000/svg" width="220" height="250"'));
+function drawFis(){
+  var c=calc(),W=720,P=48,fs=26,lh=40,mono='"SFMono-Regular",Menlo,Consolas,"DejaVu Sans Mono",monospace';
+  var rows=lines(c),H=P*2+lh*(2+1+rows.length+1+1+1+FOOT.length+3)+60;
+  var cv=document.createElement("canvas");cv.width=W;cv.height=H;var x=cv.getContext("2d");
+  x.fillStyle="#f8f4ec";x.fillRect(0,0,W,H);
+  x.fillStyle="#fffdf7";x.beginPath();x.moveTo(0,0);x.lineTo(W,0);x.lineTo(W,H-14);
+  for(var i=W;i>0;i-=24){x.arc(i-12,H-14,12,0,Math.PI,false)}x.lineTo(0,0);x.fill();
+  if(PIMG.complete&&PIMG.naturalWidth){var w=W*.62,h=w*250/220;x.drawImage(PIMG,(W-w)/2+20,(H-h)/2,w,h)}
+  var y=P+lh*.6;x.fillStyle="#222";x.textBaseline="middle";
+  function ctr(t,b,s){x.font=(b?"700 ":"")+(s||fs)+"px "+mono;x.textAlign="center";x.fillText(t,W/2,y);y+=lh}
+  function row(a,b,bold,s){x.font=(bold?"700 ":"")+(s||fs)+"px "+mono;x.textAlign="left";x.fillText(a,P,y);x.textAlign="right";x.fillText(b,W-P,y);y+=lh*(s?1.25:1)}
+  function hr(){x.save();x.strokeStyle="#bbb";x.lineWidth=3;x.setLineDash([12,8]);x.beginPath();x.moveTo(P,y-lh*.35);x.lineTo(W-P,y-lh*.35);x.stroke();x.restore();y+=lh*.35}
+  ctr("ADVENTRUCK KAMP FİŞİ",1);ctr("Rota: "+c.from+" → "+c.to);hr();
+  rows.forEach(function(r){row(r[0],r[1])});hr();
+  y+=lh*.2;row("TOPLAM",c.f?nf(c.cost,2)+" TL":"—",1,36);hr();
+  FOOT.forEach(function(t){ctr(t,0,21)});y+=lh*.4;
+  ctr(DATA&&!manual&&priceFor()?"Fiyat: Opet · "+dateTR(DATA.guncelleme):"Fiyat: elle girildi",0,21);ctr("adventruck.com",1,22);
+  x.save();x.translate(W-150,H-84);x.rotate(-.21);x.strokeStyle="#d27d4f";x.fillStyle="#d27d4f";x.lineWidth=5;x.globalAlpha=.85;
+  x.font="700 28px "+mono;var sw=x.measureText("KAMPA HAZIR").width+28;x.strokeRect(-sw/2,-26,sw,52);x.textAlign="center";x.fillText("KAMPA HAZIR",0,2);x.restore();
+  return new Promise(function(res){cv.toBlob(res,"image/png")});
+}
+function say(t){msg.textContent=t;setTimeout(function(){msg.textContent=""},3500)}
+$("ymShare").addEventListener("click",function(){
+  drawFis().then(function(b){
+    var f=new File([b],"adventruck-kamp-fisi.png",{type:"image/png"});
+    if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],text:"Kampın yakıt hesabı: "+location.href}).catch(function(){})}
+    else{var a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=f.name;a.click();say("Fiş indirildi.")}
+    if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"yakit-fisi-paylas",event:true});
+  });
+});
+$("ymLink").addEventListener("click",function(){
+  (navigator.clipboard?navigator.clipboard.writeText(location.href):Promise.reject()).then(function(){say("Link kopyalandı.")},function(){say("Linki adres çubuğundan kopyalayabilirsin.")});
+});
+})();
+</script>
