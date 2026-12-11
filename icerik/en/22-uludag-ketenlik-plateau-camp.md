@@ -46,7 +46,6 @@ We also posted a detailed review of one of the two Bimobil motorhomes on our You
 
 Despite everything, it was exactly the route we had planned. The biggest lesson of the trip: Uludağ is right on our doorstep, and we hardly ever go.
 
-<figure><img src="/img/ketenlik-ekip.jpg" alt="The Adventruck crew gathered around a campfire in front of Uludağ's snowy peaks" loading="lazy"><figcaption>The crew around the fire on the last morning.</figcaption></figure>
 
 ## Moments from camp
 

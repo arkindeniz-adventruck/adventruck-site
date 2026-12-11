@@ -46,7 +46,6 @@ Kampa katılan iki Bimobil motokaravandan birinin detaylı incelemesini de YouTu
 
 Her şeye rağmen bizim için tam planlandığı gibi bir rotaydı. Uludağ'ı bu kadar yakınımızda bulup bu kadar az gelmiş olmamız da kampın en büyük dersi oldu.
 
-<figure><img src="/img/ketenlik-ekip.jpg" alt="Karla kaplı Uludağ zirvelerinin önünde kamp ateşinin etrafında toplanmış Adventruck ekibi" loading="lazy"><figcaption>Ekip, son sabah ateşin başında.</figcaption></figure>
 
 ## Kamptan kareler
 
