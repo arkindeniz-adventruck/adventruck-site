@@ -28,6 +28,16 @@ EN_CATEGORIES = {
 
 EN_POSTS = [
     {
+        "slug": "uludag-ketenlik-plateau-camp",
+        "tr_slug": "uludag-ketenlik-yaylasi-kampi",
+        "file": "en/22-uludag-ketenlik-plateau-camp.md",
+        "title": "Ketenlik Plateau, Uludağ: We Finally Headed to Bursa",
+        "card_title": "Ketenlik Plateau, Uludağ: We Finally Headed to Bursa",
+        "seo_title": "Ketenlik Plateau Camp: 2 Nights on Uludağ by 4x4",
+        "meta": "A two-night winter camp on Uludağ's Ketenlik Plateau with pickups and Bimobil motorhomes: route card, the plateau, the campsite and what we learned.",
+        "summary": "Bursa always felt far away. Our Bursa friends insisted, so we headed to Uludağ and spent two cold but beautiful nights on Ketenlik Plateau with pickups and Bimobil motorhomes.",
+    },
+    {
         "slug": "borka-pro-offroad-camper-trailer",
         "tr_slug": "borka-pro-offroad-kamp-romorku",
         "file": "en/21-borka-pro-offroad-trailer.md",

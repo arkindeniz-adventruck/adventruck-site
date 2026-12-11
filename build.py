@@ -50,6 +50,18 @@ CATEGORIES = {
 # Yazılar: en yeni en üstte. "tarih" sıralama ve sitemap için kullanılır.
 POSTS = [
     {
+        "slug": "uludag-ketenlik-yaylasi-kampi",
+        "file": "22-uludag-ketenlik-yaylasi-kampi.md",
+        "title": "Uludağ Ketenlik Yaylası: Rotayı Bursa'ya Çevirdik",
+        "card_title": "Uludağ Ketenlik Yaylası: Rotayı Bursa'ya Çevirdik",
+        "seo_title": "Ketenlik Yaylası Kampı: Uludağ'da 4x4 ile 2 Gece",
+        "meta": "Uludağ Ketenlik Yaylası'nda pikaplar ve Bimobil motokaravanlarla iki gecelik kış kampı: rota kartı, yaylanın özellikleri, kamp alanı ve öğrendiklerimiz.",
+        "summary": "Bursa'yı hep uzak sanırdık. Bursalı arkadaşların ısrarıyla rotayı Uludağ'a çevirdik ve Ketenlik Yaylası'nda pikaplar ve Bimobil motokaravanlarla iki soğuk ama güzel gece geçirdik.",
+        "cats": ["kamp-ve-yol-hikayeleri"],
+        "image": "ketenlik-havadan.jpg",
+        "date": "2026-12-11",
+    },
+    {
         "slug": "borka-pro-offroad-kamp-romorku",
         "file": "21-borka-pro-offroad-romork.md",
         "title": "Borka Pro: Karavan Yerine Offroad Kamp Römorku",

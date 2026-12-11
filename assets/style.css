@@ -183,3 +183,6 @@ a.card:hover .more,.card-link:hover .more{text-decoration:underline}
 
 .ad-label{display:inline-block;margin:.2em 0 .8em;padding:6px 12px;background:#fbe9dd;border-left:3px solid var(--rust);font-size:.92rem;color:var(--ink,#17231c);line-height:1.45}
 .ad-label strong{color:var(--rust-dark);letter-spacing:.02em}
+.post-gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:1.2em 0}
+.prose .post-gallery figure{margin:0}
+.post-gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius);display:block}
