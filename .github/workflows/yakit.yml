@@ -1,0 +1,40 @@
+name: Akaryakıt fiyatları
+
+on:
+  schedule:
+    # Türkiye saatiyle 00:40, 06:40, 12:40, 18:40
+    - cron: "40 3,9,15,21 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/fetch_fuel.py
+      - .github/workflows/yakit.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: yakit
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Opet fiyatlarını çek
+        run: python scripts/fetch_fuel.py
+      - name: Siteye kopyala ve kaydet
+        run: |
+          if [ -f data/yakit-fiyatlari.json ]; then cp data/yakit-fiyatlari.json docs/yakit-fiyatlari.json; fi
+          git config user.name "adventruck-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs/yakit-fiyatlari.json 2>/dev/null || git add data
+          if git diff --cached --quiet; then echo "Değişiklik yok"; exit 0; fi
+          git commit -m "Akaryakıt fiyatları güncellendi"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin main && break; sleep 5; done
