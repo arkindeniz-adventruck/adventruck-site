@@ -226,7 +226,7 @@ $("enAdd").addEventListener("click",function(){var r=row(["Yeni cihaz",20,2,1,0,
 ["enCap","enSeason","enPanel","enCapC"].forEach(function(i){$(i).addEventListener("input",function(){$("enCapCW").hidden=$("enCap").value!=="c";calc()})});
 $("enLink").addEventListener("click",function(){(navigator.clipboard?navigator.clipboard.writeText(location.href):Promise.reject()).then(function(){$("enMsg").textContent="Link kopyalandı."},function(){$("enMsg").textContent="Linki adres çubuğundan kopyalayabilirsin."});setTimeout(function(){$("enMsg").textContent=""},3000)});
 var box=document.createElement("div");box.className="en-pick";box.id="enPickBox";
-box.innerHTML='Bu ihtiyaç için 1.024 Wh sınıfı bir güç kaynağı iyi bir başlangıç. Hediye rehberimizde önerdiğimiz model: <a href="https://app.hb.biz/pICzQLMtu21i" target="_blank" rel="sponsored noopener" onclick="window.goatcounter&&goatcounter.count&&goatcounter.count({path:\'enerji-ecoflow-tik\',event:true})">EcoFlow DELTA 3 (1.024 Wh, 1.800 W çıkış)</a><span class="ad">#Reklam #İşBirliği · Satış ortaklığı linki: bu linkten yapılan alışverişlerden komisyon alırız.</span>';
+box.innerHTML='Bu ihtiyaç için 1.024 Wh sınıfı bir güç kaynağı iyi bir başlangıç. Hediye rehberimizde önerdiğimiz model: <a href="https://app.hb.biz/pICzQLMtu21i" target="_blank" rel="sponsored noopener" onclick="window.goatcounter&&goatcounter.count&&goatcounter.count({path:\'enerji-ecoflow-tik\',event:true})">EcoFlow DELTA 3 (1.024 Wh, 1.800 W çıkış)</a><span class="ad">#Reklam #İşBirliği</span>';
 res.parentNode.insertBefore(box,res.nextSibling);
 calc();
 })();
