@@ -50,6 +50,18 @@ CATEGORIES = {
 # Yazılar: en yeni en üstte. "tarih" sıralama ve sitemap için kullanılır.
 POSTS = [
     {
+        "slug": "bolu-aladaglar-goksu-kar-kampi",
+        "file": "23-bolu-aladaglar-goksu-kar-kampi.md",
+        "title": "Bolu Aladağlar'da Kar Kampı: Göksu Çayı Kenarında -15 Derece",
+        "card_title": "Bolu Aladağlar'da Kar Kampı: Göksu Çayı Kenarında -15 Derece",
+        "seo_title": "Bolu Aladağlar Kar Kampı: Göksu Çayı'nda -15 Derece",
+        "meta": "Bolu Aladağlar'da Göksu Çayı kenarında 6 arazi aracıyla iki gecelik kar kampı: rota kartı, saplanan araçlar, -15 derecede ısınma ve öğrendiklerimiz.",
+        "summary": "Ağaçlar kar yükünden yola devrilmişti, araçlar tek tek saplandı, ilk gece gölgelikte -15 dereceyle tanıştık. Bolu Aladağlar'da Göksu Çayı kenarında iki gecelik kar kampı.",
+        "cats": ["kamp-ve-yol-hikayeleri"],
+        "image": "bolu-havadan.jpg",
+        "date": "2026-12-12",
+    },
+    {
         "slug": "uludag-ketenlik-yaylasi-kampi",
         "file": "22-uludag-ketenlik-yaylasi-kampi.md",
         "title": "Uludağ Ketenlik Yaylası: Rotayı Bursa'ya Çevirdik",

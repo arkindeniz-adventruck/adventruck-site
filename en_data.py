@@ -28,6 +28,16 @@ EN_CATEGORIES = {
 
 EN_POSTS = [
     {
+        "slug": "bolu-aladaglar-snow-camp",
+        "tr_slug": "bolu-aladaglar-goksu-kar-kampi",
+        "file": "en/23-bolu-aladaglar-snow-camp.md",
+        "title": "Snow Camp in Bolu's Aladağlar: -15 °C by the Göksu Stream",
+        "card_title": "Snow Camp in Bolu's Aladağlar: -15 °C by the Göksu Stream",
+        "seo_title": "Bolu Aladağlar Snow Camp: -15 °C by the Göksu",
+        "meta": "A two-night snow camp with six 4x4s by the Göksu stream in Bolu's Aladağlar: route card, stuck vehicles, staying warm at -15 °C and what we learned.",
+        "summary": "Trees had collapsed onto the road under the snow, our vehicles got stuck one by one and the first night in a gazebo hit -15 °C. Two nights by the Göksu stream in Bolu's Aladağlar.",
+    },
+    {
         "slug": "uludag-ketenlik-plateau-camp",
         "tr_slug": "uludag-ketenlik-yaylasi-kampi",
         "file": "en/22-uludag-ketenlik-plateau-camp.md",
