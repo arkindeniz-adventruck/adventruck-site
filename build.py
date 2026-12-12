@@ -501,9 +501,14 @@ def page(path, title, description, body, og_image="hero.jpg", jsonld=None, activ
             nav += f'<li><a href="{h}"{cur(h)}>{esc(t)}</a></li>'
     none_js = json.dumps(L['search_none'], ensure_ascii=False)
     idx_url = '/search-en.json' if lang == 'en' else '/search-tr.json'
-    calc = "" if lang == "en" else ('<a class="chip calc" href="/kamp-araci-agirlik-hesaplayici/">'
-            '<svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path d="M8 2v12M3 14h10M3 5h10M3 5 1 10h4zM13 5l-2 5h4z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>'
-            'Ağırlık Hesaplayıcı</a>')
+    calc = "" if lang == "en" else (
+        '<div class="calc-wrap"><button type="button" class="chip calc" aria-expanded="false" aria-controls="calcMenu" '
+        'onclick="var o=this.getAttribute(\'aria-expanded\')!==\'true\';this.setAttribute(\'aria-expanded\',o);this.parentNode.classList.toggle(\'open\',o)">'
+        '<svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><rect x="3" y="1.5" width="10" height="13" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M5.5 4.5h5M5.5 8h1M9.5 8h1M5.5 11h1M9.5 11h1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>'
+        'Kamp Hesaplayıcıları<svg class="caret" aria-hidden="true" width="10" height="10" viewBox="0 0 10 10"><path d="M2 3.5 5 6.5 8 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>'
+        '<ul class="calc-menu" id="calcMenu">'
+        + "".join(f'<li><a href="{u}"><span aria-hidden="true">{e}</span>{esc(n)}</a></li>' for u, e, n in TOOLS)
+        + '<li class="all"><a href="/kamp-hesaplayicilari/">Hepsini gör →</a></li></ul></div>')
     foot_extra = [("/en/work-with-us/", "Work With Us")] if lang == "en" else [("/kamp-hesaplayicilari/", "Kamp Hesaplayıcıları"), ("/temizlik-oyunu/", "Temizlik Oyunu"), ("/etkinlikler/", "Etkinlikler"), ("/is-birligi/", "Reklam ve İş Birliği")]
     foot_links = "".join(f'<li><a href="{i[0]}">{esc(i[1])}</a></li>' for i in list(navlist[1:]) + foot_extra)
     switch_href = alt or L["switch_home"]
