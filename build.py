@@ -471,6 +471,8 @@ TOOLS = [("/yakit-maliyeti-hesaplayici/", "⛽", "Yakıt Maliyeti"), ("/kamp-hav
          ("/kamp-enerji-hesaplayici/", "🔋", "Enerji Hesaplayıcı"), ("/kamp-araci-agirlik-hesaplayici/", "⚖️", "Ağırlık Hesaplayıcı"),
          ("/lastik-ve-jant-hesaplayici/", "🛞", "Lastik ve Jant"), ("/hangi-kampcisin/", "🔥", "Kampçı Testi"),
          ("/temizlik-oyunu/", "🌲", "Temizlik Oyunu")]
+CALCS = TOOLS[:5]
+FUN = [("/temizlik-oyunu/", "🌲", "Temizlik Oyunu: Bulduğundan Temiz Bırak"), ("/hangi-kampcisin/", "🔥", "Sen Nasıl Bir Kampçısın?")]
 
 
 def tool_more(path, title):
@@ -501,14 +503,19 @@ def page(path, title, description, body, og_image="hero.jpg", jsonld=None, activ
             nav += f'<li><a href="{h}"{cur(h)}>{esc(t)}</a></li>'
     none_js = json.dumps(L['search_none'], ensure_ascii=False)
     idx_url = '/search-en.json' if lang == 'en' else '/search-tr.json'
-    calc = "" if lang == "en" else (
-        '<div class="calc-wrap"><button type="button" class="chip calc" aria-expanded="false" aria-controls="calcMenu" '
-        'onclick="var o=this.getAttribute(\'aria-expanded\')!==\'true\';this.setAttribute(\'aria-expanded\',o);this.parentNode.classList.toggle(\'open\',o)">'
-        '<svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><rect x="3" y="1.5" width="10" height="13" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M5.5 4.5h5M5.5 8h1M9.5 8h1M5.5 11h1M9.5 11h1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>'
-        'Kamp Hesaplayıcıları<svg class="caret" aria-hidden="true" width="10" height="10" viewBox="0 0 10 10"><path d="M2 3.5 5 6.5 8 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>'
-        '<ul class="calc-menu" id="calcMenu">'
-        + "".join(f'<li><a href="{u}"><span aria-hidden="true">{e}</span>{esc(n)}</a></li>' for u, e, n in TOOLS)
-        + '<li class="all"><a href="/kamp-hesaplayicilari/">Hepsini gör →</a></li></ul></div>')
+    def dd(cls, mid, icon, label, items, all_link=None):
+        js = ("var o=this.getAttribute('aria-expanded')!=='true';document.querySelectorAll('.calc-wrap.open').forEach(function(w){w.classList.remove('open');w.firstChild.setAttribute('aria-expanded','false')});"
+              "this.setAttribute('aria-expanded',o);this.parentNode.classList.toggle('open',o)")
+        lis = "".join(f'<li><a href="{u}"><span aria-hidden="true">{e}</span>{esc(n)}</a></li>' for u, e, n in items)
+        if all_link:
+            lis += f'<li class="all"><a href="{all_link}">Hepsini gör →</a></li>'
+        return (f'<div class="calc-wrap"><button type="button" class="chip {cls}" aria-expanded="false" aria-controls="{mid}" onclick="{js}">'
+                f'{icon}{label}<svg class="caret" aria-hidden="true" width="10" height="10" viewBox="0 0 10 10"><path d="M2 3.5 5 6.5 8 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>'
+                f'<ul class="calc-menu" id="{mid}">{lis}</ul></div>')
+    calc_icon = '<svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><rect x="3" y="1.5" width="10" height="13" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M5.5 4.5h5M5.5 8h1M9.5 8h1M5.5 11h1M9.5 11h1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>'
+    fun_icon = '<svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16"><rect x="1.5" y="4.5" width="13" height="8" rx="4" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M5 7v3M3.5 8.5h3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="10.5" cy="7.6" r=".9" fill="currentColor"/><circle cx="12" cy="9.4" r=".9" fill="currentColor"/></svg>'
+    calc = "" if lang == "en" else (dd("calc", "calcMenu", calc_icon, "Kamp Hesaplayıcıları", CALCS, "/kamp-hesaplayicilari/")
+                                    + dd("fun", "funMenu", fun_icon, "Oyun ve Test", FUN))
     foot_extra = [("/en/work-with-us/", "Work With Us")] if lang == "en" else [("/kamp-hesaplayicilari/", "Kamp Hesaplayıcıları"), ("/temizlik-oyunu/", "Temizlik Oyunu"), ("/etkinlikler/", "Etkinlikler"), ("/is-birligi/", "Reklam ve İş Birliği")]
     foot_links = "".join(f'<li><a href="{i[0]}">{esc(i[1])}</a></li>' for i in list(navlist[1:]) + foot_extra)
     switch_href = alt or L["switch_home"]

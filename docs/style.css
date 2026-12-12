@@ -243,3 +243,9 @@ a.card:hover .more,.card-link:hover .more{text-decoration:underline}
 .calc-menu a:hover{background:#ffffff14;color:var(--gold)}
 .calc-menu .all a{border-top:1px solid #ffffff1f;margin-top:4px;padding-top:11px;color:var(--gold);font-weight:600}
 @media (max-width:720px){.calc-wrap{margin-left:0}.calc-menu{left:0;right:auto}}
+.calc-wrap+.calc-wrap{margin-left:0}
+.chip.fun{font:inherit;font-size:.9rem;font-weight:600;cursor:pointer;color:#fff;background:none;border-color:#ffffff66;padding:4px 12px}
+.chip.fun:hover{background:#ffffff14}
+@media (max-width:720px){.calc-wrap+.calc-wrap .calc-menu{left:auto;right:0}}
+@media (max-width:400px){.chip.calc,.chip.fun{font-size:.84rem;padding:4px 10px}}
+@media (max-width:720px){.calc-wrap .calc-menu,.calc-wrap+.calc-wrap .calc-menu{position:fixed;left:16px;right:16px;top:auto;min-width:0;margin-top:6px}.calc-menu a{white-space:normal}}
