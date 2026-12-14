@@ -190,7 +190,7 @@ POSTS = [
         "meta": 'Toprak yol, çamur, kum ve kar için lastik havası kaç bar/psi olmalı? Arazide lastik indirmenin faydaları, sınırları ve dikkat edilmesi gerekenler.',
         "summary": 'Toprak yol, çamur, kum ve kar için lastik basıncı tablosu; indirme yöntemi, sınırlar ve asfalta dönmeden önce yapılması gerekenler.',
         "cats": ["rehberler"],
-        "image": "lastik-camur.jpg",
+        "image": "lastik-basinci-olcum.jpg",
         "date": "2026-12-09",
     },
     {
