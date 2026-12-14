@@ -23,6 +23,7 @@ The walls cut down wind and low-angle sun, and they create a more private space.
 <figure><img src="/img/ironman-270-xl-yan-duvar.jpg" alt="Ironman Deltawing 270 XL awning set up with its side walls next to a white Hilux" loading="lazy"><figcaption>The Ironman 270 XL with its side walls</figcaption></figure>
 <figure><img src="/img/ironman-270-yan-duvar.jpg" alt="Standard Ironman Deltawing 270 awning set up with its side walls next to a black Hilux with a rooftop tent" loading="lazy"><figcaption>The Ironman 270 awning with its side walls</figcaption></figure>
 </div>
+<figure><img src="/img/ironman-270-xl-kapali.jpg" alt="Drone view of an Ironman Deltawing 270 XL awning fully enclosed with its side walls at a campsite" loading="lazy"><figcaption>The Ironman 270 XL fully enclosed with its side walls</figcaption></figure>
 
 ## Why it was the right choice for us
 

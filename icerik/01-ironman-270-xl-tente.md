@@ -33,6 +33,7 @@ Yan duvarlar, rüzgârın ve yandan gelen güneşin etkisini azaltmaya yardımc�
 <figure><img src="/img/ironman-270-xl-yan-duvar.jpg" alt="Beyaz Hilux'ın yanında yan duvarlarıyla kurulmuş Ironman Deltawing 270 XL tente" loading="lazy"><figcaption>Ironman 270 XL, yan duvarlarıyla kurulmuş hâli</figcaption></figure>
 <figure><img src="/img/ironman-270-yan-duvar.jpg" alt="Araç üstü çadırlı siyah Hilux'ın yanında yan duvarlarıyla kurulmuş standart Ironman Deltawing 270 tente" loading="lazy"><figcaption>Ironman 270 tente, yan duvarlarıyla kurulmuş hâli</figcaption></figure>
 </div>
+<figure><img src="/img/ironman-270-xl-kapali.jpg" alt="Kamp alanında yan duvarlarıyla tamamen kapatılmış Ironman Deltawing 270 XL tentenin drone ile üstten görünümü" loading="lazy"><figcaption>Ironman 270 XL, yan duvarlarıyla tamamen kapalı hâli</figcaption></figure>
 
 ## Bizim için neden doğru bir tercih oldu?
 
