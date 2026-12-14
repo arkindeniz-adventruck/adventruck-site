@@ -20,8 +20,8 @@ We also bought the matching side walls. Being able to close off the awning when 
 The walls cut down wind and low-angle sun, and they create a more private space. We found these add-ons genuinely useful.
 
 <div class="pair">
-<figure><img src="/img/ironman-270-yan-duvar.jpg" alt="Standard Ironman Deltawing 270 awning set up with its side walls next to a Hilux" loading="lazy"><figcaption>The Ironman 270 awning with its side walls</figcaption></figure>
-<figure><img src="/img/ironman-270-xl-yan-duvar.jpg" alt="Ironman Deltawing 270 XL awning set up with its side walls next to a Hilux with a rooftop tent" loading="lazy"><figcaption>The Ironman 270 XL with its side walls</figcaption></figure>
+<figure><img src="/img/ironman-270-xl-yan-duvar.jpg" alt="Ironman Deltawing 270 XL awning set up with its side walls next to a white Hilux" loading="lazy"><figcaption>The Ironman 270 XL with its side walls</figcaption></figure>
+<figure><img src="/img/ironman-270-yan-duvar.jpg" alt="Standard Ironman Deltawing 270 awning set up with its side walls next to a black Hilux with a rooftop tent" loading="lazy"><figcaption>The Ironman 270 awning with its side walls</figcaption></figure>
 </div>
 
 ## Why it was the right choice for us
