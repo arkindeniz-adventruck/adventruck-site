@@ -19,6 +19,11 @@ We also bought the matching side walls. Being able to close off the awning when 
 
 The walls cut down wind and low-angle sun, and they create a more private space. We found these add-ons genuinely useful.
 
+<div class="pair">
+<figure><img src="/img/ironman-270-yan-duvar.jpg" alt="Standard Ironman Deltawing 270 awning set up with its side walls next to a Hilux" loading="lazy"><figcaption>The Ironman 270 awning with its side walls</figcaption></figure>
+<figure><img src="/img/ironman-270-xl-yan-duvar.jpg" alt="Ironman Deltawing 270 XL awning set up with its side walls next to a Hilux with a rooftop tent" loading="lazy"><figcaption>The Ironman 270 XL with its side walls</figcaption></figure>
+</div>
+
 ## Why it was the right choice for us
 
 What attracted us most to a 270-degree awning is that it joins the side and the rear of the vehicle under one shade. Since we actively use the tub of our pickup, this layout fits our camp perfectly.

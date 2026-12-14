@@ -29,6 +29,11 @@ Tenteyle birlikte kullanmak için yan duvarlarını da ayrıca edindik. İhtiya�
 
 Yan duvarlar, rüzgârın ve yandan gelen güneşin etkisini azaltmaya yardımcı olurken daha mahrem bir alan da oluşturabiliyor. Biz bu tamamlayıcı parçaları oldukça kullanışlı bulduk.
 
+<div class="pair">
+<figure><img src="/img/ironman-270-yan-duvar.jpg" alt="Hilux'ın yanında yan duvarlarıyla kurulmuş standart Ironman Deltawing 270 tente" loading="lazy"><figcaption>Ironman 270 tente, yan duvarlarıyla kurulmuş hâli</figcaption></figure>
+<figure><img src="/img/ironman-270-xl-yan-duvar.jpg" alt="Araç üstü çadırlı Hilux'ın yanında yan duvarlarıyla kurulmuş Ironman Deltawing 270 XL tente" loading="lazy"><figcaption>Ironman 270 XL, yan duvarlarıyla kurulmuş hâli</figcaption></figure>
+</div>
+
 ## Bizim için neden doğru bir tercih oldu?
 
 270 derece açılan bir tentede bizi en çok cezbeden şey, aracın yanını ve arkasını aynı gölgelik altında birleştirmesi. Pikabın kasa bölümünü de aktif kullandığımız için bu yapı bizim kamp düzenimize çok iyi uydu.
