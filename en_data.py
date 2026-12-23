@@ -28,6 +28,16 @@ EN_CATEGORIES = {
 
 EN_POSTS = [
     {
+        "slug": "menekse-plateau-snow-camp",
+        "tr_slug": "menekse-yaylasi-kar-kampi",
+        "file": "en/24-menekse-plateau-snow-camp.md",
+        "title": "Snow Camp on Menekşe Plateau: Breaking Trail Through a Closed Forest Road",
+        "card_title": "Snow Camp on Menekşe Plateau: Breaking Trail Through a Closed Forest Road",
+        "seo_title": "Menekşe Plateau Snow Camp: 2 Nights with 7 4x4s",
+        "meta": "A two-night snow camp with seven 4x4s on the Menekşe Plateau: breaking trail through a snowed-in forest road, a campsite at 900 m, route card and lessons.",
+        "summary": "Past the village the forest road was snowed in. We led with an MT-shod Hilux, opened the track back and forth, and the team followed. Two nights of snow camping on a flat at 900 metres.",
+    },
+    {
         "slug": "bolu-aladaglar-snow-camp",
         "tr_slug": "bolu-aladaglar-goksu-kar-kampi",
         "file": "en/23-bolu-aladaglar-snow-camp.md",

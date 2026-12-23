@@ -50,6 +50,18 @@ CATEGORIES = {
 # Yazılar: en yeni en üstte. "tarih" sıralama ve sitemap için kullanılır.
 POSTS = [
     {
+        "slug": "menekse-yaylasi-kar-kampi",
+        "file": "24-menekse-yaylasi-kar-kampi.md",
+        "title": "Menekşe Yaylası'nda Kar Kampı: Kapalı Orman Yolunu Açarak Kampa Ulaştık",
+        "card_title": "Menekşe Yaylası'nda Kar Kampı: Kapalı Orman Yolunu Açarak Kampa Ulaştık",
+        "seo_title": "Menekşe Yaylası Kar Kampı: 7 Araçla 2 Gece",
+        "meta": "Menekşe Yaylası bölgesinde 7 arazi aracıyla iki gecelik kar kampı: karla kapalı orman yolunu açmak, 900 metrede kamp alanı, rota kartı ve öğrendiklerimiz.",
+        "summary": "Köyden sonra orman yolu karla kapalıydı. MT lastikli Hilux'la öne geçip yolu ileri geri yaparak açtık, ekip izimizden geldi. 900 metrede bir düzlükte iki gecelik kar kampı.",
+        "cats": ["kamp-ve-yol-hikayeleri"],
+        "image": "menekse-konvoy.jpg",
+        "date": "2026-12-23",
+    },
+    {
         "slug": "bolu-aladaglar-goksu-kar-kampi",
         "file": "23-bolu-aladaglar-goksu-kar-kampi.md",
         "title": "Bolu Aladağlar'da Kar Kampı: Göksu Çayı Kenarında -15 Derece",
