@@ -63,6 +63,33 @@ Benimki krem rengi, önceki seriden bir model. ARB yeni dönemde SkyDome 3 seris
 
 <p><a class="btn" href="https://www.tarotostore.com/urun/arb-tek-kisilik-cadir-4-mevsim-arb-sky-dome-arb-sds102" target="_blank" rel="noopener">Ürünü Taroto Store'da İncele ↗</a></p>
 
+## Klasik swag mı, kubbeli swag mı?
+
+İki temel şekil var:
+
+- **Klasik swag:** Şiltenin üstünde alçak bir kanvas örtü. Baş tarafında, bazen iki ucunda kısa bir direk ya da kemer onu kaldırır. Daha küçük ve hafif toplanır ama yüzünüzün üstünde çok az boşluk kalır. Genelde kazık ve gergi ipi ister.
+- **Kubbeli (dome) swag:** Çapraz iki direk kanvası küçük bir kubbeye çevirir. İçinde oturup kitap okuyacak yer olur, kapı daha büyük, hava akışı daha iyi. Çoğu kendi başına durur, düz zeminde kazık gerekmez. Bedeli biraz daha büyük rulo ve biraz daha fazla ağırlık. ARB SkyDome kubbeli bir swag.
+
+Yağmur ya da sinek yüzünden akşamları içeride vakit geçireceksen kubbeli swag daha rahat. Sadece uyuyup yola devam edeceksen klasik swag yeterli.
+
+## Swag'ı kampete kurmak
+
+Swag'ı yere değil bir kamp kampetinin üstüne kurmak, yurt dışında "raised swag" diye geçiyor. Ben de böyle kullanıyorum. Soğuk ve nemli zeminden, taşlardan ve böceklerden uzak kalıyorsun; girip çıkmak da kolaylaşıyor. Bazı markalar kendi swag'larına uygun ölçüde kampet satıyor. Almadan önce swag'ın tabanının kampete sığdığını kontrol et.
+
+## Swag, araç üstü çadır ve yer çadırı karşılaştırması
+
+| | Swag | Araç üstü çadır | Yer çadırı |
+| --- | --- | --- | --- |
+| Kurulum | Dakikalar; rulo açılır, direkler takılır | Dakikalar; tavanda açılır | Daha uzun; direk, kazık, ayrı şilte |
+| Yatak | Şilte içinde | Şilte içinde | Ayrı mat ya da şişme yatak |
+| Nerede uyursun | Yerde ya da kampette | Aracın tavanında | Yerde |
+| Kamptan araçla çıkmak | Kolay; araç serbest | Önce çadırı toplaman gerekir | Kolay; araç serbest |
+| Alan | Bir-iki kişi, oturma yüksekliği | Genelde iki ve üstü, oturma yüksekliği | Büyük olabilir, çoğu ayakta durulacak yükseklikte |
+| Taşıma | Tavan bagajında ya da araç içinde rulo | Sürekli tavanda | Araç içinde küçük çanta |
+| Maliyet | Orta | Yüksek | Düşük-orta |
+
+Son ikisinin detaylı karşılaştırması için [araç üstü çadır mı, yer çadırı mı](/yazi/arac-ustu-cadir-mi-yer-cadiri-mi/) yazımıza bakabilirsin.
+
 ## Kimler için uygun?
 
 - **Uygun:** Araç üstü çadır kullanmayan, yer çadırında rahat uyuyamayan, kampı hızlı kurup toplamak isteyenler.

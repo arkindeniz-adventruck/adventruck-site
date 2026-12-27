@@ -174,8 +174,8 @@ POSTS = [
         "file": "15-nerede-kamp-yapilir.md",
         "title": "Nerede Kamp Yapılır, Nerede Yasak?",
         "card_title": "Nerede Kamp Yapılır, Nerede Yasak?",
-        "seo_title": "Nerede Kamp Yapılır? Kamp Yasakları ve Kurallar 2026",
-        "meta": "Türkiye'de nerede kamp yapmak serbest, nerede yasak? Orman yasakları, cezalar, milli parklarda kamp ve karavanla konaklama kuralları; kampa çıkmadan önce kontrol listesi.",
+        "seo_title": "Çadır Kurmak Yasak mı? Nerede Kamp Yapılır, Kurallar 2026",
+        "meta": "Çadır kurmak yasak mı? Türkiye'de nerede kamp yapmak serbest, nerede yasak? Orman yasakları, cezalar, milli parklarda kamp ve karavanla konaklama kuralları; kampa çıkmadan önce kontrol listesi.",
         "summary": "Orman yasakları, cezalar, milli parklarda kamp ve karavanla konaklama kuralları; kampa çıkmadan önce kontrol listesi.",
         "cats": ["rehberler"],
         "image": "ates-kazani.jpg",
@@ -246,8 +246,8 @@ POSTS = [
         "file": "08-aracla-kamp-malzeme-listesi.md",
         "title": 'Araçla Kamp Malzeme Listesi',
         "card_title": 'Araçla Kamp Malzeme Listesi',
-        "seo_title": "Araçla Kamp Malzeme Listesi: Eksiksiz Kontrol Listesi",
-        "meta": 'Araçla kampa çıkarken neleri almalı? Barınma, mutfak, enerji, su, kurtarma ve güvenlik başlıklarında araçla kamp malzeme listesi.',
+        "seo_title": "Kamp Malzemeleri Listesi: Araçla Kampa Çıkarken Kontrol Listesi",
+        "meta": 'Kamp malzemeleri listesi: araçla kampa çıkarken neleri almalı? Barınma, mutfak, enerji, su, kurtarma ve güvenlik başlıklarında eksiksiz kontrol listesi.',
         "summary": 'Barınma, mutfak, enerji, su, kurtarma ve güvenlik başlıklarında araçla kamp malzeme listesi ve paketleme ipuçları.',
         "cats": ["rehberler"],
         "image": "arb-touring-kamp.jpg",
@@ -856,8 +856,8 @@ def build():
          (ROOT / "assets" / "is-birligi.html").read_text(encoding="utf-8"), active="/is-birligi/", alt="/en/work-with-us/")
 
     # Lastik ve jant
-    page("/lastik-ve-jant-hesaplayici/", "Lastik ve Jant Hesaplayıcı: Ebat, Çap ve ET Farkı",
-         "Offroad için büyük lastiğe geçerken orijinal lastikle kaç cm ve kaç inç fark olduğunu hesapla. A/T, M/T, R/T ve kış lastiği farkları, lastik ebatı okuma, jant ET ve PCD rehberi.",
+    page("/lastik-ve-jant-hesaplayici/", "Lastik Ebat Hesaplama ve Jant Hesaplayıcı: Dönüşüm Tablosu",
+         "Lastik ebat değişim hesaplama: yeni lastiğin çapı, inç karşılığı ve kilometre saati farkı. 4x4 lastik dönüşüm tablosu, jant çapı nasıl ölçülür, jant ET ve PCD rehberi.",
          (ROOT / "assets" / "lastik-jant.html").read_text(encoding="utf-8") + tool_more("/lastik-ve-jant-hesaplayici/", "Lastik ve Jant Hesaplayıcı"), og_image="og-lastik.jpg", active="/lastik-ve-jant-hesaplayici/")
 
     # Kamp hesaplayıcıları
@@ -918,7 +918,7 @@ def build():
         {"t": "Sen Nasıl Bir Kampçısın?", "s": "Dokuz soruluk kampçı testi. Ateş Ustası mı, Ekipman Delisi mi?", "u": "/hangi-kampcisin/", "c": "Test", "k": "test kisilik quiz kampci tipi"},
         {"t": "Bulduğundan Temiz Bırak", "s": "Piknikçilerin bıraktığı çöpleri topladığın doğa temizlik oyunu.", "u": "/temizlik-oyunu/", "c": "Oyun", "k": "oyun cop temizlik piknik doga game"},
         {"t": "Yakıt Maliyeti Hesaplayıcı", "s": "Kampa gidiş-dönüş yakıt masrafını güncel benzin, motorin ve LPG fiyatıyla hesapla, kamp fişini paylaş.", "u": "/yakit-maliyeti-hesaplayici/", "c": "Hesaplayıcı", "k": "yakit benzin motorin mazot lpg fiyat masraf maliyet akaryakit opet tuketim"},
-        {"t": "Lastik ve Jant Hesaplayıcı", "s": "Büyük lastiğe geçerken çap, yükseklik ve kilometre saati farkını; jant ET ve genişlik değişimini hesapla. A/T, M/T, R/T ve kış lastiği rehberi.", "u": "/lastik-ve-jant-hesaplayici/", "c": "Hesaplayıcı", "k": "lastik jant ebat inc offset et pcd at mt rt kis lastigi 33 35"},
+        {"t": "Lastik ve Jant Hesaplayıcı", "s": "Büyük lastiğe geçerken çap, yükseklik ve kilometre saati farkını; jant ET ve genişlik değişimini hesapla. A/T, M/T, R/T ve kış lastiği rehberi.", "u": "/lastik-ve-jant-hesaplayici/", "c": "Hesaplayıcı", "k": "lastik jant ebat inc offset et pcd at mt rt kis lastigi 33 35 donusum tablosu hesaplama cap olcme"},
         {"t": "Etkinlikler: Adventruck Boot Sale", "s": "Kampçıların fazla ekipmanlarını bagajda sergileyip takas ettiği buluşmalar.", "u": "/etkinlikler/", "c": "Etkinlik", "k": "bootsale takas ikinci el bulusma"},
         {"t": "Reklam ve İş Birliği", "s": "Markalar için Adventruck ile iş birliği, ürün deneyimi ve sponsorluk.", "u": "/is-birligi/", "c": "Sayfa", "k": "reklam sponsor marka"},
         {"t": "Adventruck Kimdir?", "s": "Adventruck ekibi, aracımız ve hikâyemiz.", "u": "/hakkimizda/", "c": "Sayfa"},

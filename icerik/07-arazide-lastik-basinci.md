@@ -3,7 +3,7 @@
 
 Araziye girmeden önce lastik havasını biraz indirmek, alabileceğiniz en ucuz ve en etkili performans artışıdır. Basınç düştükçe lastik yere daha uzun ve geniş bir yüzeyle basar. Bu da daha fazla çekiş, daha yumuşak sürüş ve keskin taşlara karşı daha esnek bir lastik demektir.
 
-## Ne kadar indirmeli?
+## Arazide lastik basıncı tablosu (psi ve bar)
 
 Tek bir doğru sayı yok; aracın ağırlığı, yük, lastik tipi ve zemine göre değişir. Aşağıdaki tablo, yurt dışındaki kaynakların ortak noktalarından çıkardığımız bir **başlangıç noktası**. Yol basıncı yaklaşık 35 psi (2,4 bar) olan, jant kilidi (beadlock) olmayan bir pikap ya da SUV için düşünün.
 

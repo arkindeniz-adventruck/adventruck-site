@@ -1,6 +1,6 @@
 Letting some air out of your tyres before going off-road is the cheapest and most effective performance upgrade you can get. As pressure drops, the tyre puts a longer, wider footprint on the ground. That means more traction, a softer ride and a tyre that flexes over sharp rocks instead of fighting them.
 
-## How far should you go?
+## Off-road tyre pressure chart (psi and bar)
 
 There's no single right number; it depends on vehicle weight, load, tyre type and terrain. The table below is a **starting point** based on the common ground between experienced sources. Think of a pickup or SUV with a road pressure of about 35 psi (2.4 bar) and no beadlock wheels.
 
@@ -31,5 +31,9 @@ On wheels without beadlocks we recommend **not going below 12 psi (about 0.8 bar
 ## Air up before you hit the tarmac
 
 Driving on tarmac at low pressure lengthens braking distances, ruins handling and overheats the tyres. That's why you should carry a **12 V compressor** and a reliable **pressure gauge**. Before you get back on the road, return to the manufacturer's recommended pressures, usually printed on the label inside the driver's door. The "maximum pressure" on the tyre sidewall is not an operating pressure.
+
+## What pressure for all-terrain tyres on the road?
+
+On the road, all-terrain (A/T) and mud-terrain (M/T) tyres should run at the pressure on the vehicle's door placard, the same as the original tyres, unless the tyre maker or fitter tells you otherwise for your size and load. If you've changed to a different size or load rating, ask the tyre fitter for the correct road pressure. The chart above is only for driving off the tarmac at low speed.
 
 We cover wheels designed to keep the tyre on the bead in our [EVO Corse Dakar Super Zero](/en/blog/evo-corse-dakar-super-zero/) review. For the other basic rules of off-road driving, see our [off-road driving guide](/en/blog/off-road-driving-tips/).

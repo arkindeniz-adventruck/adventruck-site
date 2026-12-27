@@ -83,8 +83,8 @@ EN_POSTS = [
         "file": "en/19-arb-swag.md",
         "title": "The ARB Swag: The Overlander's Favourite Tent",
         "card_title": "The ARB Swag: The Overlander's Favourite Tent",
-        "seo_title": "What Is a Swag? Our ARB SkyDome Swag Review",
-        "meta": "What is a swag and where does the name come from? How we use the ARB SkyDome swag on an ARB camp stretcher, its sizes, and who it suits.",
+        "seo_title": "What Is a Swag? Dome vs Standard Swag, Swag vs Rooftop Tent",
+        "meta": "What is a swag, where does the name come from, and how does a dome swag differ from a standard one? Swag vs rooftop tent vs ground tent, raised swags on a stretcher, and our ARB SkyDome review.",
         "summary": "A tent that rolls up with its own foam mattress and sleeps like a home bed on a stretcher: what a swag is, where the name comes from, and our ARB experience.",
     },
     {
@@ -213,8 +213,8 @@ EN_POSTS = [
         "file": "en/07-off-road-tyre-pressure.md",
         "title": "Off-Road Tyre Pressure: How Far Should You Air Down?",
         "card_title": "Off-Road Tyre Pressure: How Far Should You Air Down?",
-        "seo_title": "Off-Road Tyre Pressure Guide: Sand, Mud and Snow",
-        "meta": "How much should you lower tyre pressure off-road? A psi/bar chart for sand, mud, snow and trails, how to air down, driving at low pressure and airing back up.",
+        "seo_title": "Off-Road Tyre Pressure Chart (psi & bar): Sand, Mud, Snow",
+        "meta": "4x4 off-road tyre pressure chart in psi and bar for sand, mud, snow and trails. How far to air down, how to do it, all-terrain tyre pressure on the road, and airing back up.",
         "summary": "A pressure chart for sand, mud, snow and trails, how to air down safely, and why you must air up before the tarmac.",
     },
     {

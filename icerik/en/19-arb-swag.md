@@ -62,6 +62,33 @@ Mine is cream, a model from the previous series. ARB has since moved to dark gre
 
 <p><a class="btn" href="https://www.tarotostore.com/urun/arb-tek-kisilik-cadir-4-mevsim-arb-sky-dome-arb-sds102" target="_blank" rel="noopener">View at Taroto Store (Turkish store) ↗</a></p>
 
+## Standard swag vs dome swag
+
+There are two main shapes:
+
+- **Standard (classic) swag:** A low canvas cover over the mattress, held up by a short pole or hoop at the head end, sometimes at both ends. It packs smaller and lighter, but there's very little room above your face, and it usually needs pegs and guy ropes.
+- **Dome swag:** Two crossing poles lift the canvas into a small dome. You get room to sit up and read, a bigger door and better airflow. Most dome swags are freestanding, so on flat ground you don't need pegs. The trade-off is a slightly bigger roll and more weight. ARB's SkyDome is a dome swag.
+
+If you'll spend whole evenings inside because of rain or bugs, a dome swag is the more comfortable choice. If you just want to sleep and go, a classic swag is enough.
+
+## Raised swag: swag on a stretcher
+
+A "raised" or "off-ground" swag simply means putting the swag on a camp stretcher (cot) instead of directly on the ground. This is how I use mine. It keeps you away from cold and damp ground, rocks and crawling insects, and it's easier to get in and out. Some brands sell matching stretchers sized for their swags; check that the swag's footprint fits the stretcher before buying.
+
+## Swag vs rooftop tent vs ground tent
+
+| | Swag | Rooftop tent | Ground tent |
+| --- | --- | --- | --- |
+| Set-up | Minutes; unroll, fit poles | Minutes; opens on the roof | Longer; poles, pegs, separate mattress |
+| Bedding | Mattress built in | Mattress built in | Separate mat or air mattress |
+| Where you sleep | On the ground or on a stretcher | On the vehicle roof | On the ground |
+| Leaving camp by car | Easy; the vehicle is free | You pack the tent first | Easy; the vehicle is free |
+| Space | One or two people, sitting height | Usually two or more, sitting height | Can be large, often standing height |
+| Carried | Rolled on the roof rack or in the vehicle | Permanently on the roof | Small bag inside the vehicle |
+| Cost | Mid | High | Low to mid |
+
+For a detailed comparison of the last two, see our post on [rooftop tent vs ground tent](/en/blog/rooftop-tent-vs-ground-tent/).
+
 ## Who is it for?
 
 - **A good fit:** People who don't use a rooftop tent, can't sleep well in a ground tent, and want to set up and pack down camp quickly.
