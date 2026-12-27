@@ -50,6 +50,18 @@ CATEGORIES = {
 # Yazılar: en yeni en üstte. "tarih" sıralama ve sitemap için kullanılır.
 POSTS = [
     {
+        "slug": "4x4-arac-muayene-oncesi",
+        "file": "25-4x4-arac-muayene-oncesi.md",
+        "title": "4x4 Aracını Muayeneye Götürmeden Önce: Demir Tampon, Vinç ve Ekipmanlar",
+        "card_title": "4x4 Aracını Muayeneye Götürmeden Önce: Demir Tampon, Vinç ve Ekipmanlar",
+        "seo_title": "4x4 Araç Muayenesi: Demir Tampon ve Vinçle TÜVTÜRK Öncesi",
+        "meta": "Demir tampon, vinç ve kamp ekipmanlı 4x4 araçla muayeneye gitmeden önce dikkat ettiklerimiz: yükseklik, çeki demiri ve montaj. Kendi deneyimimizden kontrol listesi.",
+        "summary": "Demir tamponlu, vinçli kamp aracıyla muayeneye gitmeden önce dikkat ettiğimiz üç şey ve kendi kontrol listemiz.",
+        "cats": ["rehberler"],
+        "image": "tuvturk-4x4-muayene.jpg",
+        "date": "2026-12-27",
+    },
+    {
         "slug": "menekse-yaylasi-kar-kampi",
         "file": "24-menekse-yaylasi-kar-kampi.md",
         "title": "Menekşe Yaylası'nda Kar Kampı: Kapalı Orman Yolunu Açarak Kampa Ulaştık",
