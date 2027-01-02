@@ -18,6 +18,8 @@ Kapalı bir alanda yakıtla çalışan hiçbir ısıtıcıyı, feneri ya da oca�
 - **Mat:** Zeminden gelen soğuk, havadan gelenden daha çok üşütür. Yüksek yalıtım (R) değerli bir mat kullanın ya da şişme matın altına bir köpük mat ekleyin. Araç üstü çadırda yerden yüksekte olsanız da alttan esen rüzgâr ısı kaybı yaratır.
 - **Küçük hileler:** Yatmadan önce sıcak bir şey için, sıcak su dolu bir matarayı tulumun içine alın, kuru çorap ve bereyle uyuyun.
 
+<figure><img src="/img/menekse-cadir.jpg" alt="Kar küreklenerek açılmış zemine kurulmuş gri kapalı kamp çadırı ve yanında taşınabilir güç istasyonu" loading="lazy"><figcaption>Menekşe Yaylası kampından: çadırı kurmadan önce zemini kardan temizledik.</figcaption></figure>
+
 ## Giyim: pamuk yok, katman var
 
 Ter ve nem kaçıran bir alt katman, polar ya da yün ara katman ve rüzgâr/su geçirmez bir dış katman. Pamuk ıslanınca ısı tutmaz. Kamp alanı için kalın kaz tüyü ya da sentetik bir mont ve yedek eldiven şart.
@@ -26,6 +28,8 @@ Ter ve nem kaçıran bir alt katman, polar ya da yün ara katman ve rüzgâr/su 
 
 Nefesiniz ve ıslak giysiler çadırın içinde nem bırakır, gece değdiği yüzeylerde donar. Havalandırma açıklıklarını biraz açık bırakın, ıslak eşyaları çadıra sokmayın, sabah tulumu ve çadırı havalandırın.
 
+<figure><img src="/img/menekse-tente.jpg" alt="Gri Mitsubishi'nin yanına kurulmuş araç üstü çadır ve yan duvarlı tente, karlı zemin" loading="lazy"><figcaption>Araç üstü çadır ve yan duvarlı tente: rüzgârı keser, yaşam alanını kuru tutar.</figcaption></figure>
+
 ## Araç hazırlığı
 
 - Kış lastiği ya da M+S/3PMSF işaretli lastik, gerekiyorsa zincir
@@ -33,6 +37,8 @@ Nefesiniz ve ıslak giysiler çadırın içinde nem bırakır, gece değdiği y�
 - Antifriz, kışlık cam suyu
 - Kürek, kar fırçası, çekme halatı
 - Deponun en az yarısı her zaman dolu
+
+<figure><img src="/img/menekse-hilux.jpg" alt="Karla kaplı düzlükte duran MT lastikli beyaz Hilux, arkada orman ve mavi gökyüzü" loading="lazy"><figcaption>MT lastikli Hilux ile karlı orman yolunu açıp kamp alanına ulaştık.</figcaption></figure>
 
 <img src="/img/kis-kampi-hilux.jpg" alt="Karlı ormanda iki Hilux arasında kurulmuş tente ve yan duvarlar, içeride soba dumanı" loading="lazy">
 
@@ -48,7 +54,11 @@ Karda lastik basıncı için [lastik basıncı rehberimize](/yazi/arazide-lastik
 - Kafa lambası ve yedek pil (soğukta piller çabuk biter)
 - Kar küreği ve zincir
 
+<figure><img src="/img/menekse-kahve.jpg" alt="Kamp masasında el değirmeni, filtre kahve demliği ve karlı manzaraya karşı kahve dökülen ince ağızlı çaydanlık" loading="lazy"><figcaption>Karlı sabahlarda sıcak bir kahve kampın en güzel anı.</figcaption></figure>
+
 Genel liste için [araçla kamp malzeme listemize](/yazi/aracla-kamp-malzeme-listesi/) göz atın.
+
+Bu fotoğraflar Aralık 2026'daki [Menekşe Yaylası kar kampımızdan](/yazi/menekse-yaylasi-kar-kampi/).
 
 ## Videolarımız
 
