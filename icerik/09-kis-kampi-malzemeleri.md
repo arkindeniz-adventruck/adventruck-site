@@ -49,3 +49,12 @@ Karda lastik basıncı için [lastik basıncı rehberimize](/yazi/arazide-lastik
 - Kar küreği ve zincir
 
 Genel liste için [araçla kamp malzeme listemize](/yazi/aracla-kamp-malzeme-listesi/) göz atın.
+
+## Videolarımız
+
+Kış kampında yanımıza aldığımız ekipmanları ve araçta bulundurduklarımızı videolarda da anlattık:
+
+- [Kar Kampına Giderken Olmazsa Olmaz 9 Ekipman](https://youtu.be/TgPZXLQU9D8)
+- [Kar Kampında 4x4 Araçta Olması Gereken 6 Ekipman](https://youtu.be/jn3hS0I_97g)
+
+<p><a class="btn" href="https://www.youtube.com/watch?v=TgPZXLQU9D8" target="_blank" rel="noopener">Videoyu YouTube'da izle ↗</a></p>
